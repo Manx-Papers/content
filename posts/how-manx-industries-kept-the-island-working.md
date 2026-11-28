@@ -1,5 +1,5 @@
 ---
-title: "How do you save an island when the tourists stop coming?"
+title: "How did a Methodist minister turn an economic crisis into an industry?"
 date: 2026-12-03
 summary: "When the First World War devastated Manx tourism, a Douglas Methodist minister and his wife set about finding work for the Island's women. Their little knitting scheme grew into a remarkable wartime industry."
 tags: [First World War, Manx Industries, Douglas, tourism, Steam Packet, industry, Methodist Church, "women's history", economics]
