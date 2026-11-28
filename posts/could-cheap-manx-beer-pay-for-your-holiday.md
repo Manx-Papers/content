@@ -14,8 +14,12 @@ sources:
     label: "Isle of Man Times, 25 June 1949: Cheaper Manx Beer Soon"
   - url: /items/IMT/IMT-1950-07-15/0003/record/56
     label: "Isle of Man Times, 15 July 1950: What the New Beer Tax Really Means"
-  - url: /items/RYC/RYC-1955-01-07/0002/record/54
-    label: "Ramsey Courier, 7 January 1955: Increase in Steam Packet Fares"
+  - url: /items/IMT/IMT-1959-02-13/0001/record/5
+    label: "Isle of Man Times, 13 February 1959: Steamer Fares Up on May 1st"
+  - url: /items/MNH/MNH-1959-02-10/0001/record/2
+    label: "Mona's Herald, 10 February 1959: Steam Packet Fares Raised"
+  - url: /items/IDT/IDT-1959-05-20/0003/record/64
+    label: "Isle of Man Daily Times, 20 May 1959: Viewpoint"
   - url: /items/IMT/IMT-1957-06-21/0010/record/151
     label: "Isle of Man Times, 21 June 1957: Manx Beer Will Not Be Cheaper"
   - url: /items/IMT/IMT-1959-05-22/0004/record/30
@@ -124,13 +128,13 @@ Guinness should be 3d. per pint cheaper. Manx brewed beer would be 3½d. cheaper
 
 ## Would the savings really pay for the boat?
 
-What would it have taken to make good on those holidaymakers' boasts?
+In February 1959, [the Steam Packet announced](/items/IMT/IMT-1959-02-13/0001/record/5) that its second-class return fare from Liverpool would rise from 43s 6d to 45s on 1 May.
 
-A useful benchmark is the [Steam Packet fare increase announced in January 1955](/items/RYC/RYC-1955-01-07/0002/record/54). From May that year, a third-class return from Liverpool, Fleetwood or Heysham was to cost 31 shillings (£1 11s), and a first-class return 41 shillings (£2 1s).
+According to the [Isle of Man Daily Times of 20 May 1959](/items/IDT/IDT-1959-05-20/0003/record/64), before the British Budget in April, popular bottled beers had been between 3d and 4d cheaper on the Island than in England, depending on the district.
 
-Using the cheaper fare as an illustration, 31 shillings was 372 old pennies. Even at the saving of 3½d reported in 1966, it would take the savings on more than a hundred pints to equal that fare. That is a deliberately cross-year comparison, not a reconstruction of a particular holidaymaker's bill; the actual fare in 1966 and the larger savings described in 1959 might have been different.
+Taking the most generous of those savings and the fares in force before the May increase, a holidaymaker would have needed to buy **131 bottles of beer to save the cost of a return ticket, or 73 to cover the outward journey alone**.
 
-In other words, the claim makes rather better sense as a bit of holiday banter than as a sensible personal budget. But there is no doubting the publicity value of being able to say that even a familiar bottle of beer cost less on the Island.
+Perhaps those holidaymakers were exaggerating a little, or perhaps they had taken advantage of [the Steam Packet's cheaper midweek fares](/items/MNH/MNH-1959-02-10/0001/record/2). Either way, it made for excellent publicity for the Island.
 
 ## Could Manx beer be cheaper again?
 
