@@ -42,7 +42,7 @@ The other went to Mussolini's **Italy**.
 
 Just 79 days after the Senior race, Britain was at war with Germany.
 
-*This is the story of how they came home.*
+_This is the story of how they came home._
 
 ## Mercury and the marquis
 
@@ -77,7 +77,7 @@ The German victory was celebrated with a synchronised Nazi salute in the winners
 
 ## From racing to war
 
-On 1 September 1939, Nazi Germany invaded Poland. Britain and France declared war two days later — a mere 79 days after the Senior TT. Italy joined the war on Germany's side in June 1940.
+On 1 September 1939, Nazi Germany invaded Poland. Britain and France declared war two days later — **a mere 79 days after the Senior TT**. Italy joined the war on Germany's side in June 1940.
 
 Across Europe, factories that had built racing and touring motorcycles turned to the war effort. The Benelli and BMW works were no longer simply associated with sporting success; they were now caught up in a continent at war, vulnerable to damage, occupation and bombing.
 
@@ -95,7 +95,7 @@ As early as April 1940, [the *Isle of Man Examiner* was already wondering whethe
 
 ![Manx rescue party?](section:IME/IME-1940-04-19/0006/block/R00124-B000 "The Examiner worried about the Senior Trophy's fate in April 1940.")
 
-![Any offers for a rescue party?](section:IME/IME-1940-04-19/0006/block/R00124-B002?highlight="Any+Offers+For+Manx+Rescue+Party" "A lovely early hint of the adventure to come.")
+![The call to recover the Senior Trophy](section:IME/IME-1940-04-19/0006/block/R00124-B004?highlight="we+would+not+have+the+slight+ebjection+to+a+band+of+Manx+volunteers+effecting+a+recovery" "Sam Huggett’s reply, and the newspaper’s suggestion of a rescue mission in April 1940.")
 
 The paper had written to Auto-Cycle Union secretary **Sam Huggett**, who replied that the ACU hoped the trophy was in safe custody, though it would much rather have kept it on the Island. He added that they would not object to a band of Manx volunteers effecting a recovery.
 
@@ -109,7 +109,7 @@ But where were the trophies?
 
 Had they survived?
 
-The search for them fell to a ragtag bunch of former motorcycle riders turned servicemen, together with the officers who had the authority to follow the clues.
+The search for them fell to a ragtag bunch of former motorcycle riders turned Tommys, together with the officers who had the authority to follow the clues.
 
 ## The Lightweight Trophy: beneath a hen house
 
@@ -130,8 +130,6 @@ The *Isle of Man Examiner* reported its recovery in July 1945.
 ![Buried by winning machine maker](section:IME/IME-1945-07-20/0001/block/R00007-B001?highlight="hen-coop+over+it+to+mark+the+spot" "The key detail: a chicken coop placed over the hiding place.")
 
 The paper explained that Benelli had buried the trophy in a garden near his factory and placed a hen coop over it **to mark the spot**. Simcock was told where to look, and with a group of British officers entered the coop and recovered the trophy.
-
-![Illustration of the hidden Lightweight TT trophy beneath a chicken coop](under-the-coup.png "The Lightweight Trophy’s remarkable hiding place, recreated in an illustration made for this story.")
 
 One of the Isle of Man TT's great trophies had survived the Second World War beneath a rural Italian chicken coop.
 
