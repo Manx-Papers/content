@@ -26,14 +26,6 @@ sources:
 
 Following on from [our story on the price of beer](/blog/could-cheap-manx-beer-pay-for-your-holiday), there is another curious aspect of drinking in the Isle of Man. It is not just how much a pint costs, but what goes into it – and how much of it you actually get.
 
-In the summer of 1938, two men walked into a Douglas hotel and ordered a couple of half-pints of mild. The drinks arrived, sixpence changed hands, and one of the men began examining his glass. Unfortunately for the hotel, he was the Island's weights and measures inspector.
-
-![Alleged short measure in beer](section:IMT/IMT-1938-08-06/0015/block/R00445-B000)
-
-![Asked for half pints and got nine ounces](section:IMT/IMT-1938-08-06/0015/block/R00445-B001?highlight="Asked+for+Half+Pints+and+Got+Nine+Ounces" "The case was reported under a particularly revealing subheading.")
-
-The [Isle of Man Times of 6 August 1938](/items/IMT/IMT-1938-08-06/0015/record/445) explained that the men had each been served nine ounces rather than ten. But the Island's rather particular relationship with beer went back more than a century before their visit to the bar.
-
 ## A Manx beer purity law
 
 The legislation generally known as the Manx Pure Beer Act is properly called the Brewers' Act 1874. It was not even the Island's first attempt at regulating the ingredients of its beer.
@@ -54,19 +46,19 @@ In 1906, while the question of pure beer was being debated in Britain, a Douglas
 
 [L. B. Lilley, of Clinch's Brewery](/items/IME/IME-1906-04-14/0003/record/102), explained the restrictions and pointed out that a brewer breaking the law could face a penalty of £300 and the confiscation of beer and brewing equipment.
 
-![The Isle of Man and pure beer](section:IME/IME-1906-04-14/0003/block/R00102-B000?highlight="any+brewer+brewing+or+making+beer+from+any+ingredient+except+malt,+hops,+or+sugar,+is+liable+to+a+penalty+of+£300")
+![The Isle of Man and pure beer](section:IME/IME-1906-04-14/0003/block/R00102-B000?highlight="any+brewer+brewing+or+making+beer+from+any+ingredient+except+malt,+hops,+or+sugar,+is+liable+to+a+penalty+of+300")
 
 Lilley initially believed that the restrictions could also prevent the importation of beer made with substitutes such as flaked maize or rice grits. That, he suggested, meant both residents and holidaymakers ought to be getting pure beer.
 
 Not everyone agreed. In [a letter published on 21 April 1906](/items/IMT/IMT-1906-04-21/0009/record/339), a correspondent signing himself Douglas Artisan challenged Lilley's interpretation of the Act. He asked what guarantee drinkers had that Manx brewers obeyed the law, whether Lilley knew of any imported beer containing substitutes, and how customers could tell the difference.
 
-![Pure beer in Manxland](section:IMT/IMT-1906-04-21/0009/block/R00339-B000?highlight="what+guarantee+have+we+that+the+law+is+fulfilled" "A reader challenges the brewer's interpretation.")
+![Pure beer in Manxland](section:IMT/IMT-1906-04-21/0009/block/R00339-B000?highlight="restrict+English,+Scotch,+or+Irish+firme+from+using+a+percentage+of+iaked+maize+rice.+grits,+and+hop+substitutes" "A reader challenges the brewer's interpretation.")
 
 In a [second letter, published on 5 May 1906](/items/IMT/IMT-1906-05-05/0002/record/791), Lilley acknowledged that his critic was probably right. He feared that Manx brewers, obliged to observe the restrictions, could be undercut by imported beer made using cheaper substitutes. Rather than relaxing the rules for local breweries, he wanted the Keys to extend the protection to imported beer.
 
-![Pure beer](section:IMT/IMT-1906-05-05/0002/block/R00791-B002)
-
 He also gave readers a glimpse into what went into a pint of Clinch's. According to Lilley, the brewery made its own malt, using largely Manx-grown barley from the previous year's harvest, alongside hops and a small amount of cane invert sugar. Customs officers inspected the brewery and its records.
+
+![Pure beer: Manx-grown barley](section:IMT/IMT-1906-05-05/0002/block/R00791-B001?highlight="nearly+all+of+which+was+the+best+Mans+harley+grown+on+the+Island+last+year")
 
 The reference to sugar is worth noting. The 1827 and 1874 laws were not identical, and Manx purity legislation should not simply be confused with the German tradition of restricting beer to the familiar basic brewing ingredients.
 
@@ -86,7 +78,13 @@ The newspaper said holidaymakers had been complaining to the police about short 
 
 Police described the prosecution as a warning to the trade.
 
-A few weeks later came the case at the Central Hotel. [The Times reported](/items/IMT/IMT-1938-08-06/0015/record/445) that Sergeant Lewis and his companion had specifically asked for two half-pints. The nine-ounce glasses they received represented a shortage of ten per cent.
+A few weeks later, two men walked into the Central Hotel in Douglas and ordered a couple of half-pints of mild. The drinks arrived, sixpence changed hands, and one of the men began examining his glass. Unfortunately for the hotel, he was Sergeant Lewis, the weights and measures inspector.
+
+![Alleged short measure in beer](section:IMT/IMT-1938-08-06/0015/block/R00445-B000)
+
+![Asked for half pints and got nine ounces](section:IMT/IMT-1938-08-06/0015/block/R00445-B001?highlight="Asked+for+Half+Pints+and+Got+Nine+Ounces" "The case was reported under a particularly revealing subheading.")
+
+The [Isle of Man Times of 6 August 1938](/items/IMT/IMT-1938-08-06/0015/record/445) explained that the men had each been served nine ounces rather than ten – a shortage of ten per cent.
 
 ![Nine-ounce glasses](section:IMT/IMT-1938-08-06/0015/block/R00448-B001?highlight="nine-ounce+glasses" "The inspector had tested the glasses after his visit.")
 
