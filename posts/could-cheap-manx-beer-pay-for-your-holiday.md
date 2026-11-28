@@ -82,7 +82,7 @@ The national newspapers noticed. The Daily Mirror ran a headline about beer goin
 
 Edward Callister, one of the MHKs who had voted for the increase, told the Times that he had been nearly tarred and feathered when he visited his local in Willaston. He said he had understood that the increase in duty would not justify an increase in the retail price, and was prepared to admit that he had made a mistake if the price rises were allowed to stand.
 
-## The great Manx beer boycott
+## The boycott of imported beer
 
 A week later, [Isle of Man Examiner reporter John Quirk](/items/IME/IME-1959-06-25/0003/record/16) published the results of a five-day investigation into the reaction of publicans and their customers around the Island.
 
