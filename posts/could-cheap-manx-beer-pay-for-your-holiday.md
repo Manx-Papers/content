@@ -37,7 +37,7 @@ The Isle of Man once had a particularly unusual selling point as a holiday desti
 
 This was no modern invention. In June 1959, [Mona's Herald recalled](/items/MNH/MNH-1959-06-16/0006/record/72) holidaymakers boasting about precisely that in pubs and clubs across Britain and Northern Ireland. The newspaper regarded it as excellent publicity for the Island.
 
-![Beer is in the news](section:MNH/MNH-1959-06-16/0006/block/R00072-B004?highlight="their+fares+to+Douglas" "Holidaymakers were said to boast that cheap beer had paid for their crossing.")
+![Beer is in the news](section:MNH/MNH-1959-06-16/0006/block/R00072-B004?highlight="difference+between+the+cost+of+drinks+in+the+Isle+of+Man+and+at+home+had+enabled+them+to+pay+their+fares+to+Douglas" "Holidaymakers were said to boast that cheap beer had paid for their crossing.")
 ::: text
 In the first place, beer drinkers appear to be a conservative lot, who prefer to drink the brews with which they are familiar, particularly the bottled variety. Since the war, these beers have been sold in the Island at well below the prices charged in London, Liverpool, Glasgow and other parts of the United Kingdom, where the duty has been greatly in excess of that paid on similar beers in the Isle of Man. Before the last rise in duty approved by Tynwald, the well-known British beers were so much cheaper over here that they provided a very definite talking point among many thousands of visitors, who returned home to spread the “good news” concerning cheap beer, which was undoubtedly a big holiday attraction. Indeed, beer drinkers were known to have boasted in clubs and pubs in England, Scotland, Wales and Northern Ireland that the difference between the cost of drinks in the Isle of Man and at home had enabled them to pay their fares to Douglas.
 
@@ -76,7 +76,7 @@ The effect was immediate. [The Isle of Man Times reported on 19 June](/items/IMT
 
 Clifford Irving gave a particularly damaging comparison: the familiar proprietary brands of bottled beer could be bought for **1s 3d in English public bars, but were now 1s 5d on the Island**. The same bottle, two old pennies dearer on a Manx holiday than in a pub back home, according to Irving.
 
-![Bottled beer dearer in the Island](section:IMT/IMT-1959-06-19/0001/block/R00154-B001?highlight="public+bars+in+England" "Clifford Irving's comparison of bottled beer prices.")
+![Bottled beer dearer in the Island](section:IMT/IMT-1959-06-19/0001/block/R00154-B001?highlight="bottled+beer+is+now+dearer+in+the+Isle+of+Man+than+it+is+in+the+public+bars+in+England" "Clifford Irving's comparison of bottled beer prices.")
 
 The national newspapers noticed. The Daily Mirror ran a headline about beer going up in the holiday isle, while the Daily Express highlighted the £30,000 the tax was expected to bring in.
 
@@ -113,7 +113,7 @@ Tynwald decided to keep beer and petrol prices at their existing levels. Accordi
 - Manx-brewed beer: **3½d cheaper**, in the context of the per-pint comparisons.
 - Petrol: **4d per gallon**.
 
-![Beer and petrol prices](section:HNS/HNS-1966-07-30/0002/block/R00010-B001 "Visitors were once again being told how much they could save.")
+![Beer and petrol prices](section:HNS/HNS-1966-07-30/0002/block/R00010-B001?highlight="holidaymakers+will+be+able+to+buy+U.K.+beer+at+aproximately+24d+per+pint+cheaper" "Visitors were once again being told how much they could save.")
 ::: text
 BEER and petrol prices are to stay at their old level in the Isle of Man. Also fixed are the prices of soft drinks and mineral waters.
 
