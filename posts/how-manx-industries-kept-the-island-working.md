@@ -1,0 +1,181 @@
+---
+title: "How do you save an island when the tourists stop coming?"
+date: 2026-12-03
+summary: "When the First World War devastated Manx tourism, a Douglas Methodist minister and his wife set about finding work for the Island's women. Their little knitting scheme grew into a remarkable wartime industry."
+tags: [First World War, Manx Industries, Douglas, tourism, Steam Packet, industry, Methodist Church, women's history]
+sources:
+  - url: /items/IME/IME-1916-10-14/0004/record/68
+    label: "Isle of Man Examiner, 14 October 1916: 1916 Season Arrivals"
+  - url: /items/IME/IME-1917-10-06/0002/record/55
+    label: "Isle of Man Examiner, 6 October 1917: War Effect on Traffic"
+  - url: /items/IME/IME-1915-12-04/0006/record/134
+    label: "Isle of Man Examiner, 4 December 1915: Douglas and the War"
+  - url: /items/PCG/PCG-1916-01-15/0005/record/6
+    label: "Peel City Guardian, 15 January 1916: Rev. C. Copeland Smith and the Crisis in the Isle of Man"
+  - url: /items/MNH/MNH-1919-10-22/0005/record/76
+    label: "Mona's Herald, 22 October 1919: Rev. Copeland Smith's War Work"
+  - url: /items/MNH/MNH-1915-09-29/0004/record/153
+    label: "Mona's Herald, 29 September 1915: Rev. C. Copeland Smith's Scheme for the Isle of Man"
+  - url: /items/IME/IME-1915-09-11/0003/record/80
+    label: "Isle of Man Examiner, 11 September 1915: Self-Help in the Isle of Man"
+  - url: /items/IMT/IMT-1915-09-04/0010/record/269
+    label: "Isle of Man Times, 4 September 1915: Manx Industries Association, Ltd."
+  - url: /items/IME/IME-1915-09-18/0004/record/111
+    label: "Isle of Man Examiner, 18 September 1915: Rev. Copeland Smith's Knitting Industry"
+  - url: /items/IMT/IMT-1915-10-23/0005/record/185
+    label: "Isle of Man Times, 23 October 1915: Overcoats for Aliens"
+  - url: /items/IMT/IMT-1916-01-22/0006/record/76
+    label: "Isle of Man Times, 22 January 1916: Industrial Development in Douglas"
+  - url: /items/IME/IME-1916-02-12/0008/record/177
+    label: "Isle of Man Examiner, 12 February 1916: Industry at Derby Castle"
+  - url: /items/IME/IME-1916-03-04/0007/record/148
+    label: "Isle of Man Examiner, 4 March 1916: Rev. Copeland Smith and His Work"
+  - url: /items/IME/IME-1917-07-07/0003/record/68
+    label: "Isle of Man Examiner, 7 July 1917: Manx Industries Association Ltd."
+  - url: /items/PCG/PCG-1919-01-04/0009/record/186
+    label: "Peel City Guardian, 4 January 1919: Manx Industries production figures"
+  - url: /items/IMT/IMT-1920-10-09/0005/record/36
+    label: "Isle of Man Times, 9 October 1920: Steam Packet Records"
+  - url: /items/IMT/IMT-1921-11-26/0006/record/46
+    label: "Isle of Man Times, 26 November 1921: Manx Industries Close Down"
+---
+Imagine the Isle of Man losing almost nineteen out of every twenty of its summer visitors. Not just for a fortnight, but for an entire season, with no certainty of when the next good season would come.
+
+That was the reality facing Douglas in 1915. [The Harbour Commissioners' figures](/items/IME/IME-1916-10-14/0004/record/68) tell a quite extraordinary story. Between May and September, passenger arrivals at Douglas were:
+
+- **1913:** 615,726
+- **1914:** approximately 404,000
+- **1915:** approximately 34,000
+- **1916:** 52,500
+
+![1916 season arrivals](section:IME/IME-1916-10-14/0004/block/R00068-B001?highlight=1915+1913 "The scale of the collapse in passenger arrivals at Douglas.")
+
+Even those figures flatter the wartime holiday trade: they include soldiers and sailors coming home on leave, although they exclude enemy prisoners arriving for internment and men arriving or departing on military duty.
+
+The Steam Packet's summer timetable had shrunk beyond recognition. In 1913 its steamers made 2,431 trips; in 1915 they made only 672, and in 1917 just 581. [The Examiner reported](/items/IME/IME-1917-10-06/0002/record/55) that the company had not employed so few steamers since 1845.
+
+![War effect on traffic](section:IME/IME-1917-10-06/0002/block/R00055-B001 "The Steam Packet's summer sailings, before and during the war.")
+
+## A town with no income
+
+[The timing of the outbreak of war could hardly have been worse.](/items/IME/IME-1915-12-04/0006/record/134) August was when the boarding houses, hotels, shops and places of entertainment expected to make the money that would carry them through the winter. They had already stocked up for the season and incurred debts in anticipation of visitors who would never come.
+
+The Admiralty had taken over the season steamers, holiday traffic on the railways was restricted, and there was the fear of submarines. A [statement prepared by the Douglas rating authorities in 1915](/items/IME/IME-1915-12-04/0006/record/134) estimated that visitors normally spent £1.25 million each season, of which at least half a million pounds remained on the Island after the cost of imported goods. Two-thirds of the population, they said, depended directly or indirectly on the visiting industry.
+
+![Cause and effect](section:IME/IME-1915-12-04/0006/block/R00134-B003 "The authorities explained why a holiday season had become impossible.")
+
+The money was not merely missing from the pockets of the boarding-house keepers. They could not pay their grocers, their landlords or their rates. The grocers could not pay their suppliers. The authorities themselves were struggling to collect enough money to maintain public services.
+
+There was another danger, however, which could outlast the war itself. What if the people who made the Island their home simply left?
+
+## A minister and his disappearing congregation
+
+The Rev. Charles Copeland Smith was the Wesleyan Methodist minister at Victoria Street Chapel in Douglas. In 1915, he and other members of the church discovered that many young women in the congregation were contemplating leaving the Island to find work across the water. Their families needed the money.
+
+According to [the account given to Tynwald in 1919](/items/MNH/MNH-1919-10-22/0005/record/76), Smith and his fellow church members suggested that the women might stay if employment could be found for them. The women were quite willing. The problem was finding the work.
+
+![The beginnings of the scheme](section:MNH/MNH-1919-10-22/0005/block/R00076-B001?highlight="young+women+of+the+congregation" "The origins of Manx Industries lay in a meeting at Victoria Street Chapel.")
+
+What could be more disheartening for a minister than watching his congregation disperse? [Many of the young men were already away in the armed forces](/items/IME/IME-1915-09-11/0003/record/80); now the young women were faced with leaving too.
+
+In January 1916, Smith addressed a meeting at Finch Hill Church on the local crisis. [The Peel City Guardian](/items/PCG/PCG-1916-01-15/0005/record/6) reported his calculation that 800,000 fewer people had landed in the Island over the preceding eighteen months than in the eighteen months before that. Assuming an average expenditure of 25 shillings per visitor (£1 5s), he put the lost income at £1 million.
+
+He feared Douglas might lose a third of its population by May, and that many of those who left would never return. This was a forecast, not a count of people who actually left. But it conveys the scale of the danger as he saw it: the dispersal of families and potentially the loss of a generation of young people.
+
+![The local crisis and its cure](section:PCG/PCG-1916-01-15/0005/block/R00006-B001 "Smith warned that many of the people leaving might never come back.")
+
+By the time he made that speech, however, he had already been doing something about it for months.
+
+## It began with socks
+
+Smith was from Leicester, a city with a long association with the hosiery trade. He had also had experience of relief work in Birmingham and west London. He enlisted the support of members of his church and drew on his connections with the knitting industry, obtaining both machinery and expert instruction. [A report reproduced from the Manchester Guardian](/items/IME/IME-1915-09-11/0003/record/80) described what happened next.
+
+The enterprise [began in a vestry at Victoria Street Chapel](/items/MNH/MNH-1915-09-29/0004/record/153) in the summer of 1915 and soon moved into Noble's Hall. Within nine weeks, the little operation had become a factory employing about 75 girls. Some of the women, after only a few weeks of training, were already producing two dozen pairs of socks a day.
+
+![Self-help in the Isle of Man](section:IME/IME-1915-09-11/0003/block/R00080-B000)
+
+![A sock factory in Douglas](section:IME/IME-1915-09-11/0003/block/R00080-B002?highlight="two+dozen+pairs+of+socks+a+day" "The women quickly learnt to use the knitting machines.")
+
+A limited company was formed, the Manx Industries Association. The initial reports emphasised that its purpose was employment, not dividends for shareholders. Machines cost about six guineas apiece (£6 6s), and obtaining capital was difficult when so many people on the Island were themselves in financial trouble.
+
+But there was an enormous demand for what the women could make. By early September 1915, [Smith had obtained orders for at least 100,000 pairs of soldiers' socks](/items/IMT/IMT-1915-09-04/0010/record/269). One of the attractions of the new work was that some of the socks could be made to his own pattern, from wool spun on the Island.
+
+![100,000 pairs of socks for soldiers](section:IMT/IMT-1915-09-04/0010/block/R00269-B001?highlight="100,000+pairs+of+socks" "A remarkable order for a business only a few months old.")
+
+The Methodist Recorder, [reprinted in Mona's Herald](/items/MNH/MNH-1915-09-29/0004/record/153), reported that Smith was dealing with as many as fifty letters a day, and that he and his wife were devoting more than fourteen hours a day to running the scheme. The church agreed to free him from his weekday ministerial duties.
+
+And in the middle of all this, he received a letter from Queen Alexandra, the King's mother. She wanted to buy some of the Manx socks. [The Examiner reported](/items/IME/IME-1915-09-18/0004/record/111) that her order was for two dozen pairs.
+
+![Rev. Copeland Smith's scheme](section:MNH/MNH-1915-09-29/0004/block/R00153-B000 "The little Manx industry attracted attention well beyond the Island.")
+
+## From holiday entertainment to wartime factory
+
+Socks were only the beginning. In October 1915 the association was reported to have secured an [order for 5,000 overcoats](/items/IMT/IMT-1915-10-23/0005/record/185) for the Island's internment camps. Some local tradesmen were decidedly unhappy about the decision. They questioned whether inexperienced workers could make something as complicated as an overcoat, and whether a philanthropic organisation with rent-free premises could fairly compete with ordinary businesses.
+
+![Overcoats for aliens](section:IMT/IMT-1915-10-23/0005/block/R00185-B000)
+
+The Government's response was that the association had tendered the lowest price, submitted the best sample of cloth and undertaken to have the coats made by Manx labour on the Island. Acceptance was conditional on a satisfactory sample coat.
+
+Noble's Hall could not accommodate the expanding venture indefinitely. It was also [needed for the Free Dinners Fund](/items/IMT/IMT-1915-09-04/0010/record/269). By January 1916 the directors had obtained a temporary tenancy of Derby Castle. [The Times reported](/items/IMT/IMT-1916-01-22/0006/record/76) that the association had secured enough Army and Navy contracts to provide work for 750 people during the year, with an anticipated wage bill of at least £30,000.
+
+![Industrial development in Douglas](section:IMT/IMT-1916-01-22/0006/block/R00076-B002?highlight="Derby+Castle" "A large entertainment venue was to become a factory.")
+
+By February, [workmen had been fitting out Derby Castle](/items/IME/IME-1916-02-12/0008/record/177). The Manx Electric Railway's staff installed power and lighting; local joiners Killip and Callister made large tables and carried out the necessary alterations. A place associated with the holiday crowds was being made ready for hundreds of women to earn a living precisely because those crowds were absent.
+
+![Industry at Derby Castle](section:IME/IME-1916-02-12/0008/block/R00177-B000)
+
+## The town cannot do without bread and butter
+
+There was another opportunity. Smith persuaded the engineering firm Vickers to bring some of its war work to the Island. When the Admiralty initially refused permission, he went to the Admiralty himself. [The account given in Tynwald](/items/MNH/MNH-1919-10-22/0005/record/76) credited him with getting that decision reversed.
+
+Mrs Copeland Smith took groups of the women across to Barrow to be trained and looked after them while they were there. Eventually Vickers employed 400 people on the Island and, according to the 1919 account, was paying £600 a week in wages. This was separate from the association's own industry.
+
+But there was a condition to the firm's coming: Smith would have to take charge of the work. He was already finding it impossible to give his congregation the attention it deserved, and in February 1916 he preached farewell sermons at Rosemount and Victoria Street.
+
+[His words, reported in the Examiner](/items/IME/IME-1916-03-04/0007/record/148), bring home just how much the enterprise had demanded of him and his wife. They had started with the intention of doing whatever they could to help the town, and the undertaking had grown far beyond anything they had imagined. He had missed his congregations on three of the first eight Sundays of the year.
+
+![The minister's farewell](section:IME/IME-1916-03-04/0007/block/R00148-B001 "Copeland Smith explained the personal cost of the undertaking.")
+
+His resignation from the ministry was not accepted; instead, he was relieved of his ministerial duties for the duration of the war. The reasoning he gave his congregation was wonderfully simple: Douglas could manage without his ministry, but it could not manage without bread and butter.
+
+## A million pairs of socks
+
+In July 1917 came an order that would have seemed almost inconceivable when the scheme started in the chapel vestry. [The Examiner announced](/items/IME/IME-1917-07-07/0003/record/68) a contract for nearly a million pairs of army socks for an Allied government, in addition to another contract already being completed. The new work was expected to last at least nine months.
+
+![Important developments](section:IME/IME-1917-07-07/0003/block/R00068-B001?highlight="a+million+pairs+of+Army+socks" "An order on a scale scarcely imaginable in the summer of 1915.")
+
+The industry was by now spreading beyond Douglas. Port St Mary had a factory, Ramsey had a branch already employing fifty people and the first twenty pupils were being instructed in Peel. An independent but closely associated concern, the Manx Spinning Company, had invested £10,000 in machinery so that much more of the yarn could be manufactured locally.
+
+The Examiner described Manx Industries as the Island's largest employer of labour. It also reported that experienced knitters could earn more than £1 a week, and that a quarter of the knitters in Douglas were already doing so. Most were paid by the piece, so earnings varied between workers. [The same report](/items/IME/IME-1917-07-07/0003/record/68) described two equally experienced knitters earning 25 shillings and 15 shillings respectively.
+
+## What had the women made by the end of the war?
+
+In January 1919, the [Peel City Guardian published an extraordinary little set of figures](/items/PCG/PCG-1919-01-04/0009/record/186) for the association's output. Among the items manufactured were:
+
+- 1,273,397 pairs of socks for the British Army, as well as shirts and pants.
+- 437,299 pairs of socks for the Royal Navy, as well as stockings.
+- 403,608 pairs of socks for the Belgian Army.
+- 60,000 pairs of socks for the French Army.
+- 9,495 overcoats, along with tens of thousands of pairs of socks and handkerchiefs for the Isle of Man Government.
+
+The newspaper put the grand total, including goods made for private trade, at around **2.66 million**. And remember that in the summer of 1915 this had been a knitting scheme in a chapel vestry.
+
+![The output of Manx Industries](section:PCG/PCG-1919-01-04/0009/block/R00186-B000 "The wartime production figures make remarkable reading.")
+
+In October 1919, Tynwald formally expressed its appreciation. G. Fred Clucas told the Court that the enterprise had distributed £35,000 in wages and spent £50,000 in other ways, normally employed 600 people, and provided employment for another 200 in related industries. He compared Smith's efforts with those of Bishop Wilson during the famine of 1740, when the bishop had brought corn to the Island and sold it at nominal prices.
+
+Not everyone thought Smith alone should receive the credit; some members argued that other people who had given their time and energies to war work should also be recognised. The motion was carried, with Mrs Copeland Smith's name included. [Mona's Herald printed the debate](/items/MNH/MNH-1919-10-22/0005/record/76).
+
+![Rev. Copeland Smith's war work](section:MNH/MNH-1919-10-22/0005/block/R00076-B000)
+
+## What happened when peace returned?
+
+The visitors came back. By the summer of 1920, [the Steam Packet was reporting more than a million passenger journeys](/items/IMT/IMT-1920-10-09/0005/record/36), a different measure from the number of people landing at Douglas but a striking indication of the recovery of the Island's holiday traffic.
+
+The knitting enterprise was not so fortunate. It was reorganised as Manx Industries (1920) Ltd., and Smith left the ministry to manage it. A fire, a depression in the textile trade and a glut of goods like those the company manufactured proved too much. [On 26 November 1921, the Times reported its closure](/items/IMT/IMT-1921-11-26/0006/record/46), with some 250 employees losing their jobs.
+
+![Manx Industries close down](section:IMT/IMT-1921-11-26/0006/block/R00046-B000)
+
+It was a sad end, but the measure of the original venture is not how long the factory survived. It is what it achieved during the years when the Island's usual means of earning a living had all but disappeared.
+
+When the visitors stopped coming, Manx Industries gave hundreds of people a reason to stay.
