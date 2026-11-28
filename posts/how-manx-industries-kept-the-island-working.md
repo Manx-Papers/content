@@ -2,7 +2,7 @@
 title: "How do you save an island when the tourists stop coming?"
 date: 2026-12-03
 summary: "When the First World War devastated Manx tourism, a Douglas Methodist minister and his wife set about finding work for the Island's women. Their little knitting scheme grew into a remarkable wartime industry."
-tags: [First World War, Manx Industries, Douglas, tourism, Steam Packet, industry, Methodist Church, women's history]
+tags: [First World War, Manx Industries, Douglas, tourism, Steam Packet, industry, Methodist Church, "women's history", economics]
 sources:
   - url: /items/IME/IME-1916-10-14/0004/record/68
     label: "Isle of Man Examiner, 14 October 1916: 1916 Season Arrivals"
@@ -56,7 +56,7 @@ That was the reality facing Douglas in 1915. [The Harbour Commissioners' figures
 - **1915:** approximately 34,000
 - **1916:** 52,500
 
-![1916 season arrivals](section:IME/IME-1916-10-14/0004/block/R00068-B001?highlight=1915+1913 "The scale of the collapse in passenger arrivals at Douglas.")
+![1916 season arrivals](section:IME/IME-1916-10-14/0004/block/R00068-B001?highlight="1915+33,768+1914+404,451+1913+615,726" "The scale of the collapse in passenger arrivals at Douglas.")
 
 Even those figures flatter the wartime holiday trade: they include soldiers and sailors coming home on leave, although they exclude enemy prisoners arriving for internment and men arriving or departing on military duty.
 
@@ -102,7 +102,7 @@ Copeland-Smith was from Leicester, a city with a long association with the hosie
 
 The enterprise [began in a vestry at Victoria Street Chapel](/items/MNH/MNH-1915-09-29/0004/record/153) in the summer of 1915 and soon moved into Noble's Hall. Within nine weeks, the little operation had become a factory employing about 75 girls. Some of the women, after only a few weeks of training, were already producing two dozen pairs of socks a day.
 
-![Self-help in the Isle of Man](section:IME/IME-1915-09-11/0003/block/R00080-B000)
+![Self-help in the Isle of Man](section:IME/IME-1915-09-11/0003/block/R00080-B001?highlight="large+preponderance+of+females"+"Manxland+has+virtually+no+industries"+"girls+and+women+are+idle+and+largely+penniless")
 
 ![A sock factory in Douglas](section:IME/IME-1915-09-11/0003/block/R00080-B002?highlight="two+dozen+pairs+of+socks+a+day" "The women quickly learnt to use the knitting machines.")
 
@@ -116,29 +116,27 @@ The Methodist Recorder, [reprinted in Mona's Herald](/items/MNH/MNH-1915-09-29/0
 
 And in the middle of all this, he received a letter from Queen Alexandra, the King's mother. She wanted to buy some of the Manx socks. [The Examiner reported](/items/IME/IME-1915-09-18/0004/record/111) that her order was for two dozen pairs.
 
-![Queen Alexandra orders Manx socks](section:MNH/MNH-1915-09-29/0004/block/R00153-B002?highlight="The+Queen+Mother+did+not+merely+write"+"but+also+placed+a+substan-+tial+erder+for+the+socks+that+are+being+made")
+![Queen Alexandra orders Manx socks](section:MNH/MNH-1915-09-29/0004/block/R00153-B002?highlight="expressing+her+good+wishes+for+the+scheme+but+also+placed+a+substantial+erder+for+the+socks+that+are+being+made")
 
 ## Should a subsidised organisation be allowed to compete for trade?
 
 Not everyone was happy with the success of Manx Industries. In October 1915, when the Government sought 6,000 overcoats for the prisoners interned at Knockaloe, the association was reported to have [won the bulk of the order — 5,000 coats](/items/IMT/IMT-1915-10-23/0005/record/185). Douglas tradesmen questioned whether this amounted to unfair competition. The association paid no rent for Noble's Hall, was not bound by trade union rules or required to pay standard wages, and had no management costs. They also doubted whether unskilled labour could produce a garment as difficult to make as an overcoat. [A shop assistant later made the same complaint in the Times](/items/IMT/IMT-1915-10-30/0010/record/262).
 
-![Overcoats for aliens](section:IMT/IMT-1915-10-23/0005/block/R00185-B000)
+![Overcoats for aliens](section:IMT/IMT-1915-10-23/0005/block/R00185-B002?highlight="Association+has+secured+the+order+for+5,000")
 
 The Government's response was that the association had tendered the lowest price, submitted the best sample of cloth and undertaken to have the coats made by Manx labour on the Island. Acceptance was conditional on a satisfactory sample coat.
 
+![The terms on which Manx Industries competed](section:IMT/IMT-1915-10-23/0005/block/R00185-B003?highlight="in+Noble’s+Hall+free+of+rent+and+they+ate+not+bound+by+Trade+Union+rules+nor+are+they+bound+to+pay+standard+wages")
+
 [Copeland-Smith replied in the following week's Times](/items/IMT/IMT-1915-10-30/0010/record/262). He maintained that the association had consistently paid at least 50 per cent more than the trade union rate for sock-making, and that the cost of training inexperienced workers offset the savings in management expenses. He argued that the competing tradesmen intended to have the coats made across the water, whereas his scheme would keep approximately £1,000 in wages in Douglas. The tradesmen disputed his account, and a shop assistant feared that securing work for women might cost men their jobs. It was an argument about how best to keep employment on the Island at a time when almost every business was struggling.
 
-![Copeland-Smith explains the overcoat contract](section:IMT/IMT-1915-10-30/0010/block/R00262-B002?highlight="secure+the+work+for+local+women")
+![Copeland-Smith explains the overcoat contract](section:IMT/IMT-1915-10-30/0010/block/R00262-B002?highlight="we+satisiied+ourselves+that+none+of+the+tradesmen+who+were+tendering+intended+to+make+the+garments+in+Douglas")
 
 ## From holiday entertainment to wartime factory
 
 Noble's Hall could not accommodate the expanding venture indefinitely. It was also [needed for the Free Dinners Fund](/items/IMT/IMT-1915-09-04/0010/record/269). By January 1916 the directors had obtained a temporary tenancy of Derby Castle. [The Times reported](/items/IMT/IMT-1916-01-22/0006/record/76) that the association had secured enough Army and Navy contracts to provide work for 750 people during the year, with an anticipated wage bill of at least £30,000.
 
-![Industrial development in Douglas](section:IMT/IMT-1916-01-22/0006/block/R00076-B002?highlight="Derby+Castle" "A large entertainment venue was to become a factory.")
-
 By February, [workmen had been fitting out Derby Castle](/items/IME/IME-1916-02-12/0008/record/177). The Manx Electric Railway's staff installed power and lighting; local joiners Killip and Callister made large tables and carried out the necessary alterations. A place associated with the holiday crowds was being made ready for hundreds of women to earn a living precisely because those crowds were absent.
-
-![Industry at Derby Castle](section:IME/IME-1916-02-12/0008/block/R00177-B000)
 
 A [remarkable photograph published in the Examiner in 1937](/items/IME/IME-1937-09-24/0010/record/307) shows what that transformation looked like.
 
@@ -191,7 +189,7 @@ In October 1919, Tynwald formally expressed its appreciation. G. Fred Clucas tol
 
 Not everyone thought Copeland-Smith alone should receive the credit; some members argued that other people who had given their time and energies to war work should also be recognised. The motion was carried, with Mrs Copeland-Smith's name included. [Mona's Herald printed the debate](/items/MNH/MNH-1919-10-22/0005/record/76).
 
-![Rev. Copeland Smith's war work](section:MNH/MNH-1919-10-22/0005/block/R00076-B000)
+![Rev. Copeland Smith's war work](section:MNH/MNH-1919-10-22/0005/block/R00076-B001?highlight="representing+the+Manx+nation+do+hereby+express+its+warm+admiration+of+the+deep+gratitude+to+the+Rev.+Copeland+Smith")
 
 ## What happened when peace returned?
 
