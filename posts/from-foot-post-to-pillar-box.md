@@ -113,7 +113,7 @@ A wall box appeared on [Bowring Road in Ramsey](/items/TMS/TMS-1859-02-26/0012/r
 
 The growing network did not mean that everyone had a good service. In 1856, the postmaster at Port St Mary [gave up the job](/items/TMS/TMS-1856-09-20/0012/record/341) because he was paid just £3 a year. No competent replacement could be found for that salary, leaving residents unable even to buy a stamp locally. They had to send their letters and money together to Castletown.
 
-![The postmaster's three-pound annual salary](section:TMS/TMS-1856-09-20/0012/block/R00341-B001?highlight="£3+per+annum")
+![The postmaster's three-pound annual salary](section:TMS/TMS-1856-09-20/0012/block/R00341-B001?highlight="per+annum")
 
 In 1865, the post office at Kirk Bride was [closed and replaced with a wall box](/items/MNH/MNH-1865-09-13/0003/record/309). Mona's Herald was unimpressed: residents could no longer buy stamps, consult the Postal Guide or collect letters that the postman could not deliver.
 
