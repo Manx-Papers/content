@@ -10,6 +10,8 @@ sources:
     label: "Manxman, 21 January 1899: The Manx Postal Service – A Concise History, Part I"
   - url: /items/TMN/TMN-1899-01-28/0004/record/71
     label: "Manxman, 28 January 1899: The Manx Postal Service – A Concise History, Part II"
+  - url: /items/TMN/TMN-1899-02-18/0002/record/1
+    label: "Manxman, 18 February 1899: The Manx Postal Service – A Concise History, Part III"
   - url: /items/MNB/MNB-1841-12-25/0003/record/48
     label: "Manx Liberal, 25 December 1841: Public Testimonial"
   - url: /items/MNH/MNH-1837-09-05/0003/record/18
