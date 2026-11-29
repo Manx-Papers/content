@@ -36,7 +36,7 @@ sources:
 ---
 A century ago, Hall Caine was a household name. Today, outside the Isle of Man, relatively few people have even heard of him. Yet in his day he was one of the world's most popular novelists, a literary celebrity whose fame rivalled that of Charles Dickens. When he died in 1931, the [Ramsey Courier](/items/RYC/RYC-1931-09-04/0002/record/25) put worldwide sales of his novels at nearly ten million copies.
 
-One of his greatest successes was *The Manxman*, published in 1894. Written after he made his home at Greeba Castle, it centres on a love triangle: Pete, a fisherman born out of wedlock; his childhood friend and cousin Philip, destined to become Deemster; and Kate, the barmaid they both love. It became an international bestseller.
+One of his greatest successes was *The Manxman*, published in 1894. Written after he made his home at Greeba Castle, it centres on a love triangle: Pete, a fisherman born out of wedlock; his childhood friend and cousin Philip, a lawyer destined to become Deemster; and Kate, the barmaid they both love. It became an international bestseller.
 
 So when a film company came to the Island in 1916 to bring the novel to the screen, it was a very big deal indeed. So big, in fact, that we held a second Tynwald Day.
 
