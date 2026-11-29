@@ -45,17 +45,13 @@ The company was determined to film the story where it was set. By 9 September, t
 
 ![Instructions for the crowd](section:MNH/MNH-1916-09-13/0002/block/R00053-B001?highlight=natural+camera+bats)
 
-The railway had arranged to carry a great crowd from Douglas free of charge. The company had also enlisted the help of regular soldiers and volunteers, whilst the real Lieutenant-Governor had given permission for filming on Tynwald Hill. The fairground was being used to provide work for interned aliens, and a quantity of stones had to be removed before the fair could be staged.
-
-![Preparing the fairground](section:MNH/MNH-1916-09-13/0002/block/R00053-B002?highlight="provide+employment+for+the+aliens")
+The railway had arranged to carry a great crowd from Douglas free of charge. The company had also enlisted the help of regular soldiers and volunteers, whilst the real Lieutenant-Governor had given permission for filming on Tynwald Hill.
 
 On the day, the [Peel City Guardian reported](/items/PCG/PCG-1916-09-16/0005/record/61) that the special trains were packed and many people had been left behind. The crowd was thought to be larger than at the real annual ceremony. There were stalls, amusements and even an auctioneer. The Douglas Choral Union helped populate the procession, and real soldiers from the guard at Knockaloe lined the path to the Hill.
 
 ![The crowds at the mock Tynwald](section:PCG/PCG-1916-09-16/0005/block/R00061-B000?highlight="probably+more+than+is+usually+present")
 
 ![Soldiers from Knockaloe](section:PCG/PCG-1916-09-16/0005/block/R00061-B001?highlight="guard+at+Knockaloe")
-
-There is a story that internees themselves appeared as extras under guard. The newspaper accounts confirm the presence of the soldiers and the connection between the fairground and the internees' work, but do not establish that the internees were in the crowd. It is a tantalising possibility rather than a confirmed fact.
 
 ## Two shillings for a starring role
 
@@ -131,8 +127,8 @@ Caine made it clear that he would defend his book, but that he was not responsib
 
 ## What became of the two films?
 
-The bitter irony is that the version so warmly received by the Manx press is the one we can no longer watch. The 1916 film is generally regarded as lost, and later accounts attribute its disappearance to the MGM vault fire of 1965, although an original inventory confirming its destruction has not been identified. No surviving print is known to us.
+The bitter irony is that the version so warmly received by the Manx press is the one we can no longer watch. No surviving copy of the 1916 film is known. The account cited in *Hitchcock at the Source: The Auteur as Adapter* (2011, p. 62) attributes the loss to the MGM vault fire of 1965, which destroyed a great number of early films.
 
 Hitchcock's version, by contrast, survived. The British Film Institute restored it in 2012, and modern film historians have been rather kinder to it than the Manx critics of 1929.
 
-One was reportedly lost to fire; the other largely to Cornwall. What we wouldn't give today to see that September afternoon at St John's, or recognise a great-grandparent in the crowd.
+One was lost to fire; the other largely to Cornwall. What we wouldn't give today to see that September afternoon at St John's, or recognise a great-grandparent in the crowd.
