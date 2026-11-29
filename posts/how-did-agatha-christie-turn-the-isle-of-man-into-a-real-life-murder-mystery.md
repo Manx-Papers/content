@@ -37,11 +37,13 @@ sources:
   - url: /items/IMT/IMT-1930-07-12/0007/record/299
     label: "Isle of Man Times, 12 July 1930: The Fourth Treasure"
 ---
-Imagine arriving in the Isle of Man for your summer holiday, armed not with a guidebook but with an Agatha Christie mystery. Somewhere on the Island was a little box worth £100. All you had to do was work out where it had been hidden.
+Many of us will remember the hunt for the Golden Queenie, which began with the Queenie Festival in 2009 and returned in subsequent years, including 2012. Some may also remember searching for Cadbury's Golden Egg in 1983–84, when a prize-winning certificate was found in Maughold churchyard.
 
-There was one catch: if you lived on the Isle of Man, you weren't allowed to enter.
+But did you know that back in 1930 the Isle of Man had a treasure hunt devised by none other than Agatha Christie?
 
-In 1930, the Island's tourism promoters had decided to [turn a detective story into a real-life treasure hunt](/items/IME/IME-1930-05-23/0005/record/209). And they had persuaded one of the best-known mystery writers in Britain to help them.
+Imagine arriving for your summer holiday armed not with a guidebook but with an Agatha Christie mystery. Hidden around the Island were four little boxes, each worth £100 to its finder. All you had to do was work out where they were.
+
+There was one catch: [if you lived on the Isle of Man, you weren't allowed to enter](/items/IME/IME-1930-05-23/0005/record/209).
 
 ![Manx Gold!](section:IMT/IMT-1930-05-17/0007/block/R00048-B003 "The name of Christie's specially commissioned mystery.")
 
