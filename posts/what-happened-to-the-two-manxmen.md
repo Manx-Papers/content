@@ -14,6 +14,18 @@ sources:
     label: "Isle of Man Examiner, 23 September 1916: Filming The Manxman — closing scenes"
   - url: /items/RYC/RYC-1916-09-29/0006/record/65
     label: "Ramsey Courier, 29 September 1916: Filming The Manxman — Mr Tucker's thanks"
+  - url: /items/IMT/IMT-1917-05-12/0009/record/71
+    label: "Isle of Man Times, 12 May 1917: The Manxman film — first production in London"
+  - url: /items/MNH/MNH-1917-08-08/0003/record/29
+    label: "Mona's Herald, 8 August 1917: The Manxman — first public exhibition"
+  - url: /items/IMT/IMT-1917-08-11/0009/record/88
+    label: "Isle of Man Times, 11 August 1917: The Manxman film — exhibition at Villa Marina"
+  - url: /items/IME/IME-1917-08-18/0002/record/4
+    label: "Isle of Man Examiner, 18 August 1917: Villa Marina"
+  - url: /items/IMT/IMT-1917-08-18/0006/record/200
+    label: "Isle of Man Times, 18 August 1917: The late train to Port Erin"
+  - url: /items/RYC/RYC-1917-09-07/0003/record/64
+    label: "Ramsey Courier, 7 September 1917: The Manxman in England"
   - url: /items/IME/IME-1928-04-27/0007/record/215
     label: "Isle of Man Examiner, 27 April 1928: Another filming of The Manxman"
   - url: /items/IME/IME-1928-08-31/0012/record/260
@@ -75,6 +87,42 @@ Tucker, though, went home with nothing but praise for the Manx people. In a [let
 
 ![Tucker thanks the Manx people](section:RYC/RYC-1916-09-29/0006/block/R00065-B002?highlight="camera+cannot+portray+the+hearts+of+its+people")
 
+## The Island sees itself on screen
+
+In May 1917, the [Isle of Man Times](/items/IMT/IMT-1917-05-12/0009/record/71) reported that a trade screening at the New Gallery Theatre in Regent Street, London, had attracted more than a thousand people, including Hall Caine himself. The film received prolonged applause, particularly for the Tynwald ceremony and the Mhelliah, or harvest feast.
+
+![Applause at the London trade screening](section:IMT/IMT-1917-05-12/0009/block/R00071-B001?highlight="received+with+prolonged+applause")
+
+Then came the Manx public's chance to see the result. Fred Buxton had secured the Island's exhibition rights for Bank Holiday week, and on Monday, 6 August 1917, the film was shown at Villa Marina. According to [Mona's Herald](/items/MNH/MNH-1917-08-08/0003/record/29), this was its first public exhibition, ahead of its general release in England in September.
+
+The Herald's reviewer, signing himself T. K., had watched some of the filming the previous autumn. He recognised the special pleasure of watching a film in which you might spot your neighbours, your acquaintances or even yourself.
+
+![Manx folk on the cinema screen](section:MNH/MNH-1917-08-08/0003/block/R00029-B001?highlight="neighbours+and+acquaintances")
+
+The steamer *Douglas* sailed out of the bay, waves broke against the rocks at Niarbyl, and the scenes at Gansey Point featured Port St Mary's breakwater. At the Mhelliah, the harvest girls tied Philip with a straw rope, giving an old Manx custom an international audience.
+
+The reviewer considered the Tynwald scene an unqualified success. Among the local faces he recognised in the procession was W. Ralph Hall Caine, the novelist's younger brother, playing the Bishop of Sodor and Man.
+
+![Hall Caine's brother appears as the Bishop](section:MNH/MNH-1917-08-08/0003/block/R00030-B002?highlight="Ralph+Hall+Caine")
+
+The Herald felt the Island could be proud not just of the way its natural beauty had been portrayed, but of the way its people had been represented.
+
+![A film the Island could be proud of](section:MNH/MNH-1917-08-08/0003/block/R00030-B003?highlight="The+Island+can+he+proud")
+
+The [Isle of Man Times of 11 August 1917](/items/IMT/IMT-1917-08-11/0009/record/88) was equally enthusiastic. The Governor and Lady Raglan attended the opening afternoon's performance, and the paper said the two-hour film held residents and visitors spellbound. The reviewer particularly praised the acting and the pains taken to recreate the crowds and the ceremonial at Tynwald Hill.
+
+![The Times praises the original Manxman](section:IMT/IMT-1917-08-11/0009/block/R00088-B003?highlight=splendid+artistry)
+
+There was even a little awards ceremony of sorts. At the penultimate showing, on Saturday, 11 August, as the [Examiner reported](/items/IME/IME-1917-08-18/0002/record/4) the following week, the baby who had proved such a hit in the film was brought onto the stage. Buxton presented the little boy with a silver cup on behalf of the film's proprietors and gave him a doll himself. The final Sunday performance raised £25 for disabled Manx soldiers and sailors.
+
+![A silver cup for the youngest film star](section:IME/IME-1917-08-18/0002/block/R00004-B000?highlight="silver+cup")
+
+So many people had stayed in Douglas to see the picture that the [Times even reported](/items/IMT/IMT-1917-08-18/0006/record/200) that the late train to Port Erin on Saturday needed two engines.
+
+The response beyond the Island was encouraging too. In September, the [Ramsey Courier](/items/RYC/RYC-1917-09-07/0003/record/64) reproduced a glowing notice from the English press, praising the fidelity with which the Island had been depicted and claiming that more than 8,000 people had taken part in the big scenes. Whether or not that figure was inflated, the spectacle had clearly made an impression.
+
+![The Manxman impresses audiences in England](section:RYC/RYC-1917-09-07/0003/block/R00064-B001?highlight="never+been+shown+with+so+much+fidelity")
+
 ## Enter Alfred Hitchcock
 
 In April 1928, the [Examiner announced](/items/IME/IME-1928-04-27/0007/record/215) that British International had acquired the film rights for £5,000. The exterior scenes were to be filmed on the Island as close as possible to the actual settings of the novel.
@@ -105,7 +153,7 @@ Film historian Charles Barr, writing for the 2022 Pordenone Silent Film Festival
 
 ## A film that failed
 
-When the film finally reached the Island's cinemas in August 1929, the [Isle of Man Times](/items/IMT/IMT-1929-08-24/0004/record/89) was not impressed.
+Remember how the Isle of Man Times had praised Tucker's film in August 1917? When Hitchcock's version reached the Island's cinemas twelve years later, the [very same newspaper](/items/IMT/IMT-1929-08-24/0004/record/89) was not impressed.
 
 ![A criticism of The Manxman](section:IMT/IMT-1929-08-24/0004/block/R00089-B000)
 
