@@ -134,7 +134,7 @@ Council houses were only one part of the solution. The Island had a government-a
 
 Under the [arrangements debated in April 1949](/items/IMT/IMT-1949-04-30/0003/record/202), a house costing £2,000, excluding land, could attract a £200 grant and a £400 interest-free loan, repayable over 25 years. A conventional mortgage could provide up to 60 per cent of the cost, with the applicant making up the balance. The maximum eligible construction cost was £2,500. There were residency requirements, with special provisions for ex-servicemen, merchant seamen and their widows.
 
-![The grant and interest-free loan](section:IMT/IMT-1949-04-30/0003/block/R00202-B000?highlight=£250+£500)
+![The grant and interest-free loan](section:IMT/IMT-1949-04-30/0003/block/R00202-B000?highlight=250+500)
 
 There was a catch. Some existing homeowners had used the original scheme to build a new home, then sold their old one at a profit. The eligibility rules were tightened.
 
