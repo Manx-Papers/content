@@ -36,8 +36,8 @@ sources:
     label: "Isle of Man Times, 17 February 1951: Willaston takes shape (photograph)"
   - url: /items/IMT/IMT-1951-02-17/0007/record/117
     label: "Isle of Man Times, 17 February 1951: First thoroughfare at Willaston (photograph)"
-  - url: /items/IMT/IMT-1952-04-19/0005/record/109
-    label: "Isle of Man Times, 19 April 1952: Gradually Solving the Housing Problem"
+  - url: /items/IMT/IMT-1952-04-19/0005/record/107
+    label: "Isle of Man Times, 19 April 1952: Gradually Solving the Housing Problem – Builders Ready to Tender for Small Jobs"
   - url: /items/MNH/MNH-1952-10-07/0001/record/0
     label: "Mona's Herald, 7 October 1952: 2,278 Post-War Houses Built"
   - url: /items/IMT/IMT-1953-08-22/0007/record/226
@@ -192,9 +192,11 @@ In four years the annual output had increased more than sevenfold. By June 1952,
 
 It was expensive. The [1951 housing progress report](/items/IME/IME-1951-07-13/0004/record/165) set out payments over five years of £979,484 from the Accumulated Fund, £417,260 from the Income Tax Fund and £45,644 from the Agricultural Improvements Fund. Together that amounted to over £1.44 million.
 
-For local authority schemes approved from June 1950, the [Government changed its method of financing](/items/IMT/IMT-1952-04-19/0005/record/109) from a contribution to capital costs to a grant towards the annual shortfall. In 1952 the Board said subsidised rents covered only a third of the economic cost, and argued that rents would need to rise.
+For local authority schemes approved from June 1950, the [Government changed its method of financing](/items/IMT/IMT-1952-04-19/0005/record/107) from a contribution to capital costs to a grant towards the annual shortfall. In 1952 the Board said subsidised rents covered only a third of the economic cost, and argued that rents would need to rise.
 
-The Board also sought cheaper designs. In Arbory, a new two-bedroom house was to cost £1,676 and a three-bedroom house £1,982. Its chairman, J. F. Crellin, explained that they had "cut out the frills".
+The Board also sought cheaper designs. In Arbory, a new two-bedroom house was to cost £1,676 and a three-bedroom house £1,982. Its chairman, J. F. Crellin, [explained the thinking behind the new designs](/items/IMT/IMT-1952-04-19/0005/record/107).
+
+![Cut out the frills](section:IMT/IMT-1952-04-19/0005/block/R00107-B001?highlight="cut+out+the+frills")
 
 ## An Island-wide transformation
 
