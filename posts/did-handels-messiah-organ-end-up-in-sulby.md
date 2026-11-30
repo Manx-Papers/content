@@ -1,6 +1,6 @@
 ---
 title: "Did the organ on which Handel first performed Messiah end up in Sulby?"
-date: 2026-12-07
+date: 2026-12-01
 summary: "A second-hand organ from Dublin, a 200-year-old Manx rumour and a rather intriguing keyboard in Sulby. Could they be connected to the first performance of Handel's Messiah?"
 tags: [Douglas, Sulby, music, churches, Methodism, 1700s, 1800s]
 sources:
