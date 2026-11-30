@@ -30,6 +30,8 @@ sources:
     label: "Isle of Man Examiner, 7 October 1927: Port St. Mary Commissioners"
   - url: /items/IMT/IMT-1929-06-29/0006/record/319
     label: "Isle of Man Times, 29 June 1929: Hello, England!"
+  - url: /items/IME/IME-1929-06-28/0008/record/96
+    label: "Isle of Man Examiner, 28 June 1929: Hello, England"
   - url: /items/IMT/IMT-1929-06-29/0006/record/318
     label: "Isle of Man Times, 29 June 1929: The First Commercial Call"
   - url: /items/RYC/RYC-1929-07-04/0006/record/65
@@ -129,7 +131,7 @@ The Lieutenant Governor, Sir Claude Hill, interrupted a debate in Tynwald to mak
 
 ![Hello, England!](section:IMT/IMT-1929-06-29/0006/block/R00319-B007)
 
-[The Times printed the conversation](/items/IMT/IMT-1929-06-29/0006/record/319). Both men spoke of the advantages the new service would bring, and the Postmaster-General formally declared the cable open. The Mayor of Douglas subsequently exchanged greetings with the Lord Mayor of Liverpool.
+[The Times printed the conversation](/items/IMT/IMT-1929-06-29/0006/record/319). The ceremony did not go entirely to plan: [the Examiner reported](/items/IME/IME-1929-06-28/0008/record/96) that the operator’s promised half-minute wait lasted nearly a quarter of an hour, and the line went dead halfway through the Governor’s speech. He eventually hung up and allowed the debate to resume until communication was restored. Both men spoke of the advantages the new service would bring, and the Postmaster-General formally declared the cable open. The Mayor of Douglas subsequently exchanged greetings with the Lord Mayor of Liverpool.
 
 The newspaper itself claimed the distinction of making [the first commercial call](/items/IMT/IMT-1929-06-29/0006/record/318), asking for the Daily Mail's news desk on London Central 6000. Its editor explained that the new cable ran some 63 miles from Norbreck, near Blackpool, to Port Grenaugh. A repeater station amplified the signal after it reached the Island.
 
