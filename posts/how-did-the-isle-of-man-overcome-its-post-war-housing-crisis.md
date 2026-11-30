@@ -1,6 +1,6 @@
 ---
 title: "How did the Isle of Man overcome its post-war housing crisis?"
-date: 2027-01-01
+date: 2026-12-01
 summary: "Overcrowding, spiralling building costs and thousands waiting for a home: how the Island turned wartime huts, public housing estates and government-backed private building into a remarkable housing drive."
 tags: [housing, economics, post-war, local government, Douglas, Castletown, Ramsey, Peel, 1940s, 1950s]
 sources:
