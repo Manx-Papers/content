@@ -1,7 +1,7 @@
 ---
-title: "Was Manx worth saving?"
+title: "Who were the Victorians who refused to let Manx die?"
 date: 2026-12-13
-summary: "In 1898, Manx newspaper readers argued over whether their ancestral language was worth saving. Within a year, volunteers, scholars and the Speaker of the House of Keys were putting an ambitious plan into action."
+summary: "Meet the people who fought to keep Manx alive in the late Victorian and early Edwardian years, from an anonymous newspaper correspondent to the Speaker of the House of Keys and the volunteers who turned their ideas into action."
 tags: [Manx language, Culture, Education, Peel, Douglas, 1890s, 1900s]
 sources:
   - url: /items/MNH/MNH-1886-10-13/0003/record/39
@@ -31,7 +31,7 @@ sources:
 ---
 Would learning Manx help you earn a living? Was there any room for it in an already crowded school timetable? And if almost everyone spoke English, why bother trying to save it?
 
-These might sound like modern arguments, but they were being made in the pages of the [Isle of Man Examiner in September 1898](/items/IME/IME-1898-09-10/0003/record/216). What makes the debate particularly poignant is that Manx was then still a language which people had grown up speaking, and the opportunity to pass it on to another generation was slipping away.
+These might sound like modern arguments, but they were being made in the pages of the [Isle of Man Examiner in September 1898](/items/IME/IME-1898-09-10/0003/record/216). What makes the debate particularly poignant is that Manx was then still a language which people had grown up speaking, and the opportunity to pass it on to another generation was slipping away. In the last years of Queen Victoria’s reign and the early years of Edward VII’s, a remarkable group of people set about trying to change that.
 
 ## A plea from a little Manxman
 
@@ -129,6 +129,6 @@ The census had found that about one person in twelve spoke Manx. But although Jo
 
 ![The report to the Pan-Celtic Congress](section:PCG/PCG-1904-09-10/0002/block/R00005-B000?highlight="1+in+12")
 
-Was Manx worth saving? The Victorian campaigners answered that question not simply with speeches, but with classes, books, competitions and their own time and money. They understood that a language could have a value beyond what it might earn its speakers.
+Who were the Victorians who refused to let Manx die? They were people like William Quayle, A. W. Moore and Canon Savage, who made the case for its survival; Sophia Morrison, Edmund Goodwin and J. J. Kneen, who turned that ambition into practical work; and the native speakers, volunteer teachers and learners who gave their time to the cause.
 
-And perhaps the most important thing about their ambition was that they wanted Manx to be a language for the next generation, not just a reminder of the last.
+Their ambition was to keep Manx a language for the next generation, not just a reminder of the last.
