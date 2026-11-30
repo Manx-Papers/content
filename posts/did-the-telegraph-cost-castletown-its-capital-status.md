@@ -30,14 +30,24 @@ sources:
     label: "Isle of Man Times, 3 September 1870: Telegraph Comforts"
   - url: /items/MNH/MNH-1871-06-28/0005/record/120
     label: "Mona's Herald, 28 June 1871: Postal Arrangements"
+  - url: /items/TMS/TMS-1859-03-19/0005/record/68
+    label: "Manx Sun, 19 March 1859: Report of the Royal Commissioners on Harbours of Refuge, Isle of Man"
+  - url: /items/MNH/MNH-1861-08-07/0003/record/273
+    label: "Mona's Herald, 7 August 1861: Celebration of the Foresters' Society"
+  - url: /items/IMT/IMT-1874-11-28/0004/record/26
+    label: "Isle of Man Times, 28 November 1874: House of Keys"
+  - url: /items/TMS/TMS-1874-11-28/0004/record/15
+    label: "Manx Sun, 28 November 1874: House of Keys"
 ---
 In 1859, as the Isle of Man prepared to join the electric telegraph network, [Mona's Herald issued a warning to Castletown](/items/MNH/MNH-1859-04-20/0003/record/66). If the town failed to invest in the new technology, it might find itself losing the seat of government to Douglas.
 
-It was a striking prediction. But the telegraph was only the latest chapter in a remarkably long struggle over which town should be the capital.
+It was a striking prediction. But the telegraph was only the latest chapter in a struggle that had begun decades earlier. And when the Keys eventually left Castletown, one of the inconveniences they complained about was the train timetable.
+
+Castletown's position had made sense when government centred on Castle Rushen, the fortified residence of the Lords of Man. As [Lieutenant-Governor Charles Hope later explained](/items/TMS/TMS-1860-08-25/0004/record/20), that was why the government and courts were established there. But a fortress well suited to the needs of a medieval ruler was not necessarily the best location for the administration of a nineteenth-century island.
 
 ## Douglas or Peel?
 
-In 1799, sixty years before the submarine cable arrived, the principal inhabitants of Douglas petitioned the Duke of Atholl to move the government. Their petition, [reprinted in the Manx Sun in 1860](/items/TMS/TMS-1860-06-09/0004/record/206), argued that Douglas was more centrally placed, had more inhabitants than the other towns combined and was the Island's commercial centre. They also claimed that the government buildings in Castletown were beyond worthwhile repair.
+In 1799, sixty years before the submarine cable arrived, the principal inhabitants of Douglas petitioned the Duke of Atholl to move the government. Their petition, [reprinted in the Manx Sun in 1860](/items/TMS/TMS-1860-06-09/0004/record/206), argued that Douglas was more centrally placed, had more inhabitants than any of the other towns and was the Island's commercial centre. They also claimed that the government buildings in Castletown were beyond worthwhile repair.
 
 ![Douglas makes its case in 1799](section:TMS/TMS-1860-06-09/0004/block/R00206-B001?highlight=population+commerce "The petition set out the arguments for moving the government.")
 
@@ -59,13 +69,19 @@ Castletown had plenty of advantages, the writer argued, but it could hardly expe
 
 ## The importance of the harbour
 
-Douglas had become the Island's principal gateway to Britain. The arrival of steamships magnified that advantage, but the harbour story is more complicated than simply saying that Douglas had a deep-water port and Castletown did not. A [history of Manx harbours published by the Manx Electric Railway Society](https://mers.org.im/pages/index/view/id/273/Ports%20%26%20Harbours) describes the tidal character of Douglas's early berths and the successive improvements made to its harbour.
+Douglas had become the Island's principal gateway to Britain. But was it simply because Douglas had a deep-water harbour and Castletown did not?
+
+The evidence is more interesting. The [report of the Royal Commissioners on Harbours of Refuge](/items/TMS/TMS-1859-03-19/0005/record/68), published in the Manx Sun in March 1859, complained of a complete lack of deep-water harbours on the Island. Even at Douglas, the chief port, passengers still faced the inconvenience and danger of landing in open boats.
+
+![The Royal Commissioners on the Island's harbours](section:TMS/TMS-1859-03-19/0005/block/R00068-B000?highlight=%22total+absence+of+deep-water+harbours%22)
+
+The commissioners nevertheless identified Douglas as the leading commercial port and the principal route for Liverpool passengers and mails. Its importance justified further investment in shelter and landing facilities. As A. W. Moore later recorded in his [History of the Isle of Man (1900)](https://www.isle-of-man.com/manxnotebook/fulltext/hist1900/ch42_4.htm), they recommended a refuge harbour at Douglas estimated to cost £100,000, and a pier at Castletown estimated at £15,000.
 
 Castletown did try to compete. In September 1854, [the Manx Sun described improvements to its harbour](/items/TMS/TMS-1854-09-09/0004/record/15) for the Castletown company's new steamer, the *Ellan Vannin*. A channel was being excavated so that small boats could reach the pier at low water to embark and land passengers. A report in the same issue celebrated a remarkably fast round trip to Liverpool, with the steamer returning to the anchorage in Castletown Bay.
 
-![Improving Castletown harbour](section:TMS/TMS-1854-09-09/0004/block/R00015-B005?highlight=low+water "Landing passengers from steamers was not always straightforward.")
+![Improving Castletown harbour](section:TMS/TMS-1854-09-09/0004/block/R00015-B005?highlight=%22low+water%22 "Landing passengers from steamers was not always straightforward.")
 
-The town had not surrendered its commercial ambitions. But Douglas's established shipping connections and much larger market gave it a substantial advantage.
+Douglas's advantage was not simply a naturally superior harbour. It was the established concentration of shipping, commerce, passengers and mails, which in turn encouraged further investment in the port.
 
 ## The telegraph warning
 
@@ -105,9 +121,15 @@ In [a letter to the Home Secretary dated 14 June 1860](/items/TMS/TMS-1860-08-25
 
 But moving his house alone would not solve the problem. The higher courts over which he presided, the Rolls Office, the Council and Keys, the gaol and other government establishments were all at Castletown. Separating the Governor from them would simply oblige people to travel to both towns. Moving the whole apparatus would cost money.
 
+The matter reached Westminster. The [1861 parliamentary correspondence](https://www.isle-of-man.com/manxnotebook/history/pp1861.htm), transcribed on the Manx Notebook, shows the Home Office consulting the Treasury about providing a residence in Douglas. Officials recognised that this would effectively amount to a transfer of the seat of government. The question was not merely one of the Governor's personal preference.
+
+By July 1861, Hope's successor, Francis Pigott, was living at Villa Marina. [Mona's Herald described a procession of members of the Foresters' Society](/items/MNH/MNH-1861-08-07/0003/record/273) visiting him there, marching around the lawn and cheering the Governor and his wife. Government had acquired a new centre of gravity, even before its institutions had all moved.
+
 ## The Keys debate the move
 
-In October 1867, with an elected House of Keys and greater control over the Island's revenues, the issue was brought before the House by acting Speaker G. W. Dumbell – one of the same men who had established the telegraph company.
+In October 1867, the issue was brought before the newly elected House of Keys by acting Speaker G. W. Dumbell – one of the same men who had established the telegraph company.
+
+The political and financial circumstances had changed. As [Tynwald's history of the 1866 reforms](https://tynwald.org.im/history/revestment) explains, increased customs duties were agreed in return for funds for Manx public works, alongside the introduction of elections to the Keys. The first election took place in April 1867. The Island was now in a stronger position to finance the removal.
 
 The [report of the debate in Mona's Herald](/items/MNH/MNH-1867-10-30/0007/record/134) records his argument that Douglas had become the principal port and that the greater part of the Island's business was already conducted there. He cited the 1851 census: Castletown had 2,365 inhabitants, compared with 12,389 in Douglas.
 
@@ -129,6 +151,16 @@ The decision to move did not immediately settle how it would be paid for. At [Ty
 
 Meanwhile, the telegraph ceased to be a distinction between the towns. [By September 1870](/items/IMT/IMT-1870-09-03/0005/record/79), postal telegraph offices had opened in all four principal towns, and [further expansion was announced in 1871](/items/MNH/MNH-1871-06-28/0005/record/120).
 
-The transfer of government was gradual. [Tynwald's own history](https://tynwald.org.im/about/house-of-keys) records that the Keys held most sittings in Douglas from the 1860s and ceased using their Castletown building in 1874. In 1879 they acquired their present premises, part of the former Bank of Mona.
+The transfer of government was gradual. Brown's [Directory of 1894](https://www.isle-of-man.com/manxnotebook/fulltext/bd1894/p035.htm) retrospectively describes Governor Loch's arrangements for alternating court sittings from 1864, followed by legislative sittings. It also records a vote of £14,200 for new court and assembly accommodation in Douglas. [Castletown's heritage website](https://castletown.org.im/heritage/keys/douglas.html) describes the Keys' eventual departure in 1874.
 
-So why did Castletown lose its capital status? Douglas's importance as a port helped it become the commercial and population centre of the Island, and the telegraph reinforced that advantage. But the newspapers show that the argument for moving government had existed long before either the telegraph or regular steamship services. Public convenience, geography, the availability of buildings and the ability to finance the move all played their part. By the time the government followed, Douglas had already become the Island's capital in all but name.
+## The last sitting in Castletown
+
+On Thursday 26 November 1874, the Keys assembled in Castletown. They had six measures to consider and were unlikely to finish their business in a day. As the [Isle of Man Times reported two days later](/items/IMT/IMT-1874-11-28/0004/record/26), Dumbell suggested continuing in Douglas the next day. J. C. LaMothe complained that the train timetable made Castletown inconvenient: members would have to adjourn at about half past three or wait until after six.
+
+![The accommodation for the Keys](section:IMT/IMT-1874-11-28/0004/block/R00026-B002?highlight=%22The+hour+at+which+the+train+leaves%22)
+
+Jeffcott objected that the Douglas courthouse was an abominable place to meet and that the Keys ought to use their own building. The Governor, consulted by a deputation, was surprised that members wanted to abandon their recently refurbished accommodation. He gave permission for the next day's sitting in Douglas, but insisted that it should not set a precedent. The [Manx Sun's account](/items/TMS/TMS-1874-11-28/0004/record/15) records that members considered the expenditure on repainting and refurnishing their Castletown chamber a waste of public money.
+
+In the event, it was the last Keys sitting in Castletown. [Tynwald's institutional history](https://www.tynwald.org.im/about/house-of-keys) confirms that the old building ceased to be used in 1874, after years of sittings increasingly taking place in Douglas. The legislature eventually acquired accommodation in the former Bank of Mona.
+
+So why did Castletown lose its capital status? Douglas's importance as a port helped it become the commercial and population centre of the Island, and the telegraph reinforced that advantage. But the newspapers show that the argument for moving government had existed long before either the telegraph or regular steamship services. Public convenience, geography, the availability of buildings and the ability to finance the move all played their part. The need for a new Governor's residence, new financial arrangements and the sheer inconvenience of travelling to Castletown finally turned a long-standing ambition into reality. By the time the government followed, Douglas had already become the Island's commercial capital.
