@@ -1,6 +1,6 @@
 ---
 title: "Is a Manx pint different from an English pint?"
-date: 2026-12-01
+date: 2026-12-15
 summary: "From Victorian beer purity laws to a court case over a nine-ounce half-pint, the Island has long taken an interest in what goes into a glass of beer – and how much of it you get."
 tags: [Brewing, Beer, Tynwald, Tourism, Douglas, Castletown, 1900s, 1930s]
 sources:
