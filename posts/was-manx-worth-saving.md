@@ -2,7 +2,7 @@
 title: "Who were the Victorians who refused to let Manx die?"
 date: 2026-12-13
 summary: "Meet the people who fought to keep Manx alive in the late Victorian and early Edwardian years, from an anonymous newspaper correspondent to the Speaker of the House of Keys and the volunteers who turned their ideas into action."
-tags: [Manx language, Culture, Education, Peel, Douglas, 1890s, 1900s]
+tags: [Manx language, Culture, Education, Peel, Douglas, 1890s, 1900s, Manx Renaissance]
 sources:
   - url: /items/MNH/MNH-1886-10-13/0003/record/39
     label: "Mona's Herald, 13 October 1886: Revival of the Manx Language"
