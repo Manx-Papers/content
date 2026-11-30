@@ -24,6 +24,12 @@ sources:
     label: "Isle of Man Examiner, 7 June 1935: Brassards for Telegram Boys"
   - url: /items/MNH/MNH-1929-07-03/0008/record/63
     label: "Mona's Herald, 3 July 1929: Mainland Telephone Service Opens"
+  - url: /items/IMT/IMT-1944-11-18/0006/record/94
+    label: "Isle of Man Times, 18 November 1944: Douglas News (Death of George Bridson)"
+  - url: /items/RYC/RYC-1905-06-16/0006/record/68
+    label: "Ramsey Courier, 16 June 1905: Death of Mr Samuel Harris"
+  - url: /items/IME/IME-1937-02-19/0007/record/84
+    label: "Isle of Man Examiner, 19 February 1937: Island’s Most Ill-Fated Enterprise"
 ---
 Imagine arriving in Douglas for your summer holiday, only to discover that you cannot send a message home to say you have arrived safely. In April 1859, [*Mona's Herald*](/items/MNH/MNH-1859-04-20/0003/record/66) told of a London banker who threatened to take the next boat back to Liverpool when he learnt there was no telegraph. Another visitor, a young woman who had promised to wire her arrival to her beloved John, declared that she would go home the following day.
 
@@ -31,7 +37,7 @@ It sounds rather like holidaymakers discovering that there is no mobile signal t
 
 ## A cable of our own
 
-The telegraph was not simply a service provided to the Island by a British company. After unsuccessful negotiations with mainland companies, three local businessmen, W. F. Moore, Samuel Harris and G. W. Dumbell, helped establish an independent Manx company. At its formation in November 1858, it had a proposed capital of £5,500, divided into £20 shares. The [*Manx Sun*](/items/TMS/TMS-1859-09-03/0015/record/101) was particularly proud that the undertaking was financed by the Island's own commercial community.
+The telegraph was not simply a service provided to the Island by a British company. After unsuccessful negotiations with mainland companies, three local businessmen helped establish an independent Manx company. The three men principally responsible were [William Fine Moore](/items/IMT/IMT-1944-11-18/0006/record/94), the Tromode sailcloth manufacturer who, according to [a later account of the flax industry](https://www.iomtoday.co.im/news/flax-a-lost-manx-industry-231732), built Cronkbourne Village; [Samuel Harris](/items/RYC/RYC-1905-06-16/0006/record/68), after whom Harris Promenade is named; and [George William Dumbell](/items/IME/IME-1937-02-19/0007/record/84), founder of the bank whose spectacular collapse would devastate the Island in 1900. At its formation in November 1858, it had a proposed capital of £5,500, divided into £20 shares. The [*Manx Sun*](/items/TMS/TMS-1859-09-03/0015/record/101) was particularly proud that the undertaking was financed by the Island's own commercial community.
 
 ![An independent Manx undertaking](section:TMS/TMS-1859-09-03/0015/block/R00101-B001?highlight=extra-insular+capitalists "The newspaper celebrated the Island's ability to finance its own connection.")
 
