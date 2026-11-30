@@ -222,11 +222,7 @@ The Island was not just building houses. By [July 1954](/items/MNH/MNH-1954-07-0
 
 In February 1955, the Examiner reported the results of the Local Government Board's latest survey. By the end of December 1954, **3,087 permanent homes** had been built since the war.
 
-![Three thousand houses built since the war](section:IME/IME-1955-02-11/0001/block/R00008-B000)
-
-![War ended](section:IME/IME-1955-02-11/0001/block/R00008-B001)
-
-![The housing drive in figures](section:IME/IME-1955-02-11/0001/block/R00008-B003?highlight=3.087+1,149+457+1,449)
+![The housing drive in figures](section:IME/IME-1955-02-11/0001/block/R00008-B003?highlight="rE+the+eight+years+of+the+housing+drive+since+1947,+3.087+houses+have+been+built+in+the+Island")
 
 [The breakdown](/items/IME/IME-1955-02-11/0001/record/8) was:
 
