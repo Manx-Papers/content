@@ -215,25 +215,41 @@ The Board also sought cheaper designs. In Arbory, a new two-bedroom house was to
 
 ## What would the new estates look like?
 
-In November 1946 the [Isle of Man Examiner launched a series of illustrations](/items/IME/IME-1946-11-08/0004/record/213) of the Island's proposed housing schemes, drawn from the actual plans by its new staff artist, Maurice A. Walmsley. The paper invited readers to cut them out and keep them, so they could compare the different developments. Eight decades later, they offer a fascinating glimpse of familiar places before their houses were built.
+In November 1946 the [Isle of Man Examiner launched a series of illustrations](/items/IME/IME-1946-11-08/0004/record/213) of the Island's proposed housing schemes, drawn from the actual plans by its new staff artist, Maurice A. Walmsley. The paper invited readers to cut them out and keep them, so they could compare the different developments. Eight decades later, they offer a fascinating glimpse of familiar places before their houses were built. These drawings show the proposed schemes, which were not necessarily built exactly as planned.
+
+**1. Port Erin**
 
 ![No. 1 – Port Erin](section:IME/IME-1946-11-08/0004/block/R00214-B000 "The first drawing in the series, showing Port Erin's proposed estate.")
 
+**2. Douglas – Spring Valley**
+
 ![No. 2 – Douglas – Spring Valley](section:IME/IME-1946-11-22/0004/block/R00237-B000 "The proposed 110 houses, with four different house types and the demonstration houses at the left.")
+
+**3. Ramsey**
 
 ![No. 3 – Ramsey](section:IME/IME-1946-12-06/0004/block/R00208-B000 "Fifty houses on the old cricket pitch, with a possible additional sixteen.")
 
+**4. Castletown – School Hill**
+
 ![No. 4 – Castletown – School Hill](section:IME/IME-1946-12-20/0004/block/R00222-B000 "The proposed 98 homes, with a children's playground and six bungalow-style homes for older people.")
+
+Castletown's drawing shows the School Hill scheme, not the separate development at Janet's Corner. The [1952 housing report](/items/MNH/MNH-1952-10-07/0001/record/0) recorded 62 completed houses at School Hill rather than the 98 originally envisaged.
+
+**5. Peel – Boilley Spittal**
 
 ![No. 5 – Peel – Boilley Spittal](section:IME/IME-1947-01-10/0004/block/R00200-B000 "A scheme of 23 houses around a central playground.")
 
+**6. Lonan**
+
 ![No. 6 – Lonan](section:IME/IME-1947-01-17/0004/block/R00218-B000 "The proposed development of flat-roofed houses and bungalows.")
+
+**7. Onchan – Nursery Avenue**
 
 ![No. 7 – Onchan – Nursery Avenue](section:IME/IME-1947-01-31/0004/block/R00214-B000 "Thirteen proposed three-bedroom homes.")
 
-![No. 8 – Port St Mary](section:IME/IME-1947-02-14/0004/block/R00199-B000 "Forty-two proposed semi-detached houses in four rows.")
+**8. Port St Mary**
 
-Castletown's drawing shows the School Hill scheme, not the separate development at Janet's Corner. The drawings also show proposals rather than necessarily the finished estates: the [1952 housing report](/items/MNH/MNH-1952-10-07/0001/record/0), for instance, recorded 62 completed houses at School Hill rather than the 98 originally envisaged.
+![No. 8 – Port St Mary](section:IME/IME-1947-02-14/0004/block/R00199-B000 "Forty-two proposed semi-detached houses in four rows.")
 
 ## An Island-wide transformation
 
