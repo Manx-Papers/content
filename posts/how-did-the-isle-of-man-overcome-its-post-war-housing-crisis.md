@@ -112,6 +112,8 @@ A contemporary estate plan showing the proposed arrangement of houses and playgr
 
 Moving families out of the huts was not always straightforward. A [July 1951 report](/items/IME/IME-1951-07-13/0004/record/165) described a family of 13 at Janet's Corner whose hut needed to be demolished but who had no alternative accommodation. Some former Douglas residents wanted to return to the town, but the Corporation was unwilling to take most of the tenants referred to it by the Board.
 
+A reminder of the wartime camp was the Royal British Legion Hall on Bromet Road, originally its cinema and gymnasium. This was a larger Romney hut rather than a Nissen hut. [Photographed in 2013](https://www.geograph.org.uk/photo/3644037), it was already disused by then, and it remains on the Island's [protected buildings register](https://pabc.gov.im/pbc/rbc/registered-buildings-and-conservation/protected-buildings-register/).
+
 ## Why was it so expensive to build?
 
 Labour shortages, scarce materials and shipping delays were among the problems identified by the [Local Government Board](/items/IMT/IMT-1950-07-15/0007/record/98). Practically all building materials had to be imported. In the summer of 1949, the Board even temporarily suspended new licences for private building to encourage contractors to finish homes already under construction.
