@@ -1,8 +1,8 @@
 ---
 title: "Who was Manya Hall?"
-date: 2026-11-28
-summary: "A mysterious pen name leads to Florence Hall of Colby, probably the Island’s first youth hostel warden, a writer, a wartime volunteer and the woman who welcomed two Spanish refugee children into her home."
-tags: [Colby, Youth hostels, Women, Writers, Second World War, Spanish Civil War, 1930s, 1940s]
+date: 2027-01-01
+summary: "From Belfast to Canada and Colby, the life of Florence Hall, wartime nurse, writer, youth hostel pioneer and foster carer, reveals a poignant possible explanation for her pen name."
+tags: [Colby, Youth hostels, Women's history, Writers, First World War, Second World War, Spanish Civil War, 1930s, 1940s]
 ai_assisted: true
 sources:
   - url: /items/IME/IME-1937-06-25/0010/record/112
@@ -51,6 +51,12 @@ sources:
     label: "Isle of Man Examiner, 16 November 1945: Letter on bus services"
   - url: /items/IME/IME-1947-01-17/0005/record/234
     label: "Isle of Man Examiner, 17 January 1947: Dogs on the Road"
+  - url: /items/IMT/IMT-1946-01-26/0005/record/276
+    label: "Isle of Man Times, 26 January 1946: U.S. Decoration for Colby Soldier"
+  - url: /items/IME/IME-1953-02-27/0006/record/331
+    label: "Isle of Man Examiner, 27 February 1953: Riptide – a G.O.M. of Horses"
+  - url: /items/MNH/MNH-1938-04-05/0005/record/29
+    label: "Mona’s Herald, 5 April 1938: Manx Writers’ Circle"
 ---
 
 In May 1939, two children at Ballabeg School were getting used to a world very different from the one they had left behind. Consuelo, aged nine, loved dancing. Seven-year-old Angelito liked arithmetic. Neither spoke much English, but both seemed to be settling happily into village life.
@@ -87,23 +93,39 @@ Writing in 1938, with Europe moving towards war, she was particularly troubled b
 
 A small item in the [Examiner's gossip column in September 1938](/items/IME/IME-1938-09-09/0008/record/260) provides the key to the mystery. Manya Hall was a pen name used by Mrs F. M. P. Hall of Colby.
 
-![Manya Hall's identity revealed](section:IME/IME-1938-09-09/0008/block/R00260-B003?highlight="Manya+Hall")
+![Manya Hall's identity revealed](section:IME/IME-1938-09-09/0008/block/R00260-B003?highlight=%22Manya+Hall%22)
 
 Later [wartime reports](/items/IMT/IMT-1945-02-24/0006/record/197) give her first name and address: Florence M. P. Hall, of Homefield, Colby. In fact, her son Harry had given Homefield, Colby Level, as his address when he joined the [Examiner's children's league in 1935](/items/IME/IME-1935-06-14/0004/record/57).
 
 The evidence points very strongly to Florence being both the hostel's first warden and the author of the article describing its origins. Whether Homefield itself was the hostel building remains to be established.
 
+## From Belfast to Nova Scotia
+
+The newspapers tell us about her life on the Island, but civil registration and family records take us much further back. Florence Mary Isdell's birth was registered in Belfast in the last quarter of 1892. By the 1901 census the family had moved to Barrow-in-Furness, where John Isdell, a plumber, and his wife Lillie were recorded as boarders. Florence was still recorded in Barrow in 1911.
+
+Her British Red Cross service card records that she joined as a nurse on 26 May 1916, aged 23. She served at military hospitals in Leeds, at the 4th Northern General and at Berrington, until April 1917. Her own later newspaper account describes driving ambulances as well.
+
+In the last quarter of 1917, a marriage between Florence M. P. Isdell and Nicholas Piskom was registered in Warrington (the General Register Office index, volume 8c, page 309; the surname is inconsistently transcribed in online indexes). Within a year the family's story had moved across the Atlantic to Nova Scotia, Canada.
+
+The Canadian records preserve a sad chapter of her life. In August 1918, an infant daughter died in New Waterford. The death register gives the cause as cholera, after an illness of two weeks. The following September, on 9 September 1919, her son Nicholas James Bramble Piskom was born in New Glasgow, Nova Scotia. His birth registration names Florence Mary Isdell as his mother and Nicholas Piskom, a Russian-born miner, as his father.
+
+A [Canadian passenger declaration](https://www.familysearch.org/ark:/61903/3:1:3Q9M-C3W1-2SQ8-Z?view=index) records little Nicholas travelling with his mother in 1921. How the family ultimately came to settle on the Isle of Man, and what happened to Florence's first marriage, have not yet been fully established. By the mid-1930s, however, the Manx newspapers put her family firmly in Colby.
+
+## A writer in Colby
+
 By March 1938, Florence was a [vice-president of the Manx Writers' Circle](/items/IME/IME-1938-03-04/0019/record/473). Through the group she met Eric Frank Russell, the Liverpool writer who was establishing a reputation for his science-fiction stories. Russell introduced her to the Swedish author Therese Ericson, with whom she announced plans to collaborate at a [meeting in May](/items/MNH/MNH-1938-05-24/0008/record/74).
 
 ![The Writers' Circle elects its officers](section:IME/IME-1938-03-04/0019/block/R00473-B000?highlight=vice-presidents)
 
-Three of Florence's stories can be found in *Mona's Herald*. [Ill Bird](/items/MNH/MNH-1938-08-09/0002/record/11), published in August 1938, tells of an opportunistic criminal who plans to rob a village shopkeeper. [The Old Lady](/items/MNH/MNH-1938-10-11/0008/record/90), published in October, brings an elderly Manx shopkeeper to life with descriptions of her garden, her customers, the village gossip and its religious customs.
+In April 1938, a [report of the Writers' Circle](/items/MNH/MNH-1938-04-05/0005/record/29) records Mrs C. Hall reading a short story called *The Unnamed*. Its text has not yet been found.
+
+Three of Florence's published stories can be found in *Mona's Herald*. [Ill Bird](/items/MNH/MNH-1938-08-09/0002/record/11), published in August 1938, tells of an opportunistic criminal who murders a village shopkeeper and, while hiding in the hills, becomes haunted by memories of Manx folklore. The ending turns on a cruel family coincidence. [The Old Lady](/items/MNH/MNH-1938-10-11/0008/record/90), published in October, brings an elderly Manx shopkeeper to life with descriptions of her garden, her customers, the village gossip and its religious customs. The apparently miserly woman proves her generosity in a final act of self-sacrifice.
 
 But her story published in January 1939 takes us much further afield.
 
 ## From Barcelona to Ballabeg
 
-In [Red Harvest](/items/MNH/MNH-1939-01-03/0002/record/7), a schoolroom in Barcelona has been transformed into a hospital. Outside, the bombing has temporarily ceased. Inside, a nurse and a Basque orderly care for wounded patients, working together despite having no common language.
+In [Red Harvest](/items/MNH/MNH-1939-01-03/0002/record/7), a schoolroom in Barcelona has been transformed into a hospital. Outside, the bombing has temporarily ceased. Inside, a nurse and a Basque orderly care for wounded patients, working together despite having no common language. A wounded Scottish volunteer, officially nineteen, confesses that it is actually his fifteenth birthday and that he desperately wants his mother. The nurse later hears a radio appeal from home: his mother is dangerously ill. Neither the nurse nor the boy survives. It is a bleak story about war and the separation of families.
 
 ![A wartime hospital in Barcelona](section:MNH/MNH-1939-01-03/0002/block/R00007-B001?highlight=Barcelona)
 
@@ -111,7 +133,7 @@ The story is fiction, but Florence's interest in Spain was not confined to ficti
 
 And there is another tiny but rather lovely detail in the archive. At [Laa Columb Killey in July 1939](/items/IME/IME-1939-07-07/0011/record/168), Angelito won second prize for weaving in his age group. The boy who had arrived speaking little English was now taking part in one of the parish's annual traditions.
 
-What became of the two children is not yet clear. Nor do we know whether they were still living with Florence when, just a few weeks later, war broke out in Britain.
+What became of Angelito is not yet clear. There is, however, an intriguing later recollection in a local history discussion: a former resident remembered Mr and Mrs Hall running the little shop at The Level, with a daughter called Connie. Consuelo was often shortened to Connie in English, so this may be a clue that she remained part of the family. It is a recollection, not proof of her identity or a formal adoption.
 
 ## Not her first war
 
@@ -139,7 +161,9 @@ By 1944, another [wartime report](/items/IME/IME-1944-06-23/0001/record/162) men
 
 There was a particularly poignant detail. Archie was working aboard a Dutch hospital ship which sometimes called at Naples, where Nicholas was recovering. He [hoped he might be able to bring his injured brother home himself](/items/IME/IME-1945-03-30/0001/record/4).
 
-Nicholas survived. The [Examiner reported in January 1948](/items/IME/IME-1948-01-23/0003/record/284) that he had been awarded the American Distinguished Service Cross, one of America's highest military decorations.
+Nicholas survived. The [Times reported in January 1946](/items/IMT/IMT-1946-01-26/0005/record/276) that he had been awarded the United States Distinguished Service Cross for extraordinary heroism during the Italian campaign on 16 November 1944. It was America's second-highest military award for valour. The [Examiner returned to the story in January 1948](/items/IME/IME-1948-01-23/0003/record/284).
+
+![U.S. decoration for Colby soldier](section:IMT/IMT-1946-01-26/0005/block/R00276-B003)
 
 ## A voice that would not be silenced
 
@@ -155,8 +179,16 @@ And in January 1947, concerned about dogs being killed by motorists, she propose
 
 The [Examiner's editor](/items/IME/IME-1947-01-17/0005/record/234) sympathised with her concern about speeding, but was distinctly less enthusiastic about the suggested road surfaces.
 
+## A glimpse of life after the war
+
+In February 1953, the [Examiner published a photograph of Clifford H. Hall of Level Stone, Colby](/items/IME/IME-1953-02-27/0006/record/331), riding Riptide, a 27-year-old thoroughbred and former point-to-point winner. The newspaper said the horse had been given to Mrs Hall by Mrs Hayes in 1951. Despite his age he still enjoyed brisk canters, and Mr Hall credited frequent rides in the sea for the good health of his horses and ponies. It offers a rather different glimpse of the family from the wartime reports.
+
+![Riptide in his old age](section:IME/IME-1953-02-27/0006/block/R00331-B001?highlight=Riptide)
+
 ## Who was Manya Hall?
 
-Florence Hall's story began to emerge from the newspapers with a passing mention of the woman in charge of a youth hostel. Behind that name was a writer, an ambulance driver, a servicewoman and a mother who gave two Spanish children a home when they needed one.
+One detail in the Canadian death register is especially moving. The infant daughter of Nicholas Piskom who died in New Waterford in 1918 was named Manya Piskom.
 
-There is still a great deal we do not know about her. But thanks to the articles she wrote herself, we have something more revealing than a list of dates and achievements. We have her voice.
+Twenty years later, Florence was publishing her stories in the Manx newspapers under the name Manya Hall. We cannot know for certain why she chose it, but the possibility that she was keeping the memory of her little daughter alive lends a particular poignancy to those bylines, not least to the story of a child longing for his mother in a Barcelona hospital.
+
+Thanks to the newspapers, we have more than a list of Florence's achievements. We have her voice, and perhaps a little of the story behind the name she chose to write under.
