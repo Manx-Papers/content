@@ -54,6 +54,26 @@ sources:
     label: "Isle of Man Examiner, 16 September 1955: Spring Valley garden competition (photograph)"
   - url: /items/IME/IME-1955-07-15/0001/record/7
     label: "Isle of Man Examiner, 15 July 1955: Housing Survey of Douglas When Schemes End"
+  - url: /items/IMT/IMT-1946-05-25/0006/record/151
+    label: "Isle of Man Times, 25 May 1946: H.M.S. Urley as Housing Estate"
+  - url: /items/IME/IME-1946-11-08/0004/record/213
+    label: "Isle of Man Examiner, 8 November 1946: Island's Housing Schemes – No. 1, Port Erin"
+  - url: /items/IME/IME-1946-11-08/0004/record/214
+    label: "Isle of Man Examiner, 8 November 1946: Port Erin housing scheme (drawing)"
+  - url: /items/IME/IME-1946-11-22/0004/record/236
+    label: "Isle of Man Examiner, 22 November 1946: Island Housing Schemes – No. 2, Douglas (Spring Valley)"
+  - url: /items/IME/IME-1946-11-22/0004/record/237
+    label: "Isle of Man Examiner, 22 November 1946: Spring Valley housing scheme (drawing)"
+  - url: /items/IME/IME-1946-12-06/0004/record/208
+    label: "Isle of Man Examiner, 6 December 1946: Ramsey housing scheme (drawing)"
+  - url: /items/IME/IME-1947-01-10/0004/record/200
+    label: "Isle of Man Examiner, 10 January 1947: Peel housing scheme (drawing)"
+  - url: /items/IME/IME-1947-01-17/0004/record/218
+    label: "Isle of Man Examiner, 17 January 1947: Lonan housing scheme (drawing)"
+  - url: /items/IME/IME-1947-01-31/0004/record/214
+    label: "Isle of Man Examiner, 31 January 1947: Onchan housing scheme (drawing)"
+  - url: /items/IME/IME-1947-02-14/0004/record/199
+    label: "Isle of Man Examiner, 14 February 1947: Port St Mary housing scheme (drawing)"
 ---
 
 Imagine being a young married couple in Douglas in 1951. You cannot afford to buy a house, there are virtually none to rent, and there are some 1,400 applicants on the Corporation's housing list. You might be living with your parents, sharing a kitchen with another family, or bringing up children in a single rented room.
@@ -82,7 +102,7 @@ The design did not comply with the town's building by-laws. Councillor Ashton ar
 
 ## A roof over your head, even if it was made of corrugated iron
 
-The war had left the Island with accommodation which, though never intended as permanent family housing, could be put to immediate use. By [June 1946](/items/IME/IME-1946-06-07/0001/record/5), negotiations were under way to take over 140 Admiralty Nissen huts, principally at Ballasalla and Castletown.
+The war had left the Island with accommodation which, though never intended as permanent family housing, could be put to immediate use. The huts had belonged to [HMS Urley](/items/IMT/IMT-1946-05-25/0006/record/151), the wartime naval establishment at Ronaldsway. By [June 1946](/items/IME/IME-1946-06-07/0001/record/5), negotiations were under way to take over 140 Admiralty Nissen huts, principally at Ballasalla and Castletown.
 
 ![Admiralty Nissen huts](section:IME/IME-1946-06-07/0001/block/R00005-B000)
 ::: description
@@ -103,14 +123,9 @@ The idea was not to leave people in huts indefinitely. New permanent homes were 
 The housing estate during its transition from temporary wartime accommodation to permanent dwellings.
 :::
 
-Castletown's [proposed housing layout in December 1946](/items/IME/IME-1946-12-20/0004/record/222) included 98 homes, a children's playground and six bungalow-style homes for older people.
-
-![Proposed Castletown housing layout](section:IME/IME-1946-12-20/0004/block/R00222-B000)
-::: description
-A contemporary estate plan showing the proposed arrangement of houses and playgrounds.
-:::
-
 Moving families out of the huts was not always straightforward. A [July 1951 report](/items/IME/IME-1951-07-13/0004/record/165) described a family of 13 at Janet's Corner whose hut needed to be demolished but who had no alternative accommodation. Some former Douglas residents wanted to return to the town, but the Corporation was unwilling to take most of the tenants referred to it by the Board.
+
+A reminder of the wartime camp still stands on Bromet Road: the former Royal British Legion Hall, originally the camp's cinema and gymnasium. This was a larger Romney hut rather than a Nissen hut. The larger building in the lower photograph of the camp from June 1946 may be the same hall. The former camp also left its mark on the layout of the housing estate, built on the same site. The Manx National Archives holds both a [plan of the remaining huts in February 1951](https://archives.gov.im/Record.aspx?id=S5%2FA41%2F93&src=CalmView.Catalog) and a [December 1950 plan of the new permanent housing](https://archives.gov.im/Record.aspx?id=S5%2FA41%2F90&src=CalmView.Catalog). [Photographed in 2013](https://www.geograph.org.uk/photo/3644037), it was already disused by then, and it remains on the Island's [protected buildings register](https://pabc.gov.im/pbc/rbc/registered-buildings-and-conservation/protected-buildings-register/).
 
 ## Why was it so expensive to build?
 
@@ -197,6 +212,44 @@ For local authority schemes approved from June 1950, the [Government changed its
 The Board also sought cheaper designs. In Arbory, a new two-bedroom house was to cost £1,676 and a three-bedroom house £1,982. Its chairman, J. F. Crellin, [explained the thinking behind the new designs](/items/IMT/IMT-1952-04-19/0005/record/107).
 
 ![Cut out the frills](section:IMT/IMT-1952-04-19/0005/block/R00107-B001?highlight="cut+out+the+frills")
+
+## What would the new estates look like?
+
+In November 1946 the [Isle of Man Examiner launched a series of illustrations](/items/IME/IME-1946-11-08/0004/record/213) of the Island's proposed housing schemes, drawn from the actual plans by its new staff artist, Maurice A. Walmsley. The paper invited readers to cut them out and keep them, so they could compare the different developments. Eight decades later, they offer a fascinating glimpse of familiar places before their houses were built. These drawings show the proposed schemes, which were not necessarily built exactly as planned.
+
+**1. Port Erin**
+
+![No. 1 – Port Erin](section:IME/IME-1946-11-08/0004/block/R00214-B000 "The first drawing in the series, showing Port Erin's proposed estate.")
+
+**2. Douglas – Spring Valley**
+
+![No. 2 – Douglas – Spring Valley](section:IME/IME-1946-11-22/0004/block/R00237-B000 "The proposed 110 houses, with four different house types and the demonstration houses at the left.")
+
+**3. Ramsey**
+
+![No. 3 – Ramsey](section:IME/IME-1946-12-06/0004/block/R00208-B000 "Fifty houses on the old cricket pitch, with a possible additional sixteen.")
+
+**4. Castletown – School Hill**
+
+![No. 4 – Castletown – School Hill](section:IME/IME-1946-12-20/0004/block/R00222-B000 "The proposed 98 homes, with a children's playground and six bungalow-style homes for older people.")
+
+Castletown's drawing shows the School Hill scheme, not the separate development at Janet's Corner. The [1952 housing report](/items/MNH/MNH-1952-10-07/0001/record/0) recorded 62 completed houses at School Hill rather than the 98 originally envisaged.
+
+**5. Peel – Boilley Spittal**
+
+![No. 5 – Peel – Boilley Spittal](section:IME/IME-1947-01-10/0004/block/R00200-B000 "A scheme of 23 houses around a central playground.")
+
+**6. Lonan**
+
+![No. 6 – Lonan](section:IME/IME-1947-01-17/0004/block/R00218-B000 "The proposed development of flat-roofed houses and bungalows.")
+
+**7. Onchan – Nursery Avenue**
+
+![No. 7 – Onchan – Nursery Avenue](section:IME/IME-1947-01-31/0004/block/R00214-B000 "Thirteen proposed three-bedroom homes.")
+
+**8. Port St Mary**
+
+![No. 8 – Port St Mary](section:IME/IME-1947-02-14/0004/block/R00199-B000 "Forty-two proposed semi-detached houses in four rows.")
 
 ## An Island-wide transformation
 
