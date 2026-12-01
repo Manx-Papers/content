@@ -30,6 +30,12 @@ sources:
     label: "Isle of Man Examiner, 30 January 1958: Cronkbourne Village Purchase Proposed"
   - url: /items/IDT/IDT-1959-09-07/0003/record/11
     label: "Isle of Man Daily Times, 7 September 1959: Cronkbourne Village Now Modernised"
+  - url: /items/IMT/IMT-1938-09-10/0020/record/476
+    label: "Isle of Man Times, 10 September 1938: Clucas's Laundry at Tromode"
+  - url: /items/IME/IME-1935-12-27/0011/record/124
+    label: "Isle of Man Examiner, 27 December 1935: Christmas at Cronkbourne"
+  - url: /items/IDT/IDT-1961-02-14/0010/record/38
+    label: "Isle of Man Daily Times, 14 February 1961: Home in Cronkbourne Village"
 ---
 Imagine working in a factory where your employer was also your landlord. He provided a school for your children, encouraged you to play cricket, helped you learn to sing and invited your family to his mansion at Christmas. But he could also fine you for playing a game on Sunday or spending too long in the lavatory.
 
@@ -37,11 +43,26 @@ In the middle of the nineteenth century, just outside Douglas, that was life for
 
 Long before the Cadburys developed Bournville and the Lever brothers built Port Sunlight, the Isle of Man had its own industrial model village. It was called Cronkbourne.
 
+![The former sailcloth works at Tromode](section:IMT/IMT-1938-09-10/0020/block/R00476-B000 "The former works in their later incarnation as Clucas's Laundry, photographed in 1938.")
+::: description
+A newspaper photograph showing Clucas's Laundry at Tromode, the site of the former sailcloth works.
+:::
+
 ## A village built around a factory
 
 The Moore family's sailcloth business dated back to 1790, when Edward Moore founded it. [Four generations ran the enterprise](/items/IMT/IMT-1906-05-12/0016/record/362), which moved from Douglas to Tromode, where the River Glass supplied water power. The family acquired the Ballafletcher property in 1825, according to a [later account of the village](/items/IMT/IMT-1941-01-04/0004/record/214).
 
 [Historical accounts outside the newspaper archive](https://www.isle-of-man.com/manxnotebook/gazateer/tromode.htm) date the beginnings of the workers' village to the 1840s, under William Fine Moore. The schoolroom and hall were designed by his brother-in-law Ewan Christian, the architect later responsible for London's National Portrait Gallery. The village stood across the river from the mill, in Braddan rather than Onchan.
+
+![One of the Moore family portraits](section:IMT/IMT-1941-01-04/0004/block/R00215-B000)
+::: description
+One of two portraits of William Fine Moore and Arthur William Moore printed together with the 1941 account of village life.
+:::
+
+![The other Moore family portrait](section:IMT/IMT-1941-01-04/0004/block/R00216-B000)
+::: description
+The companion portrait to the preceding photograph; the pair depicts the father and son who ran the works.
+:::
 
 In September 1850, a journalist from the [Manx Sun visited the factory](/items/TMS/TMS-1850-09-28/0010/record/62), rather ashamed to admit that he had never previously bothered to explore such a remarkable establishment on his doorstep.
 
@@ -106,6 +127,11 @@ Magee remembered between eighty and a hundred children attending the village day
 
 Not attending Sunday school, Magee remembered, earned you disapproving looks from the family. At Christmas, virtually all the village children came to Cronkbourne House to sing carols and receive presents. Earlier Christmas gifts to employees had consisted of a pound of beef, a pound of bread and a pint of beer apiece. The beer was eventually discontinued.
 
+![Christmas celebrations in Cronkbourne](section:IME/IME-1935-12-27/0011/block/R00124-B000 "The village's Christmas celebrations continued long after the sailcloth works closed.")
+::: description
+A photograph of the children's Christmas tree and concert in December 1935.
+:::
+
 ![Christmas at the big house](section:IMT/IMT-1941-01-04/0004/block/R00218-B002?highlight=beef+bread+beer)
 
 The village choir was particularly successful, winning at the Guild in the 1890s. Miss E. E. Moore served as secretary of its Fine Arts and Industries section, and Miss M. L. Wood came from Douglas to teach singing using sol-fa notation.
@@ -148,6 +174,18 @@ In 1958, [Braddan Commissioners proposed](/items/IME/IME-1958-01-30/0001/record/
 ![A new future for the village](section:IME/IME-1958-01-30/0001/block/R00272-B000?highlight=bathrooms+sanitation+drainage)
 
 By September 1959, the [Daily Times reported](/items/IDT/IDT-1959-09-07/0003/record/11) that all the houses had been modernised and connected to the sewers. The village is now a registered building, added to the [Island's register](https://pabc.gov.im/pbc/rbc/registered-buildings-and-conservation/protected-buildings-register/) in 1987.
+
+In February 1961, a [Daily Times reporter visited Iris and Edith Cannell at No. 38](/items/IDT/IDT-1961-02-14/0010/record/38). Nine members of their family had once lived in this small cottage; the sisters remembered another nearby family raising fourteen children in a similar house. Until two years earlier, they had fetched water from a tap across the road, and until the bathroom was installed they had bathed in front of the fire. The sisters proudly showed the reporter their modernised home.
+
+![Inside a Cronkbourne cottage](section:IDT/IDT-1961-02-14/0010/block/R00131-B000 "The Cannell sisters' kitchen, with an electric cooker and modern decoration.")
+::: description
+The kitchen of No. 38 after modernisation, photographed for the Daily Times in 1961.
+:::
+
+![The new bathroom](section:IDT/IDT-1961-02-14/0010/block/R00132-B000 "An indoor bathroom and a back door were among the changes to the old cottages.")
+::: description
+The bathroom and toilet extension at No. 38 after the commissioners' improvement scheme.
+:::
 
 ## Was it a model village?
 
