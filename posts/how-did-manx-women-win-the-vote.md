@@ -26,6 +26,8 @@ sources:
     label: "Ramsey Courier, 11 April 1919: Adult Suffrage"
   - url: /items/IME/IME-1919-11-08/0002/record/130
     label: "Isle of Man Examiner, 8 November 1919: The Polling in Douglas"
+  - url: /items/IME/IME-1919-05-17/0002/record/41
+    label: "Isle of Man Examiner, 17 May 1919: House of Keys"
   - url: /items/RYC/RYC-1933-02-10/0004/record/57
     label: "Ramsey Courier, 10 February 1933: First Woman Member of Keys"
   - url: /items/IME/IME-1933-02-24/0006/record/69
@@ -101,11 +103,13 @@ Nor was Metcalf alone in his criticism. In 1906, [Mona's Herald reproduced comme
 
 The dispute over women's suffrage had been an unusually clear example of this constitutional imbalance: the people's elected representatives wanted to enfranchise women on equal terms, and the Governor and Council could prevent them from doing so.
 
-## Universal suffrage – at last
+## The franchise widens
 
 The franchise did not stand still. In 1892, the right to vote was extended to unmarried women who occupied qualifying property worth at least £4 in annual rent. A [notice issued by the revising advocate in Ramsey](/items/IMT/IMT-1892-07-16/0001/record/32) explained the new entitlement.
 
 ![New women electors in Ramsey](section:IMT/IMT-1892-07-16/0001/block/R00032-B000?highlight=Unmarried+Female+Occupiers "The 1892 reform extended the franchise beyond women who owned their property.")
+
+## Universal suffrage – at last
 
 The decisive change came after the First World War. Once again, the Keys and the Legislative Council disagreed. In April 1919, the [Ramsey Courier reported](/items/RYC/RYC-1919-04-11/0002/record/75) that the Keys insisted women should be entitled to vote at 21, while the Council preferred a minimum age of 30, as in Britain. This time the Keys refused to give way.
 
@@ -117,7 +121,19 @@ Reporting on the November 1919 general election, the [Isle of Man Examiner](/ite
 
 ![The 1919 election](section:IME/IME-1919-11-08/0002/block/R00130-B002?highlight=Adult+Suffrage "The Island had finally established the same voting age for women and men.")
 
-Even universal suffrage did not mean one person, one vote in the modern sense. Tynwald's historical records explain that property qualifications survived alongside residence qualifications, allowing some people to vote in more than one constituency. Plural voting on this basis was not abolished until 1969.
+## Universal, but not equal suffrage
+
+Universal suffrage means that adults have the right to vote regardless of their sex, marital status or wealth, subject to the usual electoral eligibility rules. Equal suffrage is a separate principle: each elector should have the same voting rights.
+
+In 1919, the Isle of Man achieved the former, but not yet the latter. Property qualifications survived alongside the residence qualification. A person with qualifying property in several constituencies could vote in more than one of them, while a voter who qualified through residence alone could vote only in their own constituency.
+
+This was no accident. In May 1919, [the Examiner reported a debate in the Keys](/items/IME/IME-1919-05-17/0002/record/41) on a proposal to hold all the Island's elections on the same day. Some members objected because they thought it would make it harder for property owners to exercise their multiple votes. The proposal was defeated.
+
+![The debate over plural voting](section:IME/IME-1919-05-17/0002/block/R00041-B005?highlight=%22plural+voting%22 "Some members opposed a single polling day because it might hinder plural voting.")
+
+According to [Tynwald's historical records](https://tynwald.org.im/history/Women-Suffrage), the property qualification was not abolished until 1969. For fifty years, therefore, the Island had universal adult suffrage, but some electors still had more votes than others.
+
+## The first woman in the Keys
 
 And it was another fourteen years after women became eligible to stand before the first woman actually entered the Keys. On 8 February 1933, [Marion Shimmin was returned unopposed in Peel](/items/RYC/RYC-1933-02-10/0004/record/57), following the death of her husband Christopher, the sitting member. A former schoolteacher, she was also active in the temperance movement.
 
