@@ -232,7 +232,28 @@ const IMAGE_TYPES = {jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', we
 // shell with markup that is already escaped (title included).
 // Control #270: `preview`, when given, answers the draft preview's paths (preview.mjs), and only when
 // the content store is bound: without it the blog is off and so is the preview.
-export async function handleBlog(request, env, {respond, page, now = new Date(), preview}) {
+// Control #315: when the blog can't be built, a short page in the site's colours says so. Unless this
+// view is already the retry (`retry`), it reloads itself once after RETRY_SECONDS (a reload has always
+// worked), at the same address with retry=1 added.
+export const RETRY_SECONDS = 5;
+export function unavailablePage(href, retry) {
+  return '<!doctype html>\n<html lang="en-GB"><head><meta charset="utf-8" />'
+    + '<meta name="viewport" content="width=device-width, initial-scale=1" />'
+    + (retry ? '' : '<meta http-equiv="refresh" content="' + RETRY_SECONDS + '; url=' + escapeHTML(href) + '" />')
+    + '<meta name="robots" content="noindex, nofollow" /><title>Stories are temporarily unavailable · Manx Papers</title>'
+    + '<style>body{margin:0;padding:32px;background:#F7F6F1;color:#203A49;font:18px/1.6 system-ui,sans-serif}main{max-width:1180px;margin:0 auto}'
+    + 'h1{font:500 42px/1.2 Georgia,serif;margin:0 0 12px;overflow-wrap:anywhere}@media(max-width:600px){body{padding:28px 16px}h1{font-size:34px}}'
+    + 'a{color:#365B6D}a:focus-visible{outline:3px solid #203A49;outline-offset:4px}</style></head>'
+    + '<body><main><h1>Stories are temporarily unavailable.</h1>'
+    + (retry ? '<p>Please try again in a minute.</p>' : '<p>Trying again in ' + RETRY_SECONDS + ' seconds. <a href="' + escapeHTML(href) + '">Try again now</a>.</p>')
+    + '<p><a href="/">Return to Manx Papers</a></p></main></body></html>\n';
+}
+const direct = (key, load) => load();
+
+// Control #315: the Worker (index.mjs) passes `cached(key, load)`, which keeps what load() returns for
+// a while and retries it (src/blog-cache.mjs), and `retried(load)` for reads that are not kept (post
+// images). By default each is a plain read. `retry` marks the error page's own reload.
+export async function handleBlog(request, env, {respond, page, now = new Date(), preview, retry = false, cached = direct, retried = load => load()}) {
   const url = new URL(request.url), path = url.pathname, store = env?.BLOG;
   if (!isBlogPath(path)) return null;
   if (preview && (path === '/blog/preview' || path === '/blog/preview/image'))
@@ -246,9 +267,13 @@ export async function handleBlog(request, env, {respond, page, now = new Date(),
   if (path === '/blog/') return respond(null, {status: 308, headers: {Location: '/blog'}});
   const hasStore = store && typeof store.get === 'function';
   const origin = url.origin, day = today(now);
+  // The date rule is applied here, on every request, never to a kept copy.
   const readIndex = async () => {
-    const object = await store.get(PREFIX + 'index.json');
-    return object ? visiblePosts(await object.json(), day) : [];
+    const index = await cached(PREFIX + 'index.json', async () => {
+      const object = await store.get(PREFIX + 'index.json');
+      return object ? await object.json() : null;
+    });
+    return index ? visiblePosts(index, day) : [];
   };
   try {
     if (path === '/sitemap.xml') {
@@ -268,7 +293,7 @@ export async function handleBlog(request, env, {respond, page, now = new Date(),
     if (path === '/blog/feed.xml') return send(renderFeed(await readIndex(), origin), 'application/rss+xml; charset=utf-8');
     const image = /^\/blog\/images\/([a-z0-9-]{1,80})\/([^/]+)$/.exec(path);
     if (image && SLUG.test(image[1]) && IMAGE_FILE.test(image[2])) {
-      const object = await store.get(PREFIX + 'images/' + image[1] + '/' + image[2]);
+      const object = await retried(() => store.get(PREFIX + 'images/' + image[1] + '/' + image[2]));
       if (!object) return respond('Not found', {status: 404});
       // Private: the site sits behind Cloudflare Access until go-live, so no shared cache may store it.
       return respond(head ? null : object.body, {headers: {'Content-Type': IMAGE_TYPES[image[2].split('.').pop()],
@@ -276,14 +301,22 @@ export async function handleBlog(request, env, {respond, page, now = new Date(),
     }
     const slug = /^\/blog\/([a-z0-9-]{1,80})$/.exec(path)?.[1];
     if (!slug || !SLUG.test(slug)) return respond('Not found', {status: 404});
-    const object = await store.get(PREFIX + 'posts/' + slug + '.json');
-    if (!object) return respond('Not found', {status: 404});
+    // A post that isn't JSON is Not found (and kept as such), as before; other read errors are retried.
+    const stored = await cached(PREFIX + 'posts/' + slug + '.json', async () => {
+      const object = await store.get(PREFIX + 'posts/' + slug + '.json');
+      if (!object) return null;
+      try { return {raw: await object.json()}; } catch (error) { if (error instanceof SyntaxError) return {invalid: error.message}; throw error; }
+    });
+    if (!stored) return respond('Not found', {status: 404});
     let post;
-    try { post = postMeta(await object.json(), {body: true}); } catch (error) { console.error(error.message); return respond('Not found', {status: 404}); }
+    try { if (stored.invalid) throw new Error('blog post ' + slug + ': ' + stored.invalid); post = postMeta(stored.raw, {body: true}); } catch (error) { console.error(error.message); return respond('Not found', {status: 404}); }
     if (post.slug !== slug) return respond('Not found', {status: 404});
     return send(await page(await renderPost(post, origin, day, env, {head})), 'text/html; charset=utf-8');
   } catch (error) {
     console.error('blog store: ' + (error?.message ?? error));
-    return respond('Stories are temporarily unavailable.', {status: 503, headers: {'Retry-After': '60'}});
+    const again = new URL(url);
+    again.searchParams.set('retry', '1');
+    return respond(head ? null : unavailablePage(again.pathname + again.search, retry), {status: 503,
+      headers: {'Retry-After': '60', 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store'}});
   }
 }
