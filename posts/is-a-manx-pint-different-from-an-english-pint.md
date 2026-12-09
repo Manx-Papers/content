@@ -8,7 +8,7 @@ sources:
     label: "Isle of Man Times, 20 June 1874: Manx Brewers' Bill"
   - url: /items/IME/IME-1906-04-14/0003/record/102
     label: "Isle of Man Examiner, 14 April 1906: The Isle of Man and Pure Beer"
-  - url: /items/IMT/IMT-1906-04-21/0009/record/339
+  - url: /items/IMT/IMT-1906-04-21/0021/record/659
     label: "Isle of Man Times, 21 April 1906: Pure Beer in Manxland"
   - url: /items/IMT/IMT-1906-05-05/0002/record/791
     label: "Isle of Man Times, 5 May 1906: Pure Beer"
@@ -50,9 +50,9 @@ In 1906, while the question of pure beer was being debated in Britain, a Douglas
 
 Lilley initially believed that the restrictions could also prevent the importation of beer made with substitutes such as flaked maize or rice grits. That, he suggested, meant both residents and holidaymakers ought to be getting pure beer.
 
-Not everyone agreed. In [a letter published on 21 April 1906](/items/IMT/IMT-1906-04-21/0009/record/339), a correspondent signing himself Douglas Artisan challenged Lilley's interpretation of the Act. He asked what guarantee drinkers had that Manx brewers obeyed the law, whether Lilley knew of any imported beer containing substitutes, and how customers could tell the difference.
+Not everyone agreed. In [a letter published on 21 April 1906](/items/IMT/IMT-1906-04-21/0021/record/659), a correspondent signing himself Douglas Artisan challenged Lilley's interpretation of the Act. He asked what guarantee drinkers had that Manx brewers obeyed the law, whether Lilley knew of any imported beer containing substitutes, and how customers could tell the difference.
 
-![Pure beer in Manxland](section:IMT/IMT-1906-04-21/0009/block/R00339-B000?highlight="restrict+English,+Scotch,+or+Irish+firme+from+using+a+percentage+of+iaked+maize+rice.+grits,+and+hop+substitutes" "A reader challenges the brewer's interpretation.")
+![Pure beer in Manxland](section:IMT/IMT-1906-04-21/0021/block/R00659-B000?highlight="restrict+English,+Scotch,+or+Irish+firms+from+using+a+percentage+of+faked+maize+rice,+grits,+and+hop+substitutes" "A reader challenges the brewer's interpretation.")
 
 In a [second letter, published on 5 May 1906](/items/IMT/IMT-1906-05-05/0002/record/791), Lilley acknowledged that his critic was probably right. He feared that Manx brewers, obliged to observe the restrictions, could be undercut by imported beer made using cheaper substitutes. Rather than relaxing the rules for local breweries, he wanted the Keys to extend the protection to imported beer.
 

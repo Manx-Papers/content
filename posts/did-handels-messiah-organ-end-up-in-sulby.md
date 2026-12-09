@@ -4,13 +4,13 @@ date: 2026-12-17
 summary: "A second-hand organ from Dublin, a 200-year-old Manx rumour and a rather intriguing keyboard in Sulby. Could they be connected to the first performance of Handel's Messiah?"
 tags: [Douglas, Sulby, music, churches, Methodism, 1700s, 1800s]
 sources:
-  - url: /items/MNA/MNA-1825-05-26/0007/record/95
+  - url: /items/MNA/MNA-1825-05-26/0004/record/13
     label: "Manks Advertiser, 26 May 1825: Local news (St George's organ)"
-  - url: /items/MRS/MRS-1825-07-30/0006/record/64
+  - url: /items/MRS/MRS-1825-07-30/0003/record/28
     label: "Manks Rising Sun, 30 July 1825: Musical festival report"
-  - url: /items/TMS/TMS-1863-07-25/0005/record/36
+  - url: /items/TMS/TMS-1863-07-25/0023/record/239
     label: "Manx Sun, 25 July 1863: Cultivating sacred music under difficulties"
-  - url: /items/TMS/TMS-1864-08-06/0004/record/35
+  - url: /items/TMS/TMS-1864-08-06/0012/record/147
     label: "Manx Sun, 6 August 1864: St George's bazaar and fancy fair, in the Nunnery grounds"
   - url: /items/WAC/WAC-1865-04-25/0003/record/57
     label: "Weekly Advertising Circular, 25 April 1865: St George's Church – Opening of the new organ"
@@ -31,19 +31,19 @@ It sounds like the sort of tale that might have grown up relatively recently. Th
 
 ## A very old rumour
 
-On 26 May 1825, the [Manks Advertiser](/items/MNA/MNA-1825-05-26/0007/record/95) announced that the organ of St George's Church, Douglas, had been sent off the Island to be repaired in preparation for a musical festival. There was something rather special about this particular instrument.
+On 26 May 1825, the [Manks Advertiser](/items/MNA/MNA-1825-05-26/0004/record/13) announced that the organ of St George's Church, Douglas, had been sent off the Island to be repaired in preparation for a musical festival. There was something rather special about this particular instrument.
 
-![St George's organ goes for repair](section:MNA/MNA-1825-05-26/0007/block/R00095-B004?highlight="once+in+the+possession+of+Handel" "The Handel connection was already being reported in 1825.")
+![St George's organ goes for repair](section:MNA/MNA-1825-05-26/0004/block/R00013-B005?highlight="once+in+the+possession+of+Handel" "The Handel connection was already being reported in 1825.")
 
-When the festival took place that July, the [Manks Rising Sun](/items/MRS/MRS-1825-07-30/0006/record/64) went a step further, saying it understood that the organ had actually been built by Handel.
+When the festival took place that July, the [Manks Rising Sun](/items/MRS/MRS-1825-07-30/0003/record/28) went a step further, saying it understood that the organ had actually been built by Handel.
 
-![An organ built by Handel?](section:MRS/MRS-1825-07-30/0006/block/R00064-B004?highlight="built+by+Handel")
+![An organ built by Handel?](section:MRS/MRS-1825-07-30/0003/block/R00028-B004?highlight="had+been+builtby+Efandel")
 
 Neither report mentioned the first performance of *Messiah*. But with Handel having died in 1759, the story connecting him to a Douglas organ was already in print just 66 years after his death.
 
 ## The Island's first church organ
 
-In July 1863, a correspondent signing themselves 'A Pew-holder, St. G.' [wrote to the Manx Sun](/items/TMS/TMS-1863-07-25/0005/record/36), recalling stories of the sensation caused when the instrument was first installed. According to the writer, it was the first organ used in a Manx church.
+In July 1863, a correspondent signing themselves 'A Pew-holder, St. G.' [wrote to the Manx Sun](/items/TMS/TMS-1863-07-25/0023/record/239), recalling stories of the sensation caused when the instrument was first installed. According to the writer, it was the first organ used in a Manx church.
 
 Farmers coming to Douglas for the Saturday market would stay overnight so that they could attend church the next morning and hear the extraordinary new instrument. Some people supposedly walked from the farthest corners of the Island for the experience.
 
@@ -53,9 +53,9 @@ The writer even joked that churches could accommodate fewer people in 1863 than 
 
 But the old organ had seen better days, and the correspondent wanted a replacement. Its illustrious past was no longer enough.
 
-![A traditional rumour](section:TMS/TMS-1863-07-25/0005/block/R00036-B001?highlight="the+traditional+rumour+be+true+that+the+great+Handel" "By 1863, the connection was explicitly described as a tradition.")
+![A traditional rumour](section:TMS/TMS-1863-07-25/0023/block/R00239-B001?highlight="the+traditional+ramour+be+true+that+the+great+Handel" "By 1863, the connection was explicitly described as a tradition.")
 
-The following summer, a [grand bazaar and fancy fair in the Nunnery grounds](/items/TMS/TMS-1864-08-06/0004/record/35) helped raise money for a new organ. There were refreshments, raffles, marionettes, a band from Liverpool and even an outdoor concert by members of an opera company. The paper again mentioned the Handel connection, though it wondered what foundation there was for the story.
+The following summer, a [grand bazaar and fancy fair in the Nunnery grounds](/items/TMS/TMS-1864-08-06/0012/record/147) helped raise money for a new organ. There were refreshments, raffles, marionettes, a band from Liverpool and even an outdoor concert by members of an opera company. The paper again mentioned the Handel connection, though it wondered what foundation there was for the story.
 
 In April 1865, the [new organ was inaugurated](/items/WAC/WAC-1865-04-25/0003/record/57). Built by Forster and Andrews of Hull, it was put through its paces by visiting Liverpool organist George Hirst. The evening anthem was, rather fittingly, the Hallelujah Chorus from *Messiah*.
 

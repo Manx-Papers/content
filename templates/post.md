@@ -14,18 +14,18 @@ summary: "One or two sentences for the blog index, search engines, link previews
 # sources: the Articles the post relies on: paste each Article's copy-link address, with a label
 # "Paper, date: headline". A /read/ page only when the point is the whole page.
 sources:
-  - url: https://beta.manxpapers.com/items/IME/IME-1946-07-05/0001/record/172
+  - url: https://beta.manxpapers.com/items/IME/IME-1946-07-05/0002/record/179
     label: "Isle of Man Examiner, 5 July 1946: Do We Still Offer a Magic Holiday Isle?"
-  - url: /read/IME/IME-1946-07-05/1
+  - url: /read/IME/IME-1946-07-05/2
     label: "Isle of Man Examiner, 5 July 1946: front page"
 ---
 Open with the story. Link every factual claim to the Article it comes from, like
-[the Examiner asked](/items/IME/IME-1946-07-05/0001/record/172). Link a whole page,
-like [the front page](/read/IME/IME-1946-07-05/1), only when the point is the page itself.
+[the Examiner asked](/items/IME/IME-1946-07-05/0002/record/179). Link a whole page,
+like [the front page](/read/IME/IME-1946-07-05/2), only when the point is the page itself.
 
 ## A heading (use ##, the title is the only top-level heading)
 
-Plain Markdown: **bold**, *italic*, [links](/items/IME/IME-1946-07-05/0001/record/172), lists and quotes.
+Plain Markdown: **bold**, *italic*, [links](/items/IME/IME-1946-07-05/0002/record/179), lists and quotes.
 
 - A list item
 - Another

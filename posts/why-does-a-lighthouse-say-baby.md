@@ -12,7 +12,7 @@ sources:
     label: "Isle of Man Examiner, 3 December 1954: Helicopter brings Calf mother to the mainland — The storm, the helicopter operation and a letter on the same page asking who should pay."
   - url: /items/IMT/IMT-1954-12-04/0001/record/215
     label: "Isle of Man Times, 4 December 1954: Helicopter taking off from the Calf — The photograph of the helicopter leaving the Calf."
-  - url: /items/GFL/GFL-1954-12-04/0002/record/52
+  - url: /items/GFL/GFL-1954-12-04/0001/record/49
     label: "Green Final, 4 December 1954: Good Work — Dogs' Home advertisement — The Dogs’ Home’s celebratory poem."
   - url: /items/MNH/MNH-1954-12-07/0001/record/4
     label: "Mona's Herald, 7 December 1954: Helicopter baby not yet named — An update on the baby and an account of the cost of helicopter rescue."
@@ -77,9 +77,9 @@ At Ronaldsway, an ambulance was waiting to take her to the Jane Crookall Materni
 
 The following day, [the helicopter pilot returned to the Calf](/items/IMT/IMT-1954-12-04/0001/record/1) to tell Commander Williams that he was a father.
 
-The rescue even found its way into the [advertising columns of the *Green Final*](/items/GFL/GFL-1954-12-04/0002/record/52). The Victoria Tavern in Douglas, better known as the Dogs' Home, celebrated the happy outcome in verse.
+The rescue even found its way into the [advertising columns of the *Green Final*](/items/GFL/GFL-1954-12-04/0001/record/49). The Victoria Tavern in Douglas, better known as the Dogs' Home, celebrated the happy outcome in verse.
 
-![Good Work — the Dogs' Home advert](section:GFL/GFL-1954-12-04/0002/block/R00052-B000 "Even a Douglas pub celebrated the rescue.")
+![Good Work — the Dogs' Home advert](section:GFL/GFL-1954-12-04/0001/block/R00049-B000 "Even a Douglas pub celebrated the rescue.")
 ::: description
 A Victoria Tavern advertisement headed Good Work, with a short celebratory poem praising the rescuers and wishing the baby a long life. Below the poem are the Dogs’ Home name, the slogan “Slip in — when you slip out!”, the Drumgold Street address and the name of proprietress E. McAleer.
 :::

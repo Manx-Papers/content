@@ -22,7 +22,7 @@ sources:
     label: "Isle of Man Times, 4 September 1915: Manx Industries Association, Ltd."
   - url: /items/IME/IME-1915-09-18/0004/record/111
     label: "Isle of Man Examiner, 18 September 1915: Rev. Copeland Smith's Knitting Industry"
-  - url: /items/IMT/IMT-1915-10-23/0005/record/185
+  - url: /items/IMT/IMT-1915-10-23/0017/record/881
     label: "Isle of Man Times, 23 October 1915: Overcoats for Aliens"
   - url: /items/IMT/IMT-1916-01-22/0006/record/76
     label: "Isle of Man Times, 22 January 1916: Industrial Development in Douglas"
@@ -32,7 +32,7 @@ sources:
     label: "Isle of Man Examiner, 4 March 1916: Rev. Copeland Smith and His Work"
   - url: /items/IME/IME-1917-07-07/0003/record/68
     label: "Isle of Man Examiner, 7 July 1917: Manx Industries Association Ltd."
-  - url: /items/PCG/PCG-1919-01-04/0009/record/186
+  - url: /items/PCG/PCG-1919-01-04/0004/record/91
     label: "Peel City Guardian, 4 January 1919: Manx Industries production figures"
   - url: /items/IMT/IMT-1920-10-09/0005/record/36
     label: "Isle of Man Times, 9 October 1920: Steam Packet Records"
@@ -120,13 +120,13 @@ And in the middle of all this, he received a letter from Queen Alexandra, the Ki
 
 ## Should a subsidised organisation be allowed to compete for trade?
 
-Not everyone was happy with the success of Manx Industries. In October 1915, when the Government sought 6,000 overcoats for the prisoners interned at Knockaloe, the association was reported to have [won the bulk of the order — 5,000 coats](/items/IMT/IMT-1915-10-23/0005/record/185). Douglas tradesmen questioned whether this amounted to unfair competition. The association paid no rent for Noble's Hall, was not bound by trade union rules or required to pay standard wages, and had no management costs. They also doubted whether unskilled labour could produce a garment as difficult to make as an overcoat. [A shop assistant later made the same complaint in the Times](/items/IMT/IMT-1915-10-30/0010/record/262).
+Not everyone was happy with the success of Manx Industries. In October 1915, when the Government sought 6,000 overcoats for the prisoners interned at Knockaloe, the association was reported to have [won the bulk of the order — 5,000 coats](/items/IMT/IMT-1915-10-23/0017/record/881). Douglas tradesmen questioned whether this amounted to unfair competition. The association paid no rent for Noble's Hall, was not bound by trade union rules or required to pay standard wages, and had no management costs. They also doubted whether unskilled labour could produce a garment as difficult to make as an overcoat. [A shop assistant later made the same complaint in the Times](/items/IMT/IMT-1915-10-30/0010/record/262).
 
-![Overcoats for aliens](section:IMT/IMT-1915-10-23/0005/block/R00185-B002?highlight="Association+has+secured+the+order+for+5,000")
+![Overcoats for aliens](section:IMT/IMT-1915-10-23/0017/block/R00881-B000?highlight="Association+has+secured+the+order+for+5,000")
 
 The Government's response was that the association had tendered the lowest price, submitted the best sample of cloth and undertaken to have the coats made by Manx labour on the Island. Acceptance was conditional on a satisfactory sample coat.
 
-![The terms on which Manx Industries competed](section:IMT/IMT-1915-10-23/0005/block/R00185-B003?highlight="in+Noble’s+Hall+free+of+rent+and+they+ate+not+bound+by+Trade+Union+rules+nor+are+they+bound+to+pay+standard+wages")
+![The terms on which Manx Industries competed](section:IMT/IMT-1915-10-23/0017/block/R00881-B001?highlight="in+Noble’s+Hall,+free+of+rent,+and+they+are+not+bound+by+Frade+Union+rules,+nor+are+they+bound+to+pay+standard+wages")
 
 [Copeland-Smith replied in the following week's Times](/items/IMT/IMT-1915-10-30/0010/record/262). He maintained that the association had consistently paid at least 50 per cent more than the trade union rate for sock-making, and that the cost of training inexperienced workers offset the savings in management expenses. He argued that the competing tradesmen intended to have the coats made across the water, whereas his scheme would keep approximately £1,000 in wages in Douglas. The tradesmen disputed his account, and a shop assistant feared that securing work for women might cost men their jobs. It was an argument about how best to keep employment on the Island at a time when almost every business was struggling.
 
@@ -173,7 +173,7 @@ The Examiner described Manx Industries as the Island's largest employer of labou
 
 ## What had the women made by the end of the war?
 
-In January 1919, the [Peel City Guardian published an extraordinary little set of figures](/items/PCG/PCG-1919-01-04/0009/record/186) for the association's output. Among the items manufactured were:
+In January 1919, the [Peel City Guardian published an extraordinary little set of figures](/items/PCG/PCG-1919-01-04/0004/record/91) for the association's output. Among the items manufactured were:
 
 - 1,273,397 pairs of socks for the British Army, as well as shirts and pants.
 - 437,299 pairs of socks for the Royal Navy, as well as stockings.
@@ -183,7 +183,7 @@ In January 1919, the [Peel City Guardian published an extraordinary little set o
 
 The newspaper put the grand total, including goods made for private trade, at around **2.66 million**. And remember that in the summer of 1915 this had been a knitting scheme in a chapel vestry.
 
-![The output of Manx Industries](section:PCG/PCG-1919-01-04/0009/block/R00186-B000 "The wartime production figures make remarkable reading.")
+![The output of Manx Industries](section:PCG/PCG-1919-01-04/0004/block/R00091-B000 "The wartime production figures make remarkable reading.")
 
 In October 1919, Tynwald formally expressed its appreciation. G. Fred Clucas told the Court that the enterprise had distributed £35,000 in wages and spent £50,000 in other ways, normally employed 600 people, and provided employment for another 200 in related industries. He compared Copeland-Smith's efforts with those of Bishop Wilson during the famine of 1740, when the bishop had brought corn to the Island and sold it at nominal prices.
 

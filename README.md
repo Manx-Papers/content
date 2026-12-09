@@ -120,23 +120,23 @@ rules below disagree, the rules below (and `node scripts/validate.mjs`) decide w
 - **Link to Articles, not pages.** Every factual claim links to the archive, and the link should be
   the **Article** it comes from. Press the Article's copy-link button (on its search result, in
   View Article or on the Article's page) and paste the address, for example
-  `[the Examiner asked](https://beta.manxpapers.com/items/IME/IME-1946-07-05/0001/record/172)`.
+  `[the Examiner asked](https://beta.manxpapers.com/items/IME/IME-1946-07-05/0002/record/179)`.
   - The check accepts the address as pasted, from Beta or the live site, and stores it as the
-    Article's page on the site, `/items/IME/IME-1946-07-05/0001/record/172` (web#189). Typing that
+    Article's page on the site, `/items/IME/IME-1946-07-05/0002/record/179` (web#189). Typing that
     path works too.
   - An older View Article address (`/search?view=…`) is stored as the Article's page as well. A
     section's address (`/sections/…`) stays a section page: the Article's page, opened at that
     section.
   - An Article link opens the story on its own page, even when it continues on another page of the
     paper.
-  - Use a page link (`/read/IME/IME-1946-07-05/1`) only when the point is the whole page, such as
+  - Use a page link (`/read/IME/IME-1946-07-05/2`) only when the point is the whole page, such as
     its layout or everything printed on it.
   - The same applies to links in the text and to `sources`.
 - **Sources.** List the Articles the post relies on under `sources`. Give every entry a `url` and a
   readable `label` in the form "Paper, date: headline":
   ```yaml
   sources:
-    - url: https://beta.manxpapers.com/items/IME/IME-1946-07-05/0001/record/172
+    - url: https://beta.manxpapers.com/items/IME/IME-1946-07-05/0002/record/179
       label: "Isle of Man Examiner, 5 July 1946: Do We Still Offer a Magic Holiday Isle?"
   ```
   Without a label, an Article shows its address and a page shows only "IME, 5 July 1946, page 1",
