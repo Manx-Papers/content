@@ -22,7 +22,7 @@ sources:
     label: "Ramsey Courier, 25 January 1946: Senior Tourist Trophy Found"
   - url: /items/IMT/IMT-1946-01-26/0006/record/194
     label: "Isle of Man Times, 26 January 1946: Senior Trophy Found in Vienna"
-  - url: /items/TTS/TTS-1934-05-31/0021/record/169
+  - url: /items/TTS/TTS-1934-05-31/0009/record/14
     label: "TT Special, 31 May 1934: C. R. Collier and the Marquis de Mouzilly St Mars Trophy"
 ---
 
@@ -49,7 +49,7 @@ _This is the story of how they came home._
 
 ![The Tourist Trophy, pictured in 1938](section:IMT/IMT-1938-06-11/0011/block/R00294-B000 "The Senior Tourist Trophy, reproduced in the Isle of Man Times of 11 June 1938, page 11.")
 
-The Senior prize is known by the wonderfully grand name **Marquis de Mouzilly St Mars Trophy**, after the man who presented it. A [1934 TT publication refers to the original 1907 award](/items/TTS/TTS-1934-05-31/0021/record/169). The silver Mercury, inspired by Giambologna's statue of the Roman messenger god, stands atop a winged wheel, while shields on the plinth record generations of Senior TT winners.
+The Senior prize is known by the wonderfully grand name **Marquis de Mouzilly St Mars Trophy**, after the man who presented it. A [1934 TT publication refers to the original 1907 award](/items/TTS/TTS-1934-05-31/0009/record/14). The silver Mercury, inspired by Giambologna's statue of the Roman messenger god, stands atop a winged wheel, while shields on the plinth record generations of Senior TT winners.
 
 ![Giambologna’s Mercury in Florence](giambologna-mercury-florence.jpg "Giambologna’s Mercury in Florence, the sculpture which inspired the figure on the Senior TT trophy. Photograph supplied by the author.")
 
