@@ -10,7 +10,7 @@ sources:
     label: "Isle of Man Examiner, 9 September 1916: Filming The Manxman — recruiting the crowd"
   - url: /items/MNH/MNH-1916-09-13/0002/record/53
     label: "Mona's Herald, 13 September 1916: Filming The Manxman — instructions for the extras"
-  - url: /items/PCG/PCG-1916-09-16/0005/record/61
+  - url: /items/PCG/PCG-1916-09-16/0013/record/128
     label: "Peel City Guardian, 16 September 1916: Filming The Manxman — the mock Tynwald"
   - url: /items/IME/IME-1916-09-23/0008/record/106
     label: "Isle of Man Examiner, 23 September 1916: Filming The Manxman — closing scenes"
@@ -48,11 +48,11 @@ The American director George Loane Tucker, working for the London Film Company, 
 
 ![Instructions for the crowd](section:MNH/MNH-1916-09-13/0002/block/R00053-B001?highlight=natural+camera+bats)
 
-The special trains from Douglas were packed and many people were left behind. According to the [Peel City Guardian](/items/PCG/PCG-1916-09-16/0005/record/61), the crowd was probably larger than at the real Tynwald Day. There were stalls, amusements and even an auctioneer. The Douglas Choral Union helped populate the procession, and real soldiers from the guard at Knockaloe lined the path to the Hill.
+The special trains from Douglas were packed and many people were left behind. According to the [Peel City Guardian](/items/PCG/PCG-1916-09-16/0013/record/128), the crowd was probably larger than at the real Tynwald Day. There were stalls, amusements and even an auctioneer. The Douglas Choral Union helped populate the procession, and real soldiers from the guard at Knockaloe lined the path to the Hill.
 
-![The crowds at the mock Tynwald](section:PCG/PCG-1916-09-16/0005/block/R00061-B000)
+![The crowds at the mock Tynwald](section:PCG/PCG-1916-09-16/0013/block/R00128-B001?highlight="probably+more+than+is+usually+present")
 
-![Soldiers from Knockaloe](section:PCG/PCG-1916-09-16/0005/block/R00061-B001?highlight="guard+at+Knockaloe")
+![Soldiers from Knockaloe](section:PCG/PCG-1916-09-16/0013/block/R00128-B002?highlight="guard+at+Knockaloe")
 
 Elsewhere, the Nunnery stood in for Government House and the old Royal Hotel, then the Steam Packet offices, became a courthouse. The [Examiner](/items/IME/IME-1916-09-23/0008/record/106) reported that real fishermen from the herring fleet were recruited for a florin (two shillings) apiece. They carried Pete on their shoulders across the bridge in Douglas, but when filming was over they refused to return to their boats until they had been paid.
 
