@@ -2,7 +2,7 @@
 title: "What happened to the two Manxmen? One was lost to fire, the other to Cornwall."
 date: 2026-12-14
 summary: "Two silent films of Hall Caine's novel brought film crews to the Island. One staged an entire Tynwald Day; the other left Manx cinema audiences wondering where their Island had gone."
-tags: [film, Hall Caine, Tynwald, First World War, Alfred Hitchcock, Douglas, St. John's]
+tags: ["film", "Hall Caine", "Tynwald", "First World War", "Alfred Hitchcock", "Douglas", "St. John's"]
 sources:
   - url: /items/RYC/RYC-1931-09-04/0002/record/25
     label: "Ramsey Courier, 4 September 1931: Death of Sir Hall Caine — his life and literary success"
