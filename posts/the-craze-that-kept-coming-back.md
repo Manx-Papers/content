@@ -41,7 +41,7 @@ sources:
 ---
 Today we have roller skating at the Fun Barn, and many of us remember the Rollerdrome at Summerland. But the Manx newspapers reveal that our love affair with roller skating goes back much further. As the [Isle of Man Times put it on New Year’s Day 1921](/items/IMT/IMT-1921-01-01/0006/record/307), the craze ‘comes and goes and comes back again’.
 
-![Roller skating returns](section:IMT/IMT-1921-01-01/0006/block/R00307-B000?highlight=craze+comes+goes+back "The newspaper had already seen this happen before.")
+![Roller skating returns](section:IMT/IMT-1921-01-01/0006/block/R00307-B000?highlight=%22comes+aud+goes+and+comes+back+again%22 "The newspaper had already seen this happen before.")
 
 ## The Victorian skating mania
 
