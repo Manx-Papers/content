@@ -26,6 +26,14 @@ sources:
     label: "Ramsey Courier, 18 April 1958: More Music in Ramsey"
   - url: /items/IME/IME-1959-03-12/0003/record/226
     label: "Isle of Man Examiner, 12 March 1959: Hotel Bans Teddy Boys"
+  - url: /items/IDT/IDT-1959-03-18/0007/record/54
+    label: "Isle of Man Daily Times, 18 March 1959: The Editor's Postbag"
+  - url: /items/IDT/IDT-1960-07-12/0005/record/21
+    label: "Isle of Man Daily Times, 12 July 1960: Young Manx Girls are Certainly Not Work Shy"
+  - url: /items/IDT/IDT-1959-09-14/0009/record/39
+    label: "Isle of Man Daily Times, 14 September 1959: Teen-Land"
+  - url: /items/IDT/IDT-1961-03-13/0007/record/40
+    label: "Isle of Man Daily Times, 13 March 1961: Teenland"
 ---
 At the Marown ploughing match in February 1897, the reporter for [Mona's Herald](/items/MNH/MNH-1897-02-17/0008/record/89) seemed almost as interested in the spectators as in the ploughing. There had been a particularly good turnout of young ladies, whom he described as being of sweet teen age and 'hardly even osculatory experienced'.
 
@@ -119,6 +127,48 @@ In March 1959, the [Examiner reported that the Majestic Hotel had banned Teddy b
 ![No Edwardian style clothing](section:IME/IME-1959-03-12/0003/block/R00226-B001?highlight=Edwardian+style+clothing "The dress code was aimed specifically at Teddy boys.")
 
 The grandchildren of the Edwardians were now wearing an imitation of their grandparents' clothes to shock their parents' generation.
+
+## The teenagers answer back
+
+A few days after the Majestic's ban, the [letters page of the Isle of Man Daily Times](/items/IDT/IDT-1959-03-18/0007/record/54) gave the other side of the story. A proposal to install a jukebox at Candyland in Castletown had drawn objections from a correspondent calling themselves 'Music Lover'.
+
+A group of local teenagers, signing themselves the Juke Box Committee, pointed out that the church youth club only met once a week. What were they supposed to do on the other six evenings? Even standing on street corners talking brought accusations of loitering. They said they did not drink, so public houses were out of the question.
+
+![Reply to Music Lover](section:IDT/IDT-1959-03-18/0007/block/R00054-B002?highlight=%22not+our+idea+of+living%22 "Castletown teenagers explain why staying at home every evening was not enough.")
+
+They even referred to Castletown as the 'Ghost Town', wondering whether their critic was afraid it might lose its ghost if any signs of life appeared in its empty streets.
+
+Another correspondent, signing themselves 'Tom Dooley Fan', wondered sarcastically whether they were expected to go for a ramble over Snaefell instead.
+
+![A teenager replies](section:IDT/IDT-1959-03-18/0007/block/R00054-B003?highlight=Snaefell "Another young reader joins the debate.")
+
+## Their own money
+
+On the Isle of Man, the holiday industry gave young people a particularly good opportunity to earn money of their own. In July 1960, the [Daily Times ran a feature on the growing number of schoolgirls taking summer jobs](/items/IDT/IDT-1960-07-12/0005/record/21). Some were already working after school and would go full-time once the holidays began, waiting on tables, helping in boarding houses and working in shops.
+
+![Young Manx girls are certainly not work shy](section:IDT/IDT-1960-07-12/0005/block/R00021-B003)
+
+The paper expected many teenagers to earn £5 a week or more, with tips on top for some. Girls told the writer they were saving for a holiday of their own at the end of the season or buying a new winter wardrobe, rather than relying on their parents.
+
+Not everybody approved. Some felt that employers should be paying adult staff properly instead of employing children at lower rates. The article even reported that a nine-year-old had been offered £2 a week to wipe tables and clean out ashtrays in a café. She had declined with thanks!
+
+![How young is too young to work?](section:IDT/IDT-1960-07-12/0005/block/R00096-B001?highlight=%22declined+with+thanks%22 "Not every prospective summer worker was tempted by the offer.")
+
+## Their own newspaper page
+
+By September 1959, the Daily Times had a regular column called [Teen-Land, written by Robert Kelly](/items/IDT/IDT-1959-09-14/0009/record/39), with news for teenagers and the latest record releases. Kelly challenged the negative stereotypes of young people and took issue with other Manx newspaper columnists who tarred them all with the same brush.
+
+![Teen-Land](section:IDT/IDT-1959-09-14/0009/block/R00039-B000)
+
+There was even a Manx Top Twenty, compiled from record sales at Fox and Lane in Drumgold Street, Douglas. That week, Russ Conway's *China Tea* was at number one, with Paul Anka's *Lonely Boy* at number two and Cliff Richard's *Living Doll* at number five.
+
+![Manx Top Twenty](section:IDT/IDT-1959-09-14/0009/block/R00089-B003 "What was selling in a Douglas record shop in September 1959.")
+
+In March 1961, [the newspaper confirmed that the regular writer of its Teenland page was a teenager](/items/IDT/IDT-1961-03-13/0007/record/40). He was temporarily off sick, and a self-confessed 'Square' had stepped in to cover for him. The substitute admitted that he could not quite understand the appeal of Cliff Richard's singing, but thought it better not to say too much if he wanted a peaceful life at home with his teenage daughters.
+
+![He will be back](section:IDT/IDT-1961-03-13/0007/block/R00040-B002?highlight=teenager "The regular writer of the teenage page was a teenager himself.")
+
+In little more than fourteen years, the teenager had gone from being a new word in a letter to the editor to having a newspaper page of his own.
 
 ## The birth of the Manx teenager
 
