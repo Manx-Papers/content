@@ -42,7 +42,6 @@ Young people in their teens are hardly a modern invention. But the teenager, as 
 Nearly thirty years after the ploughing match, there was another hint of things to come. In June 1925, [E. Quiggin & Co. of 57 Victoria Street, Douglas](/items/IME/IME-1925-06-12/0004/record/203), advertised washing dresses for girls in their 'Teen-age'.
 
 ![Washing dresses for girls](section:IME/IME-1925-06-12/0004/block/R00203-B000?highlight=Teen-age "The shop was already distinguishing girls in their teens from its other customers.")
-
 ::: description
 An advertisement for Vogue's special carnival offer, including Parisian models, knitted clothes and washing dresses for girls in their teens, from E. Quiggin & Co. of Victoria Street, Douglas.
 :::
@@ -76,7 +75,6 @@ The teenager had acquired a name, and adults were already debating what to do ab
 By April 1949, the word was appearing in a rather different setting. An [advertisement for spring fashions](/items/IMT/IMT-1949-04-23/0005/record/202) in the Isle of Man Times promoted coats, suits and frocks specially for teenagers.
 
 ![Specially for teenagers](section:IMT/IMT-1949-04-23/0005/block/R00202-B000?highlight=Specially+for+Teenagers "The new generation was being addressed directly as customers.")
-
 ::: description
 A spring fashion advertisement promoting coats, suits and frocks specially for teenagers, with the word 'Teenagers' prominently printed.
 :::
@@ -98,7 +96,6 @@ And the stories in the papers help explain why.
 In June 1957, the [Mermaid Coffee Bar opened at 1 Market Hill, Ramsey](/items/RYC/RYC-1957-05-31/0005/record/162). It offered espresso coffee, snacks, contemporary décor and lighting, and was open seven days a week.
 
 ![The Mermaid Coffee Bar](section:RYC/RYC-1957-05-31/0005/block/R00162-B000?highlight=Espresso+Coffee "A new kind of meeting place in the centre of Ramsey.")
-
 ::: description
 Opening advertisement for the Mermaid Coffee Bar at 1 Market Hill, Ramsey, on Saturday 1 June 1957, promoting espresso coffee, snacks and contemporary décor and lighting.
 :::
