@@ -36,8 +36,6 @@ sources:
     label: "Green Final, 27 November 1954: Skating Craze Wears Off"
   - url: /items/IMT/IMT-1955-04-01/0007/record/319
     label: "Isle of Man Times, 1 April 1955: From Roller Skating to Dancing"
-  - url: /items/IME/IME-1958-04-03/0011/record/246
-    label: "Isle of Man Examiner, 3 April 1958: Roller Skating Is Out!!"
 ---
 Today we have roller skating at the Fun Barn, and many of us remember the Rollerdrome at Summerland. But the Manx newspapers reveal that our love affair with roller skating goes back much further. As the [Isle of Man Times put it on New Year’s Day 1921](/items/IMT/IMT-1921-01-01/0006/record/307), the craze ‘comes and goes and comes back again’.
 
@@ -118,12 +116,8 @@ In April 1955, Mrs Corkill’s son Lewis Rae told the licensing bench that his y
 
 Exactly the reverse of what had happened in 1929.
 
-In 1958, a committee of Port Erin Commissioners recommended against turning the unused Sea View dormitory at Bradda Glen into a rink. The building was unsuitable and the conversion costs were too high for the likely benefit. The [Examiner’s headline](/items/IME/IME-1958-04-03/0011/record/246) was wonderfully emphatic.
-
-![Roller skating is out](section:IME/IME-1958-04-03/0011/block/R00246-B000)
-
 ## And back again, at Summerland
 
 Manx National Heritage’s later exhibition, [Remembering Summerland](https://artsandculture.google.com/story/remembering-summerland-manx-national-heritage/zQVBPOB9-5c-Kg?hl=en), confirms that the original Summerland complex, which opened in 1971, included a roller-skating rink. That takes the story beyond the newspaper coverage searched here and into the living memories of many Islanders.
 
-Roller skating was apparently out in 1958. But if there is one thing the Manx newspapers teach us about this particular fashion, it is that it rarely stays out for long.
+If there is one thing the Manx newspapers teach us about this particular fashion, it is that it rarely stays out for long.
