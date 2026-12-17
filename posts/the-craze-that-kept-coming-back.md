@@ -36,6 +36,12 @@ sources:
     label: "Green Final, 27 November 1954: Skating Craze Wears Off"
   - url: /items/IMT/IMT-1955-04-01/0007/record/319
     label: "Isle of Man Times, 1 April 1955: From Roller Skating to Dancing"
+  - url: /items/IMT/IMT-1954-02-20/0005/record/109
+    label: "Isle of Man Times, 20 February 1954: Pride comes before a fall!"
+  - url: /items/IME/IME-1956-07-13/0005/record/273
+    label: "Isle of Man Examiner, 13 July 1956: Roller skating at Douglas Holiday Camp"
+  - url: /items/HNS/HNS-1957-07-30/0011/record/116
+    label: "Holiday News, 30 July 1957: Roller-skating is fun!"
 ---
 Today we have roller skating at the Fun Barn, and many of us remember the Rollerdrome at Summerland. But the Manx newspapers reveal that our love affair with roller skating goes back much further. As the [Isle of Man Times put it on New Year’s Day 1921](/items/IMT/IMT-1921-01-01/0006/record/307), the craze ‘comes and goes and comes back again’.
 
@@ -106,6 +112,13 @@ In October 1953, plans were approved to convert the former Salvation Army Hall i
 
 ![A rink for teenagers](section:IMT/IMT-1953-10-17/0003/block/R00041-B001?highlight=ideal+teenagers+winter+evenings)
 
+The new rink was in use by February 1954, when the [Times published these two photographs](/items/IMT/IMT-1954-02-20/0005/record/109) of the young skaters.
+
+![Skaters at Wellington Street](section:IMT/IMT-1954-02-20/0005/block/R00109-B000)
+::: description
+Two black-and-white photographs: young people wearing roller skates pose together, some standing and others crouching or sitting on the floor. In the lower photograph several of them are sprawled on the floor, laughing or smiling.
+:::
+
 By November 1954, the rink was already having to close two or three nights a week. Its proprietors successfully [applied for permission to provide dancing](/items/GFL/GFL-1954-11-27/0005/record/100) on two evenings instead, to meet demand for both old-time and modern dancing.
 
 ![Skating craze wears off](section:GFL/GFL-1954-11-27/0005/block/R00100-B000)
@@ -115,6 +128,18 @@ In April 1955, Mrs Corkill’s son Lewis Rae told the licensing bench that his y
 ![From roller skating to dancing](section:IMT/IMT-1955-04-01/0007/block/R00319-B001)
 
 Exactly the reverse of what had happened in 1929.
+
+Roller skating was still a holiday attraction. In July 1956, the [Examiner photographed a group at Douglas Holiday Camp](/items/IME/IME-1956-07-13/0005/record/273), and the following summer [Holiday News pictured skaters at the White City open-air rink](/items/HNS/HNS-1957-07-30/0011/record/116).
+
+![Douglas Holiday Camp skaters](section:IME/IME-1956-07-13/0005/block/R00273-B000 "Part of the Examiner’s Spot Yourself competition.")
+::: description
+A large group poses outdoors in several rows, with some sitting or kneeling at the front. Roller skates are visible on their feet. The newspaper has drawn a circle around one person in the back row.
+:::
+
+![Skating at White City](section:HNS/HNS-1957-07-30/0011/block/R00116-B000)
+::: description
+A black-and-white photograph of several skaters on an open-air rink. A young woman in a light-coloured dress and four-wheeled skates is prominent in the foreground, with other skaters and a railing behind her.
+:::
 
 ## And back again, at Summerland
 
