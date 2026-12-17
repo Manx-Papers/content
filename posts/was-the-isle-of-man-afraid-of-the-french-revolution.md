@@ -39,6 +39,8 @@ Whether these words were written on the Island or reproduced from a newspaper el
 
 Perhaps we should not be surprised. Beneath the [elaborate masthead](/read/MNM/MNM-1793-02-05/1) of the newspaper, complete with the Three Legs of Man, was its Latin motto:
 
+![Manks Mercury masthead with the Three Legs of Man and the Latin motto Pro Rege, Lege, Grege](masthead.png "The masthead of the Manks Mercury, 5 February 1793. Manx National Heritage.")
+
 *Pro Rege, Lege, Grege* — For King, Law and People.
 
 There is something rather ironic about Manx readers being told that they already enjoyed liberty in its truest sense. As the Island's constitutional history shows, in 1793 the House of Keys was still unelected. It would be another 74 years before the Island held its first House of Keys general election.
