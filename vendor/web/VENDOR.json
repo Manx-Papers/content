@@ -1,11 +1,11 @@
 {
   "source": "Manx-Papers/web",
-  "commit": "6e931f7d9c735d7a35fef53825b54caa2d581296",
-  "source_status": "Manx-Papers/web main 6e931f7, the merge of web#233 (Control #315: the blog keeps its index, posts and page shell for 10 minutes, retries failed reads and shows a self-retrying error page; blog.mjs takes the cache and retry functions from the Worker and gains no import). Only blog.mjs changed since 8115865. All five files are identical to web main at that commit.",
+  "commit": "465d6b39df9f94e218c2248a9cc24904d683ab0e",
+  "source_status": "Manx-Papers/web main 465d6b3 (web#245 merge: story copy link, tags as RSS categories; with web#244 the new story page layout). Only blog.mjs differs from the 973d985 copy.",
   "drift_guard": "web test/blog-vendor.test.mjs pins the same five hashes, so a web change to these files fails web CI until this copy is updated too.",
   "note": "Copied unchanged from web src/ so posts are checked by the exact rules the Web Worker serves with. Update all five together when web's src/blog.mjs, clipping.mjs, markdown.mjs, proxy.mjs or security.mjs change; tests/content.test.mjs checks these hashes.",
   "files": {
-    "blog.mjs": "4c5b96a2708f5ccd8ddb777fda6a8691c2fd61c27b5d12448d194019bb92efb0",
+    "blog.mjs": "6f25333586c159dc05e7798758057e38e2eb90b5bc94b2673fb22a625a54b9c0",
     "clipping.mjs": "0bd1e745087631f06a9af6dff7700beef8f15e71487f416becb927a94c998258",
     "markdown.mjs": "bca30b7833bcee129aaff02ce679a4e13dfa8cbd130f83a674a9fa76cb2a8985",
     "proxy.mjs": "93f5fb45f661d4d9ddac0690a0b2105d4f3919b0773614e7c22991de7b5d7f04",

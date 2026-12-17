@@ -33,8 +33,9 @@ export const TAG = /^[\p{L}\p{N}](?:[\p{L}\p{N}\p{M}'’.&-]| (?=[^ ])){0,39}$/u
 export const TAG_RULE = "use words of letters, digits, hyphens, apostrophes, full stops or &, with single spaces, at most 40 characters";
 const tagKey = tag => tag.normalize('NFC').toLowerCase();
 // A post's tags as links (one per tag, ignoring case). Empty when none.
+const uniqueTags = tags => { const seen = new Set(); return tags.filter(tag => !seen.has(tagKey(tag)) && seen.add(tagKey(tag))); };
 function tagList(tags) {
-  const seen = new Set(), items = tags.filter(tag => !seen.has(tagKey(tag)) && seen.add(tagKey(tag)))
+  const items = uniqueTags(tags)
     .map(tag => '<li><a href="/blog?tag=' + encodeURIComponent(tag) + '">' + escapeHTML(tag) + '</a></li>').join('');
   return items ? '<ul class="blog-tags" role="list" aria-label="Tags">' + items + '</ul>' : '';
 }
@@ -149,31 +150,36 @@ const BLOG_DESCRIPTION = 'Stories from the Manx Papers archive of Isle of Man ne
 export const BLOG_CALLOUT = '<div class="blog-callout">\n'
   + '<p>Each story explores a single topic. It was written by AI, using the Manx Papers archive, with some background from other sources.</p>\n'
   + "<p>Newspapers are contemporary, which is their advantage. But they can carry the mistakes and biases of their day, and our archive isn't complete, so these stories may contain errors and require verification and expansion.</p>\n"
-  + '<p>Want to explore your own topic? <a href="/connect-ai">Connect your AI assistant</a>.</p>\n'
   + '</div>\n';
 const DEFAULT_IMAGE_ALT = 'Manx Papers: The Isle of Man in Print';
+
+// Control #356 (owner, 17 Dec 2026): the index and tag views open with the site's dark page band (the title
+// and callout), then a sea-foam bar inviting readers to connect their AI assistant, with one link at its right.
+const blogBand = (title, link) => '<div class="page-band blog-band">\n<h1>' + title + '</h1>\n' + BLOG_CALLOUT + '</div>\n'
+  + '<div class="home-band blog-bar"><p>Want to explore your own topic? <a href="/connect-ai">Connect your AI assistant</a>.</p>'
+  + '<p class="blog-bar-link">' + link + '</p></div>\n';
 
 // The listing, or with `tag` the posts carrying that tag (the spelling shown is the newest post's).
 // Each card is one link: the title's ::after covers the card, and the tag links sit above it.
 export function renderIndex(posts, origin, tag) {
   const items = posts.map(post => '<li><article class="blog-card" aria-labelledby="post-' + post.slug + '">'
-    + '<h2 id="post-' + post.slug + '"><a class="blog-card-link" href="/blog/' + post.slug + '">' + escapeHTML(post.title) + '</a></h2>'
+    // Owner, 17 Dec 2026: the date above the title, as on the home page.
     + '<p class="blog-byline">' + timeTag(post.date) + '</p>'
-    + '<p>' + escapeHTML(post.summary) + '</p>' + tagList(post.tags) + '</article></li>').join('');
+    + '<h2 id="post-' + post.slug + '"><a class="blog-card-link" href="/blog/' + post.slug + '">' + escapeHTML(post.title) + '</a></h2>'
+    + '<p class="blog-card-summary">' + escapeHTML(post.summary) + '</p>' + tagList(post.tags) + '</article></li>').join('');
   const list = items ? '<ul class="blog-list" role="list">' + items + '</ul>' : '<p>There are no stories yet.</p>';
   if (tag) return {
     title: escapeHTML('Stories tagged ‘' + tag + '’'),
     // A filtered view of /blog: never indexed, and canonical to the blog itself.
     head: headTags({title: 'Manx Papers: Stories tagged ' + tag, description: 'Manx Papers stories tagged ' + tag + '.',
       url: origin + '/blog', image: origin + DEFAULT_IMAGE, imageAlt: DEFAULT_IMAGE_ALT, type: 'website', noindex: true}),
-    content: '<h1>Stories tagged ‘' + escapeHTML(tag) + '’</h1>\n' + BLOG_CALLOUT + '<p class="blog-intro"><a href="/blog">All stories</a></p>\n' + list,
+    content: blogBand('Stories tagged ‘' + escapeHTML(tag) + '’', '<a href="/blog">All stories</a>') + list,
   };
   return {
     title: BLOG_NAME,
     head: headTags({title: FEED_TITLE, description: BLOG_DESCRIPTION,
       url: origin + '/blog', image: origin + DEFAULT_IMAGE, imageAlt: DEFAULT_IMAGE_ALT, type: 'website'}),
-    content: '<h1>' + BLOG_NAME + '</h1>\n' + BLOG_CALLOUT + '<p class="blog-intro">Every story links to the newspaper pages it draws on. '
-      + '<a href="/blog/feed.xml">Follow by RSS</a>.</p>\n' + list,
+    content: blogBand(BLOG_NAME, '<a href="/blog/feed.xml">Follow by RSS</a>') + list,
   };
 }
 
@@ -193,15 +199,24 @@ export async function renderPost(post, origin, day, env, {head = false, image = 
     title: escapeHTML(post.title),
     head: headTags({title: post.title, description: post.summary, url: origin + '/blog/' + post.slug, image: shareImage,
       imageAlt: post.image ? post.image_alt : DEFAULT_IMAGE_ALT, type: 'article', published: post.date, updated: post.updated, noindex: noindex || scheduled}),
-    content: banner + '<div class="blog-post-nav">\n<nav class="blog-breadcrumb" aria-label="Breadcrumb"><a href="/blog">' + BLOG_LINK + '</a></nav>\n'
-      + tagList(post.tags) + '</div>\n<article class="blog-post" aria-labelledby="post-title">\n<div class="blog-post-head">\n'
-      + '<h1 id="post-title">' + escapeHTML(post.title) + '</h1>\n'
-      + '<p class="blog-byline">By ' + escapeHTML(post.author) + ' · ' + timeTag(post.date)
-      + (post.updated ? ' · Updated ' + timeTag(post.updated) : '') + '</p>\n'
+    // Control #356 (owner, 17 Dec 2026): a thin dark bar holds the way back to Stories; a light band the
+    //date and title; the story stays on its white card below, its tags at the very end ("More stories about").
+    content: banner + '<article class="blog-post-page" aria-labelledby="post-title">\n'
+      + '<nav class="page-band blog-crumb-bar" aria-label="Breadcrumb"><a href="/blog">' + BLOG_LINK + '</a></nav>\n'
+      + '<div class="page-band page-band-light blog-post-head">\n'
+      // Owner: the date above the title, as on the home page; no "By" line (every story is Manx Papers').
+      + '<p class="blog-byline">' + timeTag(post.date) + (post.updated ? ' · Updated ' + timeTag(post.updated) : '') + '</p>\n'
+      // Control #358: a copy-link button beside the title (site/blog-page.js copies data-url).
+      + '<div class="blog-title-row"><h1 id="post-title">' + escapeHTML(post.title) + '</h1>'
+      + '<button id="story-copy-link" type="button" class="icon-button copy-link-icon" data-icon="link" aria-label="Copy story link" title="Copy story link" data-url="'
+      + escapeHTML(origin + '/blog/' + post.slug) + '"></button></div>\n'
       + (scheduled ? '<p class="blog-scheduled" role="note">Scheduled: this post is not listed in ' + BLOG_NAME + ' until ' + longDate(post.date) + '.</p>\n' : '')
-      + '</div>\n<div class="blog-body">\n' + html + '\n</div>\n<div class="blog-post-footer">\n'
+      + '</div>\n<div class="blog-post">\n<div class="blog-body">\n' + html + '\n</div>\n'
+      + '<div class="blog-post-footer">\n'
       + (post.ai_assisted ? '<p class="blog-ai-note">' + AI_NOTE + '</p>\n' : '')
-      + '<h2>Sources in the archive</h2>\n<ul class="blog-sources">' + sources + '</ul>\n</div>\n</article>',
+      + '<h2>Sources in the archive</h2>\n<ul class="blog-sources">' + sources + '</ul>\n'
+      + (tagList(post.tags) ? '<div class="blog-more"><p id="more-stories">More stories about</p>' + tagList(post.tags).replace('aria-label="Tags"', 'aria-labelledby="more-stories"') + '</div>\n' : '')
+      + '</div>\n</div>\n</article>',
   };
 }
 
@@ -209,7 +224,9 @@ const xml = value => escapeHTML(value);
 export function renderFeed(posts, origin) {
   const items = posts.slice(0, FEED_SIZE).map(post => '<item><title>' + xml(post.title) + '</title><link>' + origin + '/blog/' + post.slug
     + '</link><guid isPermaLink="true">' + origin + '/blog/' + post.slug + '</guid><pubDate>' + rfc822(post.date)
-    + '</pubDate><description>' + xml(post.summary) + '</description></item>').join('');
+    + '</pubDate><description>' + xml(post.summary) + '</description>'
+    // Control #358 (owner, 17 Dec 2026): the tags as RSS categories, for the home page's lead story.
+    + uniqueTags(post.tags ?? []).map(tag => '<category>' + xml(tag) + '</category>').join('') + '</item>').join('');
   return '<?xml version="1.0" encoding="utf-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
     + '<title>' + FEED_TITLE + '</title><link>' + origin + '/blog</link><description>' + BLOG_DESCRIPTION + '</description>'
     + '<language>en-gb</language><atom:link href="' + origin + '/blog/feed.xml" rel="self" type="application/rss+xml"/>'
