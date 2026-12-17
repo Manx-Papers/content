@@ -31,7 +31,7 @@ sources:
 ---
 Would learning Manx help you earn a living? Was there any room for it in an already crowded school timetable? And if almost everyone spoke English, why bother trying to save it?
 
-These might sound like modern arguments, but they were being made in the pages of the [Isle of Man Examiner in September 1898](/items/IME/IME-1898-09-10/0003/record/216). What makes the debate particularly poignant is that Manx was then still a language which people had grown up speaking, and the opportunity to pass it on to another generation was slipping away. In the last years of Queen Victoria’s reign and the early years of Edward VII’s, a remarkable group of people set about trying to change that.
+These might sound like arguments made during *Blein ny Gaelgey* (Year of the Manx Language, 2026), but they were being made in the pages of the [Isle of Man Examiner in September 1898](/items/IME/IME-1898-09-10/0003/record/216). What makes the debate particularly poignant is that Manx was then still a language which people had grown up speaking, and the opportunity to pass it on to another generation was slipping away. In the last years of Queen Victoria’s reign and the early years of Edward VII’s, a remarkable group of people set about trying to change that.
 
 ## A plea from a little Manxman
 
@@ -128,6 +128,12 @@ At the Pan-Celtic Congress in Caernarfon in 1904, [Sophia Morrison reported on t
 The census had found that about one person in twelve spoke Manx. But although John Joseph Kneen had successfully passed an examination to teach the language, getting it into day schools remained an uphill struggle. Even members of the society disagreed about how far to press the authorities.
 
 ![The report to the Pan-Celtic Congress](section:PCG/PCG-1904-09-10/0002/block/R00005-B000?highlight="1+in+12")
+
+The first revival did not, however, halt the decline of Manx as a language passed down from parents to children.
+
+As later research and surviving recordings show, from the 1930s onwards a new generation of enthusiasts learnt directly from the remaining traditional speakers. In 1947 the Irish Taoiseach, Éamon de Valera, met Ned Maddrell at Cregneash. The following year the Irish Folklore Commission sent a mobile recording unit to the Island to preserve the voices of the remaining speakers.
+
+Maddrell, generally regarded as the last traditional native speaker, died in 1974. By then, others had learnt Manx and were teaching it themselves. A further phase of the revival gathered pace in the 1990s, and Manx-medium primary education began in 2001.
 
 Who were the Victorians who refused to let Manx die? They were people like William Quayle, A. W. Moore and Canon Savage, who made the case for its survival; Sophia Morrison, Edmund Goodwin and J. J. Kneen, who turned that ambition into practical work; and the native speakers, volunteer teachers and learners who gave their time to the cause.
 
