@@ -131,9 +131,9 @@ The census had found that about one person in twelve spoke Manx. But although Jo
 
 The first revival did not, however, halt the decline of Manx as a language passed down from parents to children.
 
-As later research and surviving recordings show, from the 1930s onwards a new generation of enthusiasts learnt directly from the remaining traditional speakers. In 1947 the Irish Taoiseach, Éamon de Valera, met Ned Maddrell at Cregneash. The following year the Irish Folklore Commission sent a mobile recording unit to the Island to preserve the voices of the remaining speakers.
+In 1948, the Irish Folklore Commission sent a mobile recording unit to the Island to preserve the voices of the remaining speakers. Ned Maddrell, generally regarded as the last traditional native Manx speaker, died in 1974.
 
-Maddrell, generally regarded as the last traditional native speaker, died in 1974. By then, others had learnt Manx and were teaching it themselves. A further phase of the revival gathered pace in the 1990s, and Manx-medium primary education began in 2001.
+A further phase of the revival gathered pace in the 1990s, leading to the establishment of the Manx-language primary school, Bunscoill Ghaelgagh, in 2001.
 
 Who were the Victorians who refused to let Manx die? They were people like William Quayle, A. W. Moore and Canon Savage, who made the case for its survival; Sophia Morrison, Edmund Goodwin and J. J. Kneen, who turned that ambition into practical work; and the native speakers, volunteer teachers and learners who gave their time to the cause.
 
