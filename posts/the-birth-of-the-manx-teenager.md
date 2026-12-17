@@ -1,5 +1,5 @@
 ---
-title: "The birth of the Manx teenager"
+title: "When was the Manx teenager born?"
 date: 2026-12-16
 summary: "From Victorian girls of 'sweet teen age' to the espresso bars and Teddy boys of the 1950s, the newspapers reveal how a new generation acquired a name, a market and a culture of its own."
 tags: ["social history", "teenagers", "Marown", "Douglas", "Ramsey", "1940s", "1950s", "fashion", "music"]
