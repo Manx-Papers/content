@@ -150,6 +150,7 @@ const BLOG_DESCRIPTION = 'Stories from the Manx Papers archive of Isle of Man ne
 export const BLOG_CALLOUT = '<div class="blog-callout">\n'
   + '<p>Each story explores a single topic. It was written by AI, using the Manx Papers archive, with some background from other sources.</p>\n'
   + "<p>Newspapers are contemporary, which is their advantage. But they can carry the mistakes and biases of their day, and our archive isn't complete, so these stories may contain errors and require verification and expansion.</p>\n"
+  + "<p>As the saying goes, <em>“Don't believe everything you read in the papers.”</em></p>\n"
   + '</div>\n';
 const DEFAULT_IMAGE_ALT = 'Manx Papers: The Isle of Man in Print';
 
@@ -210,6 +211,8 @@ export async function renderPost(post, origin, day, env, {head = false, image = 
       + '<div class="blog-title-row"><h1 id="post-title">' + escapeHTML(post.title) + '</h1>'
       + '<button id="story-copy-link" type="button" class="icon-button copy-link-icon" data-icon="link" aria-label="Copy story link" title="Copy story link" data-url="'
       + escapeHTML(origin + '/blog/' + post.slug) + '"></button></div>\n'
+      // Owner, 17 Dec 2026: the summary shown on the story's card introduces it under the title.
+      + (post.summary ? '<p class="blog-standfirst">' + escapeHTML(post.summary) + '</p>\n' : '')
       + (scheduled ? '<p class="blog-scheduled" role="note">Scheduled: this post is not listed in ' + BLOG_NAME + ' until ' + longDate(post.date) + '.</p>\n' : '')
       + '</div>\n<div class="blog-post">\n<div class="blog-body">\n' + html + '\n</div>\n'
       + '<div class="blog-post-footer">\n'

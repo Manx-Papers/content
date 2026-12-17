@@ -1,11 +1,11 @@
 {
   "source": "Manx-Papers/web",
-  "commit": "465d6b39df9f94e218c2248a9cc24904d683ab0e",
-  "source_status": "Manx-Papers/web main 465d6b3 (web#245 merge: story copy link, tags as RSS categories; with web#244 the new story page layout). Only blog.mjs differs from the 973d985 copy.",
+  "commit": "be709f9ba7187c114849514424401fd65f6b5955",
+  "source_status": "Manx-Papers/web main be709f9 (web#248 the Stories callout saying; web#249 the saying on its own line and the story summary under its title). Only blog.mjs differs from the 465d6b3 copy.",
   "drift_guard": "web test/blog-vendor.test.mjs pins the same five hashes, so a web change to these files fails web CI until this copy is updated too.",
   "note": "Copied unchanged from web src/ so posts are checked by the exact rules the Web Worker serves with. Update all five together when web's src/blog.mjs, clipping.mjs, markdown.mjs, proxy.mjs or security.mjs change; tests/content.test.mjs checks these hashes.",
   "files": {
-    "blog.mjs": "6f25333586c159dc05e7798758057e38e2eb90b5bc94b2673fb22a625a54b9c0",
+    "blog.mjs": "2c3609fdf3aea90d5d6d6edfffa7bcbbd6d89c7eb1d5d82c78a3aff663055e58",
     "clipping.mjs": "0bd1e745087631f06a9af6dff7700beef8f15e71487f416becb927a94c998258",
     "markdown.mjs": "bca30b7833bcee129aaff02ce679a4e13dfa8cbd130f83a674a9fa76cb2a8985",
     "proxy.mjs": "93f5fb45f661d4d9ddac0690a0b2105d4f3919b0773614e7c22991de7b5d7f04",
