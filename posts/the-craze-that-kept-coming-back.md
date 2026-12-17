@@ -64,6 +64,8 @@ The inaugural opening of this really magnificent skating rink pavilion and recre
 
 A surviving [Plimpton roller skate in the Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object/nmah_673420) gives an idea of the equipment: a wooden footplate, leather straps and four wooden wheels. The museum’s example is not known to have been used on the Island.
 
+![Victorian Plimpton roller skate with wooden footplate, leather straps and four wheels](plimpton-roller-skate.jpg "Plimpton roller skate, National Museum of American History, Smithsonian Institution (CC0).")
+
 There were terraced asphalt walks, grassy banks, lamps, a rockery with a cascade and an iron pavilion. A brass and string band supplied the music. Roller skating was a fashionable social occasion, not merely something to keep children occupied.
 
 By October 1889, however, the Buck’s Road rink had been removed. A [letter from an irritated Douglas resident](/items/IMT/IMT-1889-10-26/0010/record/654) complained that boys had taken their skates onto the pavements instead, endangering pedestrians, especially elderly people who could not get out of their way.
