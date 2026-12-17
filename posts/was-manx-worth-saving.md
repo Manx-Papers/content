@@ -129,11 +129,7 @@ The census had found that about one person in twelve spoke Manx. But although Jo
 
 ![The report to the Pan-Celtic Congress](section:PCG/PCG-1904-09-10/0002/block/R00005-B000?highlight="1+in+12")
 
-The first revival did not, however, halt the decline of Manx as a language passed down from parents to children.
-
-Ned Maddrell, generally regarded as the last traditional native Manx speaker, died in 1974.
-
-A further phase of the revival gathered pace in the 1990s, leading to the establishment of the Manx-language primary school, Bunscoill Ghaelgagh, in 2001.
+The first revival did not, however, halt the decline of Manx as a language passed down from parents to children. Ned Maddrell, generally regarded as the last traditional native Manx speaker, died in 1974. A further phase of the revival gathered pace in the 1990s, leading to the establishment of the Manx-language primary school, Bunscoill Ghaelgagh, in 2001.
 
 Who were the Victorians who refused to let Manx die? They were people like William Quayle, A. W. Moore and Canon Savage, who made the case for its survival; Sophia Morrison, Edmund Goodwin and J. J. Kneen, who turned that ambition into practical work; and the native speakers, volunteer teachers and learners who gave their time to the cause.
 
