@@ -62,6 +62,8 @@ By July, Douglas had a grand new rink on Buck’s Road. The [Mona Daily Programm
 The inaugural opening of this really magnificent skating rink pavilion and recreation grounds took place last evening at seven o’clock, in presence of a large concourse, comprising the élite and fashion of our town and neighbourhood, not less than 1800 to 2000 persons being present at one time. The scene which presented itself to the spectator upon entering the rink was most gay and animating. Here might be seen an anxious crowd of devotees to the glacial art eager to share in the pleasures of their darling pastime fairly beseiging the skate armoury (if we may coin a term) in their incessant demand for skates, taxing the energies and patience of the good-natured attendant at that department to the
 :::
 
+A surviving [Plimpton roller skate in the Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object/nmah_673420) gives an idea of the equipment: a wooden footplate, leather straps and four wooden wheels. The museum’s example is not known to have been used on the Island.
+
 There were terraced asphalt walks, grassy banks, lamps, a rockery with a cascade and an iron pavilion. A brass and string band supplied the music. Roller skating was a fashionable social occasion, not merely something to keep children occupied.
 
 By October 1889, however, the Buck’s Road rink had been removed. A [letter from an irritated Douglas resident](/items/IMT/IMT-1889-10-26/0010/record/654) complained that boys had taken their skates onto the pavements instead, endangering pedestrians, especially elderly people who could not get out of their way.
