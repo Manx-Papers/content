@@ -131,7 +131,7 @@ The census had found that about one person in twelve spoke Manx. But although Jo
 
 The first revival did not, however, halt the decline of Manx as a language passed down from parents to children.
 
-In 1948, the Irish Folklore Commission sent a mobile recording unit to the Island to preserve the voices of the remaining speakers. Ned Maddrell, generally regarded as the last traditional native Manx speaker, died in 1974.
+Ned Maddrell, generally regarded as the last traditional native Manx speaker, died in 1974.
 
 A further phase of the revival gathered pace in the 1990s, leading to the establishment of the Manx-language primary school, Bunscoill Ghaelgagh, in 2001.
 
