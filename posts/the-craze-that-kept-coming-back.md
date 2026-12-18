@@ -4,6 +4,8 @@ date: 2026-12-18
 summary: "From the fashionable Victorian crowds at Buck’s Road to the teenage skaters of the 1950s, Manx newspapers reveal a pastime that repeatedly swept the Island — and repeatedly fell out of fashion."
 tags: ["Douglas", "social history", "leisure", "roller skating", "Summerland"]
 sources:
+  - url: /items/IME/IME-1896-05-23/0004/record/186
+    label: "Isle of Man Examiner, 23 May 1896: New armoury and drill shed"
   - url: /items/TMS/TMS-1874-10-10/0007/record/352
     label: "Manx Sun, 10 October 1874: Geo. Greatrex, photographer"
   - url: /items/IMT/IMT-1875-10-23/0008/record/278
@@ -67,7 +69,7 @@ On 27 October 1875, George Greatrex opened a roller-skating rink at the Belle Vu
 
 ![The opening of Douglas Skating Rink](section:IMT/IMT-1875-10-23/0008/block/R00278-B000?highlight=%22Belle+Vue+Rooms%22+%22October+27%22+%22Roller+Skates%22)
 
-On 11 December, [Mrs Loch, the Lieutenant-Governor’s wife, visited the rink](/items/MNH/MNH-1875-12-23/0005/record/37) with Mrs Drinkwater. Two days later, [Wellington Hall opened as a rival skating rink](/items/WAC/WAC-1875-12-14/0005/record/108). Greatrex had meanwhile [secured the Drill Shed](/items/IMT/IMT-1875-12-18/0001/record/211), a room measuring 90 by 45 feet. It [opened on New Year’s Day 1876](/items/IMT/IMT-1876-01-01/0004/record/48), while his original rink was closed for repairs.
+On 11 December, [Mrs Loch, the Lieutenant-Governor’s wife, visited the rink](/items/MNH/MNH-1875-12-23/0005/record/37) with Mrs Drinkwater. Two days later, [Wellington Hall opened as a rival skating rink](/items/WAC/WAC-1875-12-14/0005/record/108). Greatrex had meanwhile [secured the Drill Shed](/items/IMT/IMT-1875-12-18/0001/record/211), a room measuring 90 by 45 feet. This is not to be confused with the Drill Hall by the Brown Bobby on Peel Road, which was not [built until 1896](/items/IME/IME-1896-05-23/0004/record/186). It [opened on New Year’s Day 1876](/items/IMT/IMT-1876-01-01/0004/record/48), while his original rink was closed for repairs.
 
 ![The Drill Shed opens on New Year’s Day](section:IMT/IMT-1876-01-01/0004/block/R00048-B000?highlight=%22Closed+for+Repairs%22+%22DRILL+SHED+OPENS%22)
 
