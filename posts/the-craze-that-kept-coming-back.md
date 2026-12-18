@@ -1,7 +1,7 @@
 ---
 title: "How long have we been roller skating on the Isle of Man?"
 date: 2026-12-18
-summary: "From the fashionable Victorian crowds at Buck’s Road to the teenage skaters of the 1950s, Manx newspapers reveal a pastime that repeatedly swept the Island — and repeatedly fell out of fashion."
+summary: "From the fashionable Victorian crowds on Parade Street to the teenage skaters of the 1950s, Manx newspapers reveal a pastime that repeatedly swept the Island — and repeatedly fell out of fashion."
 tags: ["Douglas", "social history", "leisure", "roller skating", "Summerland"]
 sources:
   - url: /items/IME/IME-1896-05-23/0004/record/186
@@ -175,4 +175,4 @@ A black-and-white photograph of several skaters on an open-air rink. A young wom
 
 Manx National Heritage’s later exhibition, [Remembering Summerland](https://artsandculture.google.com/story/remembering-summerland-manx-national-heritage/zQVBPOB9-5c-Kg?hl=en), confirms that the original Summerland complex, which opened in 1971, included a roller-skating rink. That takes the story beyond the newspaper coverage searched here and into the living memories of many Islanders.
 
-If there is one thing the Manx newspapers teach us about this particular fashion, it is that it rarely stays out for long.
+So we have been roller skating on the Isle of Man for more than 150 years, since at least [27 October 1875](/items/IMT/IMT-1875-10-23/0008/record/278), when Greatrex opened his rink on Parade Street. The craze comes and goes, but it rarely stays out of fashion for long.
