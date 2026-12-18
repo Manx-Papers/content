@@ -4,6 +4,22 @@ date: 2026-12-18
 summary: "From the fashionable Victorian crowds at Buck’s Road to the teenage skaters of the 1950s, Manx newspapers reveal a pastime that repeatedly swept the Island — and repeatedly fell out of fashion."
 tags: ["Douglas", "social history", "leisure", "roller skating", "Summerland"]
 sources:
+  - url: /items/IME/IME-1896-05-23/0004/record/186
+    label: "Isle of Man Examiner, 23 May 1896: New armoury and drill shed"
+  - url: /items/TMS/TMS-1874-10-10/0007/record/352
+    label: "Manx Sun, 10 October 1874: Geo. Greatrex, photographer"
+  - url: /items/IMT/IMT-1875-10-23/0008/record/278
+    label: "Isle of Man Times, 23 October 1875: Douglas Skating Rink Company"
+  - url: /items/TMS/TMS-1875-10-30/0014/record/135
+    label: "Manx Sun, 30 October 1875: Skating rink"
+  - url: /items/MNH/MNH-1875-12-23/0005/record/37
+    label: "Mona’s Herald, 23 December 1875: Skating in Douglas"
+  - url: /items/WAC/WAC-1875-12-14/0005/record/108
+    label: "Isle of Man Weekly Advertising Circular, 14 December 1875: Wellington Hall skating rink"
+  - url: /items/IMT/IMT-1875-12-18/0001/record/211
+    label: "Isle of Man Times, 18 December 1875: The Original Skating Rink"
+  - url: /items/IMT/IMT-1876-01-01/0004/record/48
+    label: "Isle of Man Times, 1 January 1876: Skating! Skating!"
   - url: /items/IMT/IMT-1876-01-08/0010/record/242
     label: "Isle of Man Times, 8 January 1876: The Original Skating Rink"
   - url: /items/IMT/IMT-1876-01-22/0002/record/220
@@ -36,6 +52,12 @@ sources:
     label: "Green Final, 27 November 1954: Skating Craze Wears Off"
   - url: /items/IMT/IMT-1955-04-01/0007/record/319
     label: "Isle of Man Times, 1 April 1955: From Roller Skating to Dancing"
+  - url: /items/IMT/IMT-1954-02-20/0005/record/109
+    label: "Isle of Man Times, 20 February 1954: Pride comes before a fall!"
+  - url: /items/IME/IME-1956-07-13/0005/record/273
+    label: "Isle of Man Examiner, 13 July 1956: Roller skating at Douglas Holiday Camp"
+  - url: /items/HNS/HNS-1957-07-30/0011/record/116
+    label: "Holiday News, 30 July 1957: Roller-skating is fun!"
 ---
 Today we have roller skating at the Fun Barn, and many of us remember the Rollerdrome at Summerland. But the Manx newspapers reveal that our love affair with roller skating goes back much further. As the [Isle of Man Times put it on New Year’s Day 1921](/items/IMT/IMT-1921-01-01/0006/record/307), the craze ‘comes and goes and comes back again’.
 
@@ -43,9 +65,17 @@ Today we have roller skating at the Fun Barn, and many of us remember the Roller
 
 ## The Victorian skating mania
 
-In January 1876, roller skating was already all the rage in Douglas. At the Drill Shed, near the railway station, [Greatrex’s rink](/items/IMT/IMT-1876-01-08/0010/record/242) advertised its Swedish pine floor, patent skates and the patronage of Mrs Loch and the Island’s ladies and gentry. Its proprietor claimed to have introduced skating to the Island and made a point of challenging his competitors to compare their equipment with his.
+On 27 October 1875, George Greatrex opened a roller-skating rink at the Belle Vue Rooms on the Parade in Douglas. A [photographer with a studio at 36 Prospect Hill](/items/TMS/TMS-1874-10-10/0007/record/352), Greatrex invited the public to watch local gentlemen demonstrate Malcomson’s patent roller skates in his [opening advertisement](/items/IMT/IMT-1875-10-23/0008/record/278). Within days, the [Manx Sun reported](/items/TMS/TMS-1875-10-30/0014/record/135) that the room was crowded nightly and admission had been reduced to threepence.
 
-![The original skating rink](section:IMT/IMT-1876-01-08/0010/block/R00242-B000?highlight=Skating+rage+fashion)
+![The opening of Douglas Skating Rink](section:IMT/IMT-1875-10-23/0008/block/R00278-B000?highlight=%22Belle+Vue+Rooms%22+%22October+27%22+%22Roller+Skates%22)
+
+On 11 December, [Mrs Loch, the Lieutenant-Governor’s wife, visited the rink](/items/MNH/MNH-1875-12-23/0005/record/37) with Mrs Drinkwater. Two days later, [Wellington Hall opened as a rival skating rink](/items/WAC/WAC-1875-12-14/0005/record/108). Greatrex had meanwhile [secured the Drill Shed](/items/IMT/IMT-1875-12-18/0001/record/211), a room measuring 90 by 45 feet. *(This is not to be confused with the Drill Hall by the Brown Bobby on Peel Road, which was not* [*built until 1896.)*](/items/IME/IME-1896-05-23/0004/record/186) The Drill Shed [opened on New Year’s Day 1876](/items/IMT/IMT-1876-01-01/0004/record/48), while his original rink was closed for repairs.
+
+![The Drill Shed opens on New Year’s Day](section:IMT/IMT-1876-01-01/0004/block/R00048-B000?highlight=%22Closed+for+Repairs%22+%22DRILL+SHED+OPENS%22)
+
+By January 1876, roller skating was all the rage in Douglas. At the Drill Shed, near the railway station, [Greatrex’s rink](/items/IMT/IMT-1876-01-08/0010/record/242) advertised its Swedish pine floor, patent skates and the patronage of Mrs Loch and the Island’s ladies and gentry. Its proprietor claimed to have introduced skating to the Island and made a point of challenging his competitors to compare their equipment with his.
+
+![The original skating rink](section:IMT/IMT-1876-01-08/0010/block/R00242-B000?highlight=%22original+skating+rink%22+%22Railway+Station+Douglas%22+%22Swedish+Pine%22+%22first+to+introduce+Skating+in+the+Island%22)
 
 The fashion was so infectious that a correspondent writing under the name ‘Enjoyment’ [suggested that King William’s College should have its own rink](/items/IMT/IMT-1876-01-22/0002/record/220). If other people were enjoying themselves, why should the boys miss out?
 
@@ -55,6 +85,12 @@ By July, Douglas had a grand new rink on Buck’s Road. The [Mona Daily Programm
 ::: text
 The inaugural opening of this really magnificent skating rink pavilion and recreation grounds took place last evening at seven o’clock, in presence of a large concourse, comprising the élite and fashion of our town and neighbourhood, not less than 1800 to 2000 persons being present at one time. The scene which presented itself to the spectator upon entering the rink was most gay and animating. Here might be seen an anxious crowd of devotees to the glacial art eager to share in the pleasures of their darling pastime fairly beseiging the skate armoury (if we may coin a term) in their incessant demand for skates, taxing the energies and patience of the good-natured attendant at that department to the
 :::
+
+![Skaters performing figures at the Buck’s Road rink](section:MDP/MDP-1876-07-13/0002/block/R00003-B002?highlight=Plimpton+%22Dutch+roll%22+%22spread+eagle%22+%22quaint+gyration%22)
+
+A surviving [Plimpton roller skate in the Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object/nmah_673420) gives an idea of the equipment: a wooden footplate, leather straps and four wooden wheels.
+
+![Victorian Plimpton roller skate with wooden footplate, leather straps and four wheels](plimpton-roller-skate.jpg "Plimpton roller skate, National Museum of American History, Smithsonian Institution (CC0).")
 
 There were terraced asphalt walks, grassy banks, lamps, a rockery with a cascade and an iron pavilion. A brass and string band supplied the music. Roller skating was a fashionable social occasion, not merely something to keep children occupied.
 
@@ -106,6 +142,13 @@ In October 1953, plans were approved to convert the former Salvation Army Hall i
 
 ![A rink for teenagers](section:IMT/IMT-1953-10-17/0003/block/R00041-B001?highlight=ideal+teenagers+winter+evenings)
 
+The new rink was in use by February 1954, when the [Times published these two photographs](/items/IMT/IMT-1954-02-20/0005/record/109) of the young skaters.
+
+![Skaters at Wellington Street](section:IMT/IMT-1954-02-20/0005/block/R00109-B000)
+::: description
+Two black-and-white photographs: young people wearing roller skates pose together, some standing and others crouching or sitting on the floor. In the lower photograph several of them are sprawled on the floor, laughing or smiling.
+:::
+
 By November 1954, the rink was already having to close two or three nights a week. Its proprietors successfully [applied for permission to provide dancing](/items/GFL/GFL-1954-11-27/0005/record/100) on two evenings instead, to meet demand for both old-time and modern dancing.
 
 ![Skating craze wears off](section:GFL/GFL-1954-11-27/0005/block/R00100-B000)
@@ -115,6 +158,18 @@ In April 1955, Mrs Corkill’s son Lewis Rae told the licensing bench that his y
 ![From roller skating to dancing](section:IMT/IMT-1955-04-01/0007/block/R00319-B001)
 
 Exactly the reverse of what had happened in 1929.
+
+Roller skating was still a holiday attraction. In July 1956, the [Examiner photographed a group at Douglas Holiday Camp](/items/IME/IME-1956-07-13/0005/record/273), and the following summer [Holiday News pictured skaters at the White City open-air rink](/items/HNS/HNS-1957-07-30/0011/record/116).
+
+![Douglas Holiday Camp skaters](section:IME/IME-1956-07-13/0005/block/R00273-B000 "Part of the Examiner’s Spot Yourself competition.")
+::: description
+A large group poses outdoors in several rows, with some sitting or kneeling at the front. Roller skates are visible on their feet. The newspaper has drawn a circle around one person in the back row.
+:::
+
+![Skating at White City](section:HNS/HNS-1957-07-30/0011/block/R00116-B000)
+::: description
+A black-and-white photograph of several skaters on an open-air rink. A young woman in a light-coloured dress and four-wheeled skates is prominent in the foreground, with other skaters and a railing behind her.
+:::
 
 ## And back again, at Summerland
 
