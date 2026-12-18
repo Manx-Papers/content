@@ -64,7 +64,7 @@ The inaugural opening of this really magnificent skating rink pavilion and recre
 
 ![Skaters performing figures at the Buck’s Road rink](section:MDP/MDP-1876-07-13/0002/block/R00003-B002?highlight=Plimpton+%22Dutch+roll%22+%22spread+eagle%22+%22quaint+gyration%22)
 
-A surviving [Plimpton roller skate in the Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object/nmah_673420) gives an idea of the equipment: a wooden footplate, leather straps and four wooden wheels. The museum’s example is not known to have been used on the Island.
+A surviving [Plimpton roller skate in the Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object/nmah_673420) gives an idea of the equipment: a wooden footplate, leather straps and four wooden wheels.
 
 ![Victorian Plimpton roller skate with wooden footplate, leather straps and four wheels](plimpton-roller-skate.jpg "Plimpton roller skate, National Museum of American History, Smithsonian Institution (CC0).")
 
