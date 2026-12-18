@@ -62,6 +62,8 @@ By July, Douglas had a grand new rink on Buck’s Road. The [Mona Daily Programm
 The inaugural opening of this really magnificent skating rink pavilion and recreation grounds took place last evening at seven o’clock, in presence of a large concourse, comprising the élite and fashion of our town and neighbourhood, not less than 1800 to 2000 persons being present at one time. The scene which presented itself to the spectator upon entering the rink was most gay and animating. Here might be seen an anxious crowd of devotees to the glacial art eager to share in the pleasures of their darling pastime fairly beseiging the skate armoury (if we may coin a term) in their incessant demand for skates, taxing the energies and patience of the good-natured attendant at that department to the
 :::
 
+![Skaters performing figures at the Buck’s Road rink](section:MDP/MDP-1876-07-13/0002/block/R00003-B002?highlight=Plimpton+%22Dutch+roll%22+%22spread+eagle%22+%22quaint+gyration%22)
+
 A surviving [Plimpton roller skate in the Smithsonian’s National Museum of American History](https://americanhistory.si.edu/collections/object/nmah_673420) gives an idea of the equipment: a wooden footplate, leather straps and four wooden wheels. The museum’s example is not known to have been used on the Island.
 
 ![Victorian Plimpton roller skate with wooden footplate, leather straps and four wheels](plimpton-roller-skate.jpg "Plimpton roller skate, National Museum of American History, Smithsonian Institution (CC0).")
