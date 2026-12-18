@@ -4,6 +4,20 @@ date: 2026-12-18
 summary: "From the fashionable Victorian crowds at Buck’s Road to the teenage skaters of the 1950s, Manx newspapers reveal a pastime that repeatedly swept the Island — and repeatedly fell out of fashion."
 tags: ["Douglas", "social history", "leisure", "roller skating", "Summerland"]
 sources:
+  - url: /items/TMS/TMS-1874-10-10/0007/record/352
+    label: "Manx Sun, 10 October 1874: Geo. Greatrex, photographer"
+  - url: /items/IMT/IMT-1875-10-23/0008/record/278
+    label: "Isle of Man Times, 23 October 1875: Douglas Skating Rink Company"
+  - url: /items/TMS/TMS-1875-10-30/0014/record/135
+    label: "Manx Sun, 30 October 1875: Skating rink"
+  - url: /items/MNH/MNH-1875-12-23/0005/record/37
+    label: "Mona’s Herald, 23 December 1875: Skating in Douglas"
+  - url: /items/WAC/WAC-1875-12-14/0005/record/108
+    label: "Isle of Man Weekly Advertising Circular, 14 December 1875: Wellington Hall skating rink"
+  - url: /items/IMT/IMT-1875-12-18/0001/record/211
+    label: "Isle of Man Times, 18 December 1875: The Original Skating Rink"
+  - url: /items/IMT/IMT-1876-01-01/0004/record/48
+    label: "Isle of Man Times, 1 January 1876: Skating! Skating!"
   - url: /items/IMT/IMT-1876-01-08/0010/record/242
     label: "Isle of Man Times, 8 January 1876: The Original Skating Rink"
   - url: /items/IMT/IMT-1876-01-22/0002/record/220
@@ -49,9 +63,17 @@ Today we have roller skating at the Fun Barn, and many of us remember the Roller
 
 ## The Victorian skating mania
 
-In January 1876, roller skating was already all the rage in Douglas. At the Drill Shed, near the railway station, [Greatrex’s rink](/items/IMT/IMT-1876-01-08/0010/record/242) advertised its Swedish pine floor, patent skates and the patronage of Mrs Loch and the Island’s ladies and gentry. Its proprietor claimed to have introduced skating to the Island and made a point of challenging his competitors to compare their equipment with his.
+On 27 October 1875, George Greatrex opened a roller-skating rink at the Belle Vue Rooms on the Parade in Douglas. A [photographer with a studio at 36 Prospect Hill](/items/TMS/TMS-1874-10-10/0007/record/352), Greatrex invited the public to watch local gentlemen demonstrate Malcomson’s patent roller skates in his [opening advertisement](/items/IMT/IMT-1875-10-23/0008/record/278). Within days, the [Manx Sun reported](/items/TMS/TMS-1875-10-30/0014/record/135) that the room was crowded nightly and admission had been reduced to threepence.
 
-![The original skating rink](section:IMT/IMT-1876-01-08/0010/block/R00242-B000?highlight=Skating+rage+fashion)
+![The opening of Douglas Skating Rink](section:IMT/IMT-1875-10-23/0008/block/R00278-B000?highlight=%22Belle+Vue+Rooms%22+%22October+27%22+%22Roller+Skates%22)
+
+On 11 December, [Mrs Loch, the Lieutenant-Governor’s wife, visited the rink](/items/MNH/MNH-1875-12-23/0005/record/37) with Mrs Drinkwater. Two days later, [Wellington Hall opened as a rival skating rink](/items/WAC/WAC-1875-12-14/0005/record/108). Greatrex had meanwhile [secured the Drill Shed](/items/IMT/IMT-1875-12-18/0001/record/211), a room measuring 90 by 45 feet. It [opened on New Year’s Day 1876](/items/IMT/IMT-1876-01-01/0004/record/48), while his original rink was closed for repairs.
+
+![The Drill Shed opens on New Year’s Day](section:IMT/IMT-1876-01-01/0004/block/R00048-B000?highlight=%22Closed+for+Repairs%22+%22DRILL+SHED+OPENS%22)
+
+By January 1876, roller skating was all the rage in Douglas. At the Drill Shed, near the railway station, [Greatrex’s rink](/items/IMT/IMT-1876-01-08/0010/record/242) advertised its Swedish pine floor, patent skates and the patronage of Mrs Loch and the Island’s ladies and gentry. Its proprietor claimed to have introduced skating to the Island and made a point of challenging his competitors to compare their equipment with his.
+
+![The original skating rink](section:IMT/IMT-1876-01-08/0010/block/R00242-B000?highlight=%22original+skating+rink%22+%22Railway+Station+Douglas%22+%22Swedish+Pine%22+%22first+to+introduce+Skating+in+the+Island%22)
 
 The fashion was so infectious that a correspondent writing under the name ‘Enjoyment’ [suggested that King William’s College should have its own rink](/items/IMT/IMT-1876-01-22/0002/record/220). If other people were enjoying themselves, why should the boys miss out?
 
