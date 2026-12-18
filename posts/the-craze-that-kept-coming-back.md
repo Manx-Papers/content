@@ -1,5 +1,5 @@
 ---
-title: "The craze that kept coming back: roller skating on the Isle of Man"
+title: "How long have we been roller skating on the Isle of Man?"
 date: 2026-12-18
 summary: "From the fashionable Victorian crowds at Buck’s Road to the teenage skaters of the 1950s, Manx newspapers reveal a pastime that repeatedly swept the Island — and repeatedly fell out of fashion."
 tags: ["Douglas", "social history", "leisure", "roller skating", "Summerland"]
