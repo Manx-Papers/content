@@ -56,6 +56,10 @@ sources:
     label: "Peel City Guardian, 26 July 1924: page 6, Every Week Shop at the Co-operative Stores"
   - url: /read/PCG/PCG-1924-07-26/6
     label: "Peel City Guardian, 26 July 1924: page 6 (second copy), the Co-operative Stores advert reworded"
+  - url: /read/MNH/MNH-1876-06-21/12
+    label: "Mona's Herald, 21 June 1876: page 4, with the Cordaroy sale notice"
+  - url: /read/MNH/MNH-1876-06-21/4
+    label: "Mona's Herald, 21 June 1876: page 4 (second copy), with F. Falkner's adverts instead"
   - url: /read/MNH/MNH-1846-09-23/8
     label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
@@ -247,6 +251,10 @@ Some are easier to see. In the *Peel City Guardian* of 8 August 1925, the same s
 A year earlier, on 26 July 1924, the Co-operative Stores advert on page 6 was reworded between copies. One copy [heads it "Every Week Shop at the Co-operative Stores"](/read/PCG/PCG-1924-07-26/14); the [other](/read/PCG/PCG-1924-07-26/6) tells readers they can shop there without joining, though it is better to become a member. Even the price list changed: American roll bacon is 1s. in one and 1s. 1d. in the other, and whole hams 1s. 1d. against 1s. 2d.
 
 ![Two versions of the heading of a Co-operative Stores advert side by side. On the left, Every Week Shop at the Co-operative Stores; on the right, Co-operative Stores with a paragraph about becoming a member](co-op-both.jpg "Peel City Guardian, 26 July 1924, page 6: two versions of the same advert. Manx National Heritage.")
+
+Sometimes a few lines are simply in one copy and not the other. On page 4 of the *Mona's Herald* for 21 June 1876, [one copy](/read/MNH/MNH-1876-06-21/12) has a notice of the sale of Alfred Cordaroy's grocery stock, crossed through in pencil. In [the other](/read/MNH/MNH-1876-06-21/4) the sale notice has gone, and three short adverts from F. Falkner of Duke Street fill the space instead: a milliner, a salesman, and an apprentice.
+
+![The same column of small adverts in two copies of the Mona's Herald. On the left, a notice of an auction of grocery stock, crossed out in pencil, above Wanted adverts; on the right, no auction notice, but three short adverts from F. Falkner of Duke Street in its place](falkner-adverts-both.jpg "Mona's Herald, 21 June 1876, page 4: the same column in two copies. Manx National Heritage.")
 
 We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. How Manx printers handled this is still an open question.
 
