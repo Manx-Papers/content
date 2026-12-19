@@ -1,8 +1,9 @@
 ---
 title: "Did the organ on which Handel first performed Messiah end up in Sulby?"
 date: 2026-12-17
+updated: 2026-12-19
 summary: "A second-hand organ from Dublin, a 200-year-old Manx rumour and a rather intriguing keyboard in Sulby. Could they be connected to the first performance of Handel's Messiah?"
-tags: [Douglas, Sulby, music, churches, Methodism, 1700s, 1800s]
+tags: ["Douglas","Sulby","music","churches","Methodism","1700s","1800s"]
 sources:
   - url: /items/MNA/MNA-1825-05-26/0004/record/13
     label: "Manks Advertiser, 26 May 1825: Local news (St George's organ)"
@@ -22,6 +23,16 @@ sources:
     label: "Isle of Man Examiner, 29 August 1952: Craftsmen at work renovating the organ (photograph)"
   - url: /items/RYC/RYC-1914-06-12/0003/record/135
     label: "Ramsey Courier, 12 June 1914: Sulby"
+  - url: /items/IMT/IMT-1952-02-16/0008/record/235
+    label: "Isle of Man Times, 16 February 1952: Oldest Church Organ Goes"
+  - url: /items/TMS/TMS-1863-01-17/0012/record/96
+    label: "Manx Sun, 17 January 1863: Ramsey and District (Lezayre)"
+  - url: /items/WAC/WAC-1863-01-13/0003/record/27
+    label: "Isle of Man Weekly Advertising Circular, 13 January 1863: Miscellaneous"
+  - url: /items/IMT/IMT-1879-06-14/0005/record/61
+    label: "Isle of Man Times, 14 June 1879: Ramsey and the North (Scraps from Sulby)"
+  - url: /items/RYC/RYC-1914-04-17/0002/record/109
+    label: "Ramsey Courier, 17 April 1914: Opening of Sulby Wesleyan Chapel"
 ---
 At this time of year, the Hallelujah Chorus from Handel's *Messiah* is a familiar sound. But could a little Methodist chapel in Sulby have a connection to the very first performance of one of the world's most famous pieces of music?
 
@@ -94,13 +105,31 @@ The occasion for the newspaper report was another substantial renovation of the 
 A black-and-white photograph of men working among the pipes and wooden framework of the church organ.
 :::
 
-But how many pipes from the eighteenth-century instrument really remained after its replacement in 1865? And what had happened to the rest of it?
+Earlier that year, the [Isle of Man Times](/items/IMT/IMT-1952-02-16/0008/record/235) had published a history of the organ based on Tootell's booklet. It described not a succession of entirely new instruments, but three rebuilds: in 1833, when a second manual and pedal pipes were added; some thirty years later, when more stops were added; and in 1893, when it gained a third manual.
+
+![Oldest church organ goes](section:IMT/IMT-1952-02-16/0008/block/R00235-B006 "The old instrument was dismantled in February 1952.")
+
+The paper said that many of the old pipes were by then more than 200 years old, and some had bent or broken with age. The pipes were being sent away for incorporation into the new organ.
+
+![Three rebuilds](section:IMT/IMT-1952-02-16/0008/block/R00235-B004?highlight=%22organ+was+rebuilt%22 "The later account treats the organ's history as a series of rebuilds.")
+
+The contemporary description of a new organ in 1865 and the later account of a rebuild are not necessarily incompatible: a substantially new instrument could incorporate older pipework. But without a detailed record of the work, we cannot be sure which parts were retained or what happened to the rest.
 
 ## The clue in Sulby
 
 The organ associated with the story is at Sulby Methodist Chapel, not St Stephen's parish church.
 
-According to the [Manx Notebook's survey of the Island's organs](https://www.isle-of-man.com/manxnotebook/music/organs.htm), an organ was installed in the old Methodist chapel in 1871, just six years after St George's acquired its replacement. It was subsequently moved to the new chapel in 1914. The [Ramsey Courier](/items/RYC/RYC-1914-06-12/0003/record/135) records Bert Southward playing the organ at the new chapel's first Sunday school anniversary that June.
+According to the [Manx Notebook's survey of the Island's organs](https://www.isle-of-man.com/manxnotebook/music/organs.htm), an organ was installed in the old Methodist chapel in 1871, just six years after St George's acquired its new instrument. It is a tempting connection.
+
+But the newspapers have a surprise in store. On 11 January 1863, two years before the new organ at St George's was opened, a new organ was inaugurated at Sulby Wesleyan Chapel. The [Manx Sun](/items/TMS/TMS-1863-01-17/0012/record/96) credited Mr Jackson of Ballaugh with its construction and reported that Mr Carr of Ramsey played it at both opening services.
+
+![A new organ at Sulby](section:TMS/TMS-1863-01-17/0012/block/R00096-B003?highlight=%22a+new+organ+was+opened%22 "Sulby already had an organ in January 1863.")
+
+The [Isle of Man Weekly Advertising Circular](/items/WAC/WAC-1863-01-13/0003/record/27) also reported the opening and credited W. Jackson with building the instrument.
+
+We can therefore place an organ in the chapel well before 1871. Whether that later date refers to a replacement, alterations to the Jackson instrument or a mistake in the dating is not clear. In June 1879, the [Isle of Man Times](/items/IMT/IMT-1879-06-14/0005/record/61) recorded Mrs J. J. Kewley playing the organ at the Wesleyan Sunday school anniversary.
+
+The survey says that the organ was subsequently moved to the new chapel in 1914. The [Ramsey Courier's report of the opening](/items/RYC/RYC-1914-04-17/0002/record/109) names John Craine as the organist at the service and meeting, and [another report that June](/items/RYC/RYC-1914-06-12/0003/record/135) records Bert Southward playing at the Sunday school anniversary.
 
 What makes the Sulby instrument particularly intriguing is its construction. The central section appears to be that of a much older chamber organ, with later additions. The survey even records an inscription on one of the keys dated 5 November 1776.
 
@@ -116,6 +145,6 @@ Other accounts of Handel’s Dublin visit, including [the historical notes accom
 
 ## Did Handel's organ end up in Sulby?
 
-Probably not the one he played at the premiere of *Messiah*. But the possibility that Sulby's organ incorporates parts of the Island's first church organ is a rather different question, and one that remains open.
+Probably not the one he played at the premiere of *Messiah*. Sulby had an organ before the work at St George's in 1865, so the dates alone no longer provide much support for a transfer. Older parts could nevertheless have found their way to Sulby during a later alteration.
 
-The most remarkable thing about the story is that it is not a modern invention. Manx people were already talking about their connection to Handel in 1825. Two centuries later, a missing link remains: what exactly became of the old organ when St George's replaced it in 1865?
+What is certain is that the Handel connection is no modern invention. Manx people were already talking about it in 1825. Two centuries later, the missing piece of evidence is still a record of any parts of the Douglas instrument making their way to Sulby.
