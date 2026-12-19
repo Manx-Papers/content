@@ -86,6 +86,8 @@ Marks like these are common. Where a clean copy was just as good, we showed that
 
 We understand the archive was digitised from both the paper copies and microfilm. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
 
+Some second copies may have a simpler cause. If whoever was scanning ran on past the end of one issue into the pages of the next, those pages would then be scanned again with the issue they really belonged to. The extra pages stay filed under the wrong issue, with a second copy in the right place.
+
 Where both scans were of the same sheet, we kept the better one. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
 ## Multiple editions
@@ -229,7 +231,7 @@ Many pairs differ only in an advert or two: one advert missing, a line changed, 
 
 ## Pages in the wrong place
 
-Comparing copies also showed pages filed under the wrong issue. Some were simply another week's paper bound into the wrong place. Others are harder to place. One page filed under the *Mona's Herald* of 23 September 1846 is headed "Third Edition" and [dated Thursday 24 September](/read/MNH/MNH-1846-09-23/8), the day after. The archive has no issue for that day, so it may be a late edition rather than a stray page. Pages like these now have a project of their own: moving each one to the issue it belongs to.
+Comparing copies also showed pages filed under the wrong issue. Some were simply another week's paper bound into the wrong place. Others are harder to place. One page filed under the *Mona's Herald* of 23 September 1846 is headed "Third Edition" and [dated Thursday 24 September](/read/MNH/MNH-1846-09-23/8), the day after. The archive has no issue for that day, so it may be a late edition rather than a stray page.
 
 ## What two copies can tell us
 
