@@ -34,4 +34,4 @@ The hippopotamus was topical. Obaysch, the first live hippopotamus seen in Londo
 
 ## How did it get onto an 1847 paper?
 
-We don't know. Perhaps someone in the newspaper office, or a later owner of the volume, tucked it in for safe keeping, and it stayed there until the pages were photographed. If you know more about this print, or have seen other cut-outs from it, we'd like to hear from you.
+We don't know. Perhaps someone in the newspaper office, or a later owner of the volume, tucked it in for safe keeping, and it stayed there until the pages were photographed. Whether other cut-outs from the print survive, and where, would be interesting to find out.
