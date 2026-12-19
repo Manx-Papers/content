@@ -112,9 +112,11 @@ We understand the archive was digitised from both the paper copies and microfilm
 
 Some second copies may have a simpler cause. If whoever was scanning ran on past the end of one issue into the pages of the next, those pages would then be scanned again with the issue they really belonged to. The extra pages stay filed under the wrong issue, with a second copy in the right place.
 
-Finding the pairs wasn't as simple as laying one scan over the other. Two scans of the same page rarely had the same margins, and some were stretched or squashed. We don't know why: perhaps the paper was pulled through a scanner unevenly, or the film moved at a different speed when it was scanned.
+We found the pairs mostly through the text. Each scan has been read by OCR (optical character recognition), the software that turns the picture of a page into searchable words, and pages whose words matched were checked as possible copies. That isn't straightforward either. OCR makes different mistakes on different scans, and even two scans of the same sheet can be divided into articles in different ways, so the same story may be split up differently in each.
 
-Where both scans were of the same sheet, we kept the better one. Altogether we hid about 110,000 second copies from search. But some pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. About 230 of those pairs are now shown side by side on the site. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
+Comparing the pictures wasn't as simple as laying one scan over the other. Two scans of the same page rarely had the same margins, and some were stretched or squashed. We don't know why: perhaps the paper was pulled through a scanner unevenly, or the film moved at a different speed when it was scanned.
+
+Where both scans were of the same sheet, we kept the better one, judging both how well the OCR had read it and how clear it is to the eye. Altogether we hid about 110,000 second copies from search. But some pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. About 230 of those pairs are now shown side by side on the site. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
 ## Multiple editions
 
