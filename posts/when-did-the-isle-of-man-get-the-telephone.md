@@ -1,0 +1,168 @@
+---
+title: "When did the Isle of Man get the telephone – and who could you ring?"
+date: 2027-01-01
+summary: "From a home-made telephone and a dozen Douglas subscribers to public call boxes, two-digit numbers and the first call across the Irish Sea."
+tags: [telecommunications, telephones, Douglas, Ramsey, Peel, Sulby, Victorian era, technology]
+sources:
+  - url: /items/MNH/MNH-1877-10-03/0005/record/48
+    label: "Mona's Herald, 3 October 1877: Interesting Experiments with the Telephone in the Isle of Man"
+  - url: /items/TMS/TMS-1892-11-12/0004/record/73
+    label: "Manx Sun, 12 November 1892: The Telephone in the Isle of Man: Its Origin, Growth, and Future"
+  - url: /items/IMT/IMT-1891-11-07/0004/record/474
+    label: "Isle of Man Times, 7 November 1891: The Telephone Exchange"
+  - url: /items/IMT/IMT-1893-08-19/0004/record/836
+    label: "Isle of Man Times, 19 August 1893: National Telephone Company, Douglas Exchange"
+  - url: /items/IMT/IMT-1897-12-25/0018/record/817
+    label: "Isle of Man Times, 25 December 1897: Telephones in Douglas"
+  - url: /items/IMT/IMT-1897-04-03/0005/record/550
+    label: "Isle of Man Times, 3 April 1897: Telephonic Communication with the Mainland"
+  - url: /items/IME/IME-1897-07-03/0008/record/175
+    label: "Isle of Man Examiner, 3 July 1897: Rushen"
+  - url: /items/RYC/RYC-1898-05-27/0005/record/35
+    label: "Ramsey Courier, 27 May 1898: Opening of the Telephone in Ramsey"
+  - url: /items/IME/IME-1898-11-12/0005/record/122
+    label: "Isle of Man Examiner, 12 November 1898: Castletown"
+  - url: /items/IMT/IMT-1900-06-16/0007/record/287
+    label: "Isle of Man Times, 16 June 1900: Douglas Talks to Peel"
+  - url: /items/IMT/IMT-1922-02-18/0005/record/35
+    label: "Isle of Man Times, 18 February 1922: Onchan"
+  - url: /items/IME/IME-1927-10-07/0008/record/106
+    label: "Isle of Man Examiner, 7 October 1927: Port St. Mary Commissioners"
+  - url: /items/IMT/IMT-1929-06-29/0006/record/319
+    label: "Isle of Man Times, 29 June 1929: Hello, England!"
+  - url: /items/IME/IME-1929-06-28/0008/record/96
+    label: "Isle of Man Examiner, 28 June 1929: Hello, England"
+  - url: /items/IMT/IMT-1929-06-29/0006/record/318
+    label: "Isle of Man Times, 29 June 1929: The First Commercial Call"
+  - url: /items/RYC/RYC-1929-07-04/0006/record/65
+    label: "Ramsey Courier, 4 July 1929: Telephone Rates for Calls to the Mainland"
+  - url: /items/RYC/RYC-1931-09-04/0003/record/118
+    label: "Ramsey Courier, 4 September 1931: First Automatic Telephones on the Island"
+  - url: /items/IMT/IMT-1933-02-25/0007/record/82
+    label: "Isle of Man Times, 25 February 1933: Hello! Service in the Island"
+  - url: /items/IME/IME-1937-02-19/0011/record/122
+    label: "Isle of Man Examiner, 19 February 1937: The Island Becomes Telephone-Minded"
+---
+On a Saturday afternoon in 1877, someone at one end of a wire between Douglas and Ramsey began singing *Rocked in the Cradle of the Deep*. At the other end, someone was listening. The following morning a clerk enquired about the weather, and the answer came back: beautiful.
+
+There was nothing especially remarkable about the conversation, except that the words themselves had travelled along a wire. The telephone had arrived in the Isle of Man. But how long would it be before you could have one in your own home, call a neighbouring town, or even ring someone in England?
+
+## A telephone made in the Isle of Man
+
+On [3 October 1877, Mona's Herald reported](/items/MNH/MNH-1877-10-03/0005/record/48) a series of experiments with a telephone constructed by Mr Richardson, superintendent of the Island's telegraphic apparatus. The trials used the existing telegraph line between the Douglas and Ramsey post offices. Sometimes interference from a neighbouring wire made speech difficult to distinguish, but on Sunday morning the clerks could understand one another's words, and even the words of hymns sung at either end.
+
+![Experiments with the telephone](section:MNH/MNH-1877-10-03/0005/block/R00048-B000?highlight="Rocked+in+the+Cradle+of+the+Deep")
+
+Richardson's instrument consisted of a wooden box containing a horseshoe magnet, fine insulated wire and a tin diaphragm. The vibrations of the speaker's voice produced electrical currents which travelled to the other instrument and made its diaphragm vibrate in turn.
+
+The newspaper was already imagining how useful the invention could be in mines, workshops and country post offices. Unlike a telegraph, it could be operated by anyone who could speak. There would be no need to learn a system of signals.
+
+## The man who connected Douglas
+
+It was another electrical engineer, George Gilmour, who turned the telephone into a commercial service. His story was told at length in [the Manx Sun in November 1892](/items/TMS/TMS-1892-11-12/0004/record/73).
+
+Born on the Island, Gilmour had worked in telegraphy, on English railways and in the pioneering days of electric lighting. Ill health brought him back to the Isle of Man for a rest. A two-month leave became a much more permanent arrangement, and he eventually set up in business in Athol Street.
+
+His first customers did not join a network at all. They simply wanted a private wire between their own premises. The chemist A. W. Brearey connected his shops on Prospect Hill and Prospect Terrace. A baker and a wine and spirit merchant did likewise.
+
+Unfortunately, getting a government licence was only the beginning of Gilmour's troubles. An English company alleged that his instruments infringed its patent. He had to return them, at a reported loss of around £150.
+
+![The difficulties of establishing private telephone lines](section:TMS/TMS-1892-11-12/0004/block/R00074-B001?highlight="infringement+of+the+patent")
+
+Gilmour persevered. In April 1891, according to the Sun's account, he opened a telephone exchange in Athol Street. Instead of having a separate wire to every person you might want to speak to, your line ran to a central exchange, where an operator could connect it to somebody else's.
+
+His first list contained just twelve subscribers. By November 1892 there were 85, with another dozen waiting to be connected.
+
+![The first subscribers](section:TMS/TMS-1892-11-12/0004/block/R00074-B002?highlight="dozen+subscribers+on+the+first+list+issued")
+
+The network stretched from Derby Castle to White Hoe. There were already 40 miles of copper wire and 20 miles of iron wire, 79 tall poles, 1,350 insulators and at least 109 instruments in use. The exchange handled an average of 130 calls a day. Gilmour had sold the business to the National Telephone Company by the time the Sun published its account, but remained in charge locally.
+
+## A telephone call for twopence
+
+You did not need to be one of the subscribers to enjoy this new technology. In November 1891, [the Isle of Man Times explained](/items/IMT/IMT-1891-11-07/0004/record/474) that two public call offices had opened: one at Brearey and Son's chemist's shop at 22 Prospect Terrace, and another at the exchange in Athol Street.
+
+For twopence you could speak to the Steam Packet office, the railway station, or one of the connected hotels and businesses. These were public telephones long before the familiar roadside kiosks.
+
+![Public calls for twopence](section:IMT/IMT-1891-11-07/0004/block/R00474-B000?highlight="payment+of+twopence")
+
+The same newspaper claimed that local subscription rates were little more than half those across the water. In August 1893 the company [announced that the Douglas exchange would remain open day and night](/items/IMT/IMT-1893-08-19/0004/record/836), including Sundays and holidays.
+
+By Christmas 1897, Douglas was being held up in the Daily Mail as an example of how a telephone service ought to be run. A correspondent reported a £5 telephone subscription and 315 exchange wires in a town he reckoned had a population of 19,000. That was around seventeen wires for every thousand inhabitants, compared with three or four in some British towns.
+
+Five pounds a year worked out at roughly two shillings a week. The [Manx newspaper reproducing the letter](/items/IMT/IMT-1897-12-25/0018/record/817) pointed out that the population was actually larger and that some subscribers paid more, depending on their distance from the exchange. It nevertheless thought Douglas enjoyed a better service than London.
+
+![Douglas as an example to England](section:IMT/IMT-1897-12-25/0018/block/R00817-B000?highlight="315+exchange+wires")
+
+## Connecting the rest of the Island
+
+In April 1897 there were [around 300 subscribers in Douglas and fourteen in the Onchan district](/items/IMT/IMT-1897-04-03/0005/record/550). The company expected to connect Port Erin within a week or so, followed by Castletown and Port St Mary.
+
+By July the [Examiner was inviting readers in the south](/items/IME/IME-1897-07-03/0008/record/175) to ring up its local contact on telephone number 8, Port St Mary Exchange. Numbers were short, and the name of the exchange mattered: Port St Mary 8 was not necessarily the same person as Douglas 8.
+
+Ramsey's exchange opened on 26 May 1898. A gathering at the Mitre Hotel celebrated the occasion with [a succession of congratulatory calls](/items/RYC/RYC-1898-05-27/0005/record/35). The High Bailiff in Castletown could not take his call because he had been called away to an inquest. The manager of Dumbell's Bank in Douglas jokingly regretted that the telephone had reached Ramsey before the electric tramway.
+
+By November that year, [Castletown's public call office had moved](/items/IME/IME-1898-11-12/0005/record/122) from Malew Street to Bank Street.
+
+On 15 June 1900 came [the opening of the Peel exchange in Michael Street](/items/IMT/IMT-1900-06-16/0007/record/287). Four copper wires ran alongside the railway from Douglas, totalling 48 miles of wire. The High Bailiff of Peel congratulated the company on completing its circle of telephone communication between the Island's towns.
+
+![Douglas talks to Peel](section:IMT/IMT-1900-06-16/0007/block/R00287-B001)
+
+Nine years after Gilmour opened his exchange, the principal towns could all speak to one another. But there was still one rather substantial gap in the network.
+
+## From call offices to telephone boxes
+
+The earliest outdoor telephone kiosk I have found in the newspapers was at Port Jack. In [February 1922](/items/IMT/IMT-1922-02-18/0005/record/35), the Onchan Commissioners were told that the kiosk had been erected. They expected it to meet a considerable public need.
+
+![Port Jack gets a telephone kiosk](section:IMT/IMT-1922-02-18/0005/block/R00035-B003?highlight="Telephone+Kiosk+at+Pert+Jack")
+
+In October 1927 the Post Office Engineering Department [proposed erecting a public telephone kiosk opposite the Golf Links Hotel in Port St Mary](/items/IME/IME-1927-10-07/0008/record/106). More were to follow as the telephone service extended into rural areas.
+
+The reports do not establish what the first Manx kiosk looked like, or whether the Port Jack example was the very first on the Island.
+
+## Hello, England!
+
+As early as 1892, [the Manx Sun had discussed the possibility of a submarine telephone cable](/items/TMS/TMS-1892-11-12/0004/record/73). The ability for a holidaymaker to speak to his office in Liverpool or Manchester was seen as a distinct advantage for the tourist industry.
+
+In 1897 the matter even reached the House of Commons. The local telephone company's agent explained that the existing telegraph cable was already insufficient for telegraph traffic, let alone telephone calls. A new cable would be expensive. [The question was still unresolved](/items/IMT/IMT-1897-04-03/0005/record/550).
+
+It took until 28 June 1929, almost 38 years after the Douglas exchange opened, for the Island to obtain a commercial telephone connection to England.
+
+The Lieutenant Governor, Sir Claude Hill, interrupted a debate in Tynwald to make a call to the Postmaster-General in London. The Speaker and the press had been provided with headphones so that they could listen in.
+
+![Hello, England!](section:IMT/IMT-1929-06-29/0006/block/R00319-B007)
+
+[The Times printed the conversation](/items/IMT/IMT-1929-06-29/0006/record/319). The ceremony did not go entirely to plan: [the Examiner reported](/items/IME/IME-1929-06-28/0008/record/96) that the operator’s promised half-minute wait lasted nearly a quarter of an hour, and the line went dead halfway through the Governor’s speech. He eventually hung up and allowed the debate to resume until communication was restored. Both men spoke of the advantages the new service would bring, and the Postmaster-General formally declared the cable open. The Mayor of Douglas subsequently exchanged greetings with the Lord Mayor of Liverpool.
+
+The newspaper itself claimed the distinction of making [the first commercial call](/items/IMT/IMT-1929-06-29/0006/record/318), asking for the Daily Mail's news desk on London Central 6000. Its editor explained that the new cable ran some 63 miles from Norbreck, near Blackpool, to Port Grenaugh. A repeater station amplified the signal after it reached the Island.
+
+You could at last ring across the Irish Sea. But it was not cheap.
+
+The [Ramsey Courier published the new trunk call rates](/items/RYC/RYC-1929-07-04/0006/record/65) in July 1929. Between seven in the morning and two in the afternoon, a call to Liverpool cost 3s 6d, Manchester 4s, Edinburgh 4s 6d and London 7s 6d. Afternoon rates were roughly three-quarters of those prices, while between seven in the evening and seven in the morning they were halved.
+
+For London, that meant a night call cost 3s 9d. There was a very good reason to wait until after tea to ring your relatives.
+
+## How do you use a telephone dial?
+
+The next great innovation arrived not in Douglas, but in Sulby. On Wednesday 2 September 1931 at nine in the morning, the Island's first automatic exchange opened.
+
+The [Ramsey Courier published the Post Office's instructions](/items/RYC/RYC-1931-09-04/0003/record/118) for subscribers on the new Sulby and Marown exchanges. Instead of asking an operator to connect a local call, you could now dial the two digits yourself.
+
+The Post Office patiently explained how to put your finger into the appropriate hole, turn the dial clockwise until it reached the stop, remove your finger and allow it to return. Trying to speed up or slow down its return could result in a wrong number.
+
+![Instructions for using a telephone dial](section:RYC/RYC-1931-09-04/0003/block/R00118-B001?highlight="No+attempt+should+be+made")
+
+To call another exchange you dialled 01 and gave the operator your own number and the exchange and number you wanted. Sulby calls went through Ramsey, and Marown calls through Douglas. Public kiosks at the two new exchanges were to have coin boxes with separate slots for pennies, sixpences and shillings. For calls involving an operator, users were instructed to dial 011 and wait until asked to insert their money.
+
+![The new automatic public call offices](section:RYC/RYC-1931-09-04/0003/block/R00118-B002?highlight="Three+slots+are+provided")
+
+A three-minute call from the Sulby kiosk to Ramsey cost twopence. To Liverpool it cost 3s 8d at the most expensive time of day.
+
+Curiously, while the rural exchanges were being automated, [the new Douglas exchange planned for 1933](/items/IMT/IMT-1933-02-25/0007/record/82) was still being equipped with the latest manual switchboards. Kirk Michael had gained an automatic exchange in 1932, and even the Calf of Man had been linked to the telephone network by submarine cable.
+
+By September 1932 the Island had 2,151 telephone instruments, compared with 919 twenty years earlier. [The Examiner reported in 1937](/items/IME/IME-1937-02-19/0011/record/122) that demand from new housing estates was driving further expansion. Meanwhile, electrical interference from the Manx Electric Railway had been causing problems on calls between Douglas and Ramsey, which a new cable was expected to remedy.
+
+## So when did we get the telephone?
+
+It rather depends on whom you wanted to ring. In 1877 you could sing a song down a wire from one post office to another. In 1891 you could pay twopence to speak to a Douglas business. By 1900 the principal Manx towns were connected, and from 1929 you could speak to someone in England.
+
+And there is still one question worth answering: who, among those first twelve Douglas subscribers, was given telephone number one?
