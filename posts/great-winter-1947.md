@@ -54,9 +54,19 @@ sources:
     label: "Isle of Man Examiner, 28 February 1947: Keys Debate Britain's Bleak and Parlous Future"
   - url: /items/MNH/MNH-1947-03-04/0005/record/35
     label: "Mona's Herald, 4 March 1947: Items of Interest"
+  - url: /items/MNH/MNH-1900-06-06/0003/record/11
+    label: "Mona's Herald, 6 June 1900: Claims of Manxland"
+  - url: /items/IME/IME-1947-02-07/0004/record/177
+    label: "Isle of Man Examiner, 7 February 1947: Island's Equable Climate"
+  - url: /items/IMT/IMT-1947-01-25/0005/record/214
+    label: "Isle of Man Times, 25 January 1947: Food Supplies in the Island"
+  - url: /items/IME/IME-1947-02-14/0002/record/80
+    label: "Isle of Man Examiner, 14 February 1947: Food (Points Rationing) Order (No. 2), 1947"
 ---
 
 Eighty years ago, the Isle of Man was watching reports of snow sweeping across Britain. For much of January 1947 the Island had been comparatively fortunate. As late as 31 January, the [Ramsey Courier reported](/items/RYC/RYC-1947-01-31/0004/record/118) that, although there had been hard frost and bleak winds, the Island had escaped the widespread snowfalls on the other side of the Irish Sea.
+
+Surrounded by the sea, the Island normally enjoys a mild maritime climate, moderated by the Atlantic waters warmed by the Gulf Stream system. Its mild winters had long been [one of its selling points](/items/MNH/MNH-1900-06-06/0003/record/11). Even on 7 February 1947, the *Examiner* published its January weather figures under the heading [Island's Equable Climate](/items/IME/IME-1947-02-07/0004/record/177).
 
 That was about to change. Within weeks, Manx railway engines would be charging through ten-foot snowdrifts, people would be skating at Mount Murray, and even the Bishop would find himself unable to get home.
 
@@ -76,7 +86,7 @@ Even before the most disruptive blizzards, coal was becoming desperately scarce.
 
 Douglas had already halved the wattage of the promenade lamps from 400 to 200 and was [reducing street lighting hours](/items/MNH/MNH-1947-02-11/0001/record/5). On 18 February, members of Tynwald sat in an unheated chamber, shivering in their overcoats. The Governor [told them](/items/RYC/RYC-1947-02-21/0003/record/28) that the utilities had reasonable reserves and that the savings achieved so far meant he saw no immediate need to impose Britain's compulsory restrictions.
 
-Deemster Farrant had his own solution: he had cut turf on the mountains the previous summer and was now keeping himself warm with a peat fire. He encouraged others to revive the old custom.
+[Deemster Farrant had his own solution](/items/IME/IME-1947-02-21/0001/record/9): he had cut turf on the mountains the previous summer and was now keeping himself warm with a peat fire. He encouraged others to revive the old custom.
 
 ![Fuel crisis easier](section:IME/IME-1947-02-21/0001/block/R00009-B000)
 
@@ -113,7 +123,7 @@ The figures published by the [Examiner on 7 March](/items/IME/IME-1947-03-07/000
 
 ![Coldest February ever recorded](section:IME/IME-1947-03-07/0004/block/R00219-B002)
 
-On 3 March the temperature fell to 22°F (−5.6°C), according to the [March meteorological report](/items/IMT/IMT-1947-04-05/0006/record/244). Two days later, people in St John's found their taps dry: the intake and streams feeding Ballaspit Reservoir had frozen. Some residents fetched water from wells, and at least one household made tea by boiling snow.
+On 3 March the temperature fell to 22°F (−5.6°C), according to the [March meteorological report](/items/IMT/IMT-1947-04-05/0006/record/244). Two days later, [people in St John's found their taps dry](/items/IME/IME-1947-03-07/0001/record/175): the intake and streams feeding Ballaspit Reservoir had frozen. Some residents fetched water from wells, and at least one household made tea by boiling snow.
 
 ![Drought at St John's](section:IME/IME-1947-03-07/0001/block/R00175-B001)
 
@@ -149,11 +159,15 @@ The bus drivers had earned the gratitude of their passengers. Writing to the [Ra
 
 When the thaw finally came, it brought another problem. Houses in Laxey were damaged by flooding. The Highway Board also faced an enormous task: the Mountain Road had been blocked for weeks, and with TT practice only weeks away, there was still snow to clear and a considerable stretch of road to relay. The [Courier warned that the work would have to be started afresh](/items/RYC/RYC-1947-03-21/0005/record/58).
 
-The snow had not remained continuously across the whole Island: the papers describe repeated thaws between blizzards. The meteorological department did not record snow cover, but the [Ramsey Courier confirmed](/items/RYC/RYC-1947-04-03/0004/record/64) that the Mountain Road and the Tholt-y-Will road were finally reopened on 2 April, two months after the first February blizzard.
+The snow had not remained continuously across the whole Island: the papers describe repeated thaws between blizzards. The [meteorological department did not record snow](/items/IME/IME-1947-03-07/0004/record/219), but the [Ramsey Courier confirmed](/items/RYC/RYC-1947-04-03/0004/record/64) that the Mountain Road and the Tholt-y-Will road were finally reopened on 2 April, two months after the first February blizzard.
 
 The fuel crisis had also prompted a new Control of Fuel Order. From 19 March, [entertainment premises were prohibited](/items/IME/IME-1947-03-21/0002/record/100) from using fuel between midnight and 8 am.
 
-The consequences for agriculture were more serious still. On 25 February the [House of Keys had unanimously called](/items/IME/IME-1947-02-28/0001/record/164) for the Island to become as self-supporting as possible. On 18 March, the Lieutenant Governor addressed Tynwald about the food situation. Prolonged frost and snow had brought farming activities to a standstill and caused serious livestock losses. Farmers faced the challenge of making up the lost weeks as well as finding enough seasonal labour. The Board of Agriculture and Fisheries was appealing to schools and youth organisations for voluntary help with farm work, as the [Examiner reported](/items/IME/IME-1947-03-21/0001/record/177).
+The consequences for agriculture were more serious still. Although the war had ended less than two years earlier, wartime food rationing was still in force. In January, the Governor had [assured Tynwald](/items/IMT/IMT-1947-01-25/0005/record/214) that the British Ministry of Food had promised allocations to give Manx residents similar rations to those in the United Kingdom. The Island made its own arrangements for meat.
+
+The existing rationing system gave the authorities a means of sharing out scarce supplies and adjusting allowances without having to establish a new scheme during the emergency. For example, in February the [points needed to buy oatmeal and barley products were halved](/items/IME/IME-1947-02-14/0002/record/80). Rationing could help distribute what was available, but it could not replace food lost to the weather or bring in supplies when transport was disrupted.
+
+On 25 February the [House of Keys had unanimously called](/items/IME/IME-1947-02-28/0001/record/164) for the Island to become as self-supporting as possible. On 18 March, the Lieutenant Governor addressed Tynwald about the food situation. Prolonged frost and snow had brought farming activities to a standstill and caused serious livestock losses. Farmers faced the challenge of making up the lost weeks as well as finding enough seasonal labour. The Board of Agriculture and Fisheries was appealing to schools and youth organisations for voluntary help with farm work, as the [Examiner reported](/items/IME/IME-1947-03-21/0001/record/177).
 
 ![All hands to the plough](section:IME/IME-1947-03-21/0001/block/R00177-B000)
 
