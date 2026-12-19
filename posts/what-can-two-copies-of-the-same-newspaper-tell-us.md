@@ -46,9 +46,17 @@ sources:
     label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
 
-When Manx National Heritage photographed the Island's old newspapers, many pages were photographed more than once. Sometimes a volume was filmed twice; sometimes the same paper survived in two bound sets. By the time the archive came to Manx Papers, there were many thousands of these second copies.
+When the Island's old newspapers were digitised, many pages were scanned more than once. By the time the archive came to Manx Papers, there were many thousands of these second copies. Showing every page twice would make the archive harder to use, so this winter we set out to find them and show only the best copy.
 
-Showing every page twice would make the archive harder to use, so this winter we set out to find the duplicates and show only the best copy. Most were simply the same page photographed again. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
+Why were there two copies at all? Nobody seems to have written it down, so what follows is our best guess from the pages themselves.
+
+Some copies look as if they were read at the museum. A few have "Museum" written on them by hand, as though that was the copy delivered there for people to read. Many have pencil crosses beside articles and adverts: a house to let, a sale, a notice. It looks as though readers used them like any paper on a reading-room table, marking what they wanted, not as historic objects.
+
+Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer.
+
+Reports at the time said the digitising worked from both paper copies and microfiche. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
+
+Where both scans were of the same sheet, we kept the better one. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
 ## Two versions of page 11
 
@@ -126,7 +134,7 @@ The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.
 
 ## Notes to the printer
 
-Some of the second copies seem to have been the newspaper office's own file copies, and the staff wrote on them.
+These are the notes that suggest some copies came from the newspaper offices themselves.
 
 On 1 December 1842 John Kelly of Castletown wrote to the *Manx Sun* about his advert for North Abbey Cottage. His note survives, pinned or laid on a page of the 3 December paper, where the camera caught it:
 
