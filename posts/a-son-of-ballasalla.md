@@ -1,6 +1,6 @@
 ---
 title: "A son of Ballasalla: William Cain"
-date: 2026-12-20
+date: 2027-01-01
 summary: "A boy born at Rushen Abbey became Mayor of Melbourne, but never forgot his native village. The Manx newspapers trace William Cain's remarkable life and lasting gifts to Ballasalla."
 tags: ["Ballasalla","Malew","William Cain","Australia","Architecture","Emigration"]
 sources:
