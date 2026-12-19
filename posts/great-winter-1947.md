@@ -28,6 +28,32 @@ sources:
     label: "Isle of Man Examiner, 21 March 1947: All Hands to the Plough"
   - url: /items/MNH/MNH-1947-03-25/0003/record/21
     label: "Mona's Herald, 25 March 1947: Cycling Notes"
+  - url: /items/IME/IME-1947-03-07/0004/record/219
+    label: "Isle of Man Examiner, 7 March 1947: Coldest February Ever Recorded"
+  - url: /items/IMT/IMT-1947-04-05/0006/record/244
+    label: "Isle of Man Times, 5 April 1947: Record Rainfall in March"
+  - url: /items/IME/IME-1947-02-14/0001/record/0
+    label: "Isle of Man Examiner, 14 February 1947: Critical Fuel Situation"
+  - url: /items/MNH/MNH-1947-02-11/0001/record/5
+    label: "Mona's Herald, 11 February 1947: Coal Crisis"
+  - url: /items/RYC/RYC-1947-02-21/0003/record/28
+    label: "Ramsey Courier, 21 February 1947: Island's Fuel Position"
+  - url: /items/IME/IME-1947-02-21/0001/record/9
+    label: "Isle of Man Examiner, 21 February 1947: Fuel Crisis Easier"
+  - url: /items/IME/IME-1947-03-21/0002/record/100
+    label: "Isle of Man Examiner, 21 March 1947: Control of Fuel Order, Direction No. 1"
+  - url: /items/IME/IME-1947-03-07/0001/record/175
+    label: "Isle of Man Examiner, 7 March 1947: Winter's Biggest Freak"
+  - url: /items/RYC/RYC-1947-04-03/0004/record/64
+    label: "Ramsey Courier, 3 April 1947: News in Brief"
+  - url: /items/IMT/IMT-1947-03-29/0004/record/198
+    label: "Isle of Man Times, 29 March 1947: No Labour for Potato Crop"
+  - url: /items/IMT/IMT-1947-03-29/0008/record/223
+    label: "Isle of Man Times, 29 March 1947: Food Rationing in the Isle of Man"
+  - url: /items/IME/IME-1947-02-28/0001/record/164
+    label: "Isle of Man Examiner, 28 February 1947: Keys Debate Britain's Bleak and Parlous Future"
+  - url: /items/MNH/MNH-1947-03-04/0005/record/35
+    label: "Mona's Herald, 4 March 1947: Items of Interest"
 ---
 
 Eighty years ago, the Isle of Man was watching reports of snow sweeping across Britain. For much of January 1947 the Island had been comparatively fortunate. As late as 31 January, the [Ramsey Courier reported](/items/RYC/RYC-1947-01-31/0004/record/118) that, although there had been hard frost and bleak winds, the Island had escaped the widespread snowfalls on the other side of the Irish Sea.
@@ -43,6 +69,16 @@ On Sunday 2 February, snow turned a bitter south-easterly gale into a blizzard. 
 A week later, on 9 February, the snow lay several inches deep in places around Douglas. The [Isle of Man Times called it the heaviest snowfall of the winter](/items/IMT/IMT-1947-02-15/0007/record/207), but a thaw followed and the buses and trains were running almost normally on Monday.
 
 ![Island's heaviest snow of the year](section:IMT/IMT-1947-02-15/0007/block/R00207-B000)
+
+## Keeping the lights on
+
+Even before the most disruptive blizzards, coal was becoming desperately scarce. By 14 February, [the Examiner reported](/items/IME/IME-1947-02-14/0001/record/0) that many merchants had run out altogether. Douglas Gas Company had about three weeks' supply of coal, and although there was plenty of coke in Douglas, deliveries were a fortnight behind. The Governor appealed for economies and threatened to introduce the compulsory fuel restrictions already in force in Britain.
+
+Douglas had already halved the wattage of the promenade lamps from 400 to 200 and was [reducing street lighting hours](/items/MNH/MNH-1947-02-11/0001/record/5). On 18 February, members of Tynwald sat in an unheated chamber, shivering in their overcoats. The Governor [told them](/items/RYC/RYC-1947-02-21/0003/record/28) that the utilities had reasonable reserves and that the savings achieved so far meant he saw no immediate need to impose Britain's compulsory restrictions.
+
+Deemster Farrant had his own solution: he had cut turf on the mountains the previous summer and was now keeping himself warm with a peat fire. He encouraged others to revive the old custom.
+
+![Fuel crisis easier](section:IME/IME-1947-02-21/0001/block/R00009-B000)
 
 ## The Island freezes
 
@@ -72,6 +108,14 @@ The frost had already lasted for weeks. Parts of the Sulby River were flowing be
 ::: description
 A group of skaters on the frozen pond, with buildings and bare trees in the background.
 :::
+
+The figures published by the [Examiner on 7 March](/items/IME/IME-1947-03-07/0004/record/219) explain why the ice was so persistent. Douglas had recorded its coldest February in the available records, with a mean temperature of 31.6°F (−0.2°C), below freezing for the month as a whole. The average daily maximum was only 34°F (1.1°C), and the lowest reading was 24°F (−4.4°C). [Mona's Herald](/items/MNH/MNH-1947-03-04/0005/record/35) gave the mean as 31.5°F (−0.3°C). Both agreed that the previous coldest February was in 1895.
+
+![Coldest February ever recorded](section:IME/IME-1947-03-07/0004/block/R00219-B002)
+
+On 3 March the temperature fell to 22°F (−5.6°C), according to the [March meteorological report](/items/IMT/IMT-1947-04-05/0006/record/244). Two days later, people in St John's found their taps dry: the intake and streams feeding Ballaspit Reservoir had frozen. Some residents fetched water from wells, and at least one household made tea by boiling snow.
+
+![Drought at St John's](section:IME/IME-1947-03-07/0001/block/R00175-B001)
 
 ## The worst was still to come
 
@@ -105,9 +149,15 @@ The bus drivers had earned the gratitude of their passengers. Writing to the [Ra
 
 When the thaw finally came, it brought another problem. Houses in Laxey were damaged by flooding. The Highway Board also faced an enormous task: the Mountain Road had been blocked for weeks, and with TT practice only weeks away, there was still snow to clear and a considerable stretch of road to relay. The [Courier warned that the work would have to be started afresh](/items/RYC/RYC-1947-03-21/0005/record/58).
 
-The consequences for agriculture were more serious still. On 18 March, the Lieutenant Governor addressed Tynwald about the food situation. Prolonged frost and snow had brought farming activities to a standstill and caused serious livestock losses. Farmers faced the challenge of making up the lost weeks as well as finding enough seasonal labour. The Board of Agriculture and Fisheries was appealing to schools and youth organisations for voluntary help with farm work, as the [Examiner reported](/items/IME/IME-1947-03-21/0001/record/177).
+The snow had not remained continuously across the whole Island: the papers describe repeated thaws between blizzards. The meteorological department did not record snow cover, but the [Ramsey Courier confirmed](/items/RYC/RYC-1947-04-03/0004/record/64) that the Mountain Road and the Tholt-y-Will road were finally reopened on 2 April, two months after the first February blizzard.
+
+The fuel crisis had also prompted a new Control of Fuel Order. From 19 March, [entertainment premises were prohibited](/items/IME/IME-1947-03-21/0002/record/100) from using fuel between midnight and 8 am.
+
+The consequences for agriculture were more serious still. On 25 February the [House of Keys had unanimously called](/items/IME/IME-1947-02-28/0001/record/164) for the Island to become as self-supporting as possible. On 18 March, the Lieutenant Governor addressed Tynwald about the food situation. Prolonged frost and snow had brought farming activities to a standstill and caused serious livestock losses. Farmers faced the challenge of making up the lost weeks as well as finding enough seasonal labour. The Board of Agriculture and Fisheries was appealing to schools and youth organisations for voluntary help with farm work, as the [Examiner reported](/items/IME/IME-1947-03-21/0001/record/177).
 
 ![All hands to the plough](section:IME/IME-1947-03-21/0001/block/R00177-B000)
+
+By the end of March, the [Times reported](/items/IMT/IMT-1947-03-29/0004/record/198) that the Island officially had enough potatoes to last until the end of April, but supplies were difficult to get to the shops. Farmers had been unable to work on their stored potatoes during the bad weather and had to give priority to preparing the land. Even the sweet ration had been halved because of production lost during the fuel crisis; [the full ration of four ounces a week was restored on 30 March](/items/IMT/IMT-1947-03-29/0008/record/223).
 
 Not everyone was sorry to see the snow. Writing in [Mona's Herald on 25 March](/items/MNH/MNH-1947-03-25/0003/record/21), cycling correspondent Wheelon described meeting five enthusiasts who had explored the snowbound Kirk Michael district, walking through hedge-high snow for miles, pushing or carrying their bicycles. The correspondent reckoned they had enjoyed every inch of it.
 
