@@ -54,7 +54,15 @@ Some copies look as if they were read at the museum. The Manx Museum opened in 1
 
 ![The top of the front page of the Mona's Herald, with "Museum" pencilled above the masthead](museum-copy.jpg "Mona's Herald, 2 January 1929, front page: the museum's copy. Manx National Heritage.")
 
-Many copies also have pencil crosses beside articles and adverts: a house to let, a sale, a notice. It looks as though readers used them like any paper on a reading-room table, marking what they wanted, not as historic objects.
+The same hand turns up across the papers and the years:
+
+![Five newspaper mastheads, each with Museum pencilled above it, some with a tick beneath](museum-notes.jpg "Left to right, top to bottom: Mona's Herald, 6 January 1926; Isle of Man Times, 5 January 1929; Mona's Herald, 2 January 1929; Isle of Man Examiner, 4 January 1935; Mona's Herald, 4 January 1938. Manx National Heritage.")
+
+Many copies also have pencil crosses through articles and adverts. A cross doesn't pick something out: it strikes it off, the way you might work down a column of houses to let and rule out the ones that won't do. Someone worked down this page of the [*Mona's Herald* for 3 September 1873](/read/MNH/MNH-1873-09-03/8), which is still on the site, crossing out a shop, a mansion and two legal notices, and circling or striking through dates on others:
+
+![Two columns of adverts for houses to let and legal notices, several struck through with large pencil crosses, and dates circled or crossed out](crossed-out-1873.jpg "Mona's Herald, 3 September 1873, page 4: adverts crossed out in pencil. Manx National Heritage.")
+
+We can't tell whether it was a reader ruling things out or someone in the office marking adverts that had run their course. Either way, the paper was being used as a working paper, not kept as a historic object. Marks like these are common, and where a clean copy was just as good, we showed that one.
 
 Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer. At least one copy says so itself. The second copy of the *Mona's Herald* for 1 December 1866 is marked across the top in ink:
 
@@ -172,8 +180,6 @@ The note reads:
 > Acts of British Parliament don't apply to Isle of Man. Mr Brougham's attempt to demand information for purpose of including Isle of Man in an Education Bill, & Bishop's instructions clergy to refuse. Letters in "Rising Sun" April 13 & 20, 1822. But subsequently the House of Keys petitioned the House of Commons to include the Island in the Bill. May 25th, 1822.
 
 We don't know who wrote it or when, but someone was keeping track of a story across several issues, and left the note with the paper.
-
-Other copies carry pencil crosses. Where we could, we chose the cleaner copy to show.
 
 ## Upside down
 
