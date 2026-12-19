@@ -12,6 +12,12 @@ sources:
     label: "Manx Sun, 18 July 1903: Market Edition"
   - url: /items/TMS/TMS-1903-07-18/0017/record/489
     label: "Manx Sun, 18 July 1903: The Sun Market Edition on Saturday morning"
+  - url: /items/MNH/MNH-1892-11-16/0009/record/147
+    label: "Mona's Herald, 16 November 1892: Special Edition, to-day's (Wednesday) proceedings"
+  - url: /items/MNH/MNH-1892-11-16/0011/record/162
+    label: "Mona's Herald, 16 November 1892: Cooper trial, to-day's (Friday) proceedings"
+  - url: /items/IMT/IMT-1892-12-06/0010/record/328
+    label: "Isle of Man Times, 6 December 1892: A fact for advertisers"
   - url: /items/TMS/TMS-1854-10-07/0009/record/297
     label: "Manx Sun, 7 October 1854: Supplement to the Manx Sun, Capture of Sebastopol"
   - url: /items/MNH/MNH-1875-01-21/0013/record/380
@@ -73,6 +79,27 @@ The ordinary version of the [same page](/read/TMS/TMS-1903-07-18/17) (filed as p
 ![The Sun Market Edition](section:TMS/TMS-1903-07-18/0017/block/R00489-B000?highlight="Market+Edition" "The ordinary printing tells readers to look out for the Market Edition.")
 ::: text
 The "SUN." Market Edition will be published on SATURDAY MORNING AT TEN O'CLOCK.
+:::
+
+## A trial, day by day
+
+The biggest story of 1892 was the Cooper trial, in which a man was tried for killing his wife. The *Mona's Herald* was a weekly, but it didn't wait a week. Bound into the archive's copy of its [16 November paper](/read/MNH/MNH-1892-11-16/9) are pages from special editions, printed day by day while the trial went on:
+
+![Special Edition](section:MNH/MNH-1892-11-16/0009/block/R00147-B006?highlight="SPECIAL+EDITION." "The Wednesday report, printed the same day.")
+
+Speed had its price. When the court sat again on the Friday, the defence counsel, Mr Ring, complained about a Thursday night edition:
+
+![A grave error](section:MNH/MNH-1892-11-16/0011/block/R00162-B001?highlight="grave+error" "A misquoted witness, corrected in court the next morning.")
+
+It had printed the prisoner as saying "I'm sorry I didn't do it in Manchester". He should have been quoted as "I'm sorry she didn't do it in Manchester". Mr W. J. Brown agreed to print a correction in a prominent place.
+
+The papers knew what a trial like this did for sales. A fortnight later the *Isle of Man Times* boasted to its advertisers:
+
+![A fact for advertisers](section:IMT/IMT-1892-12-06/0010/block/R00328-B000?highlight="COOPER+TRIAL" "Isle of Man Times, 6 December 1892.")
+
+![33,510 copies](section:IMT/IMT-1892-12-06/0010/block/R00329-B000 "Comment is needless.")
+::: text
+33,510 ! ! COPIES OF The Isle of Man Times. COMMENT IS NEEDLESS.
 :::
 
 ## News pasted on top
