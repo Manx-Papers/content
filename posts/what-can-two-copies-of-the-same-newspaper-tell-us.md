@@ -48,6 +48,14 @@ sources:
     label: "Mona's Herald, 1 December 1866: page dated Wednesday"
   - url: /items/PCG/PCG-1910-10-08/0006/record/19
     label: "Peel City Guardian, 8 October 1910: Death of Hon. J. K. Ward, with his portrait (page 6)"
+  - url: /read/PCG/PCG-1925-08-08/8
+    label: "Peel City Guardian, 8 August 1925: page 8, Beecham's Pills, A Clear Skin"
+  - url: /read/PCG/PCG-1925-08-08/16
+    label: "Peel City Guardian, 8 August 1925: page 8 (second copy), Beecham's Pills, Keep in perfect trim"
+  - url: /read/PCG/PCG-1924-07-26/14
+    label: "Peel City Guardian, 26 July 1924: page 6, Every Week Shop at the Co-operative Stores"
+  - url: /read/PCG/PCG-1924-07-26/6
+    label: "Peel City Guardian, 26 July 1924: page 6 (second copy), the Co-operative Stores advert reworded"
   - url: /read/MNH/MNH-1846-09-23/8
     label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
@@ -230,7 +238,17 @@ In [the copy on the site](/read/PCG/PCG-1910-10-08/6), fine white lines run acro
 
 ## Smaller differences
 
-Many pairs differ only in an advert or two: one advert missing, a line changed, a picture block swapped for a slightly different one. We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. How Manx printers handled this is still an open question.
+Many pairs differ only in an advert or two: one advert missing, a line changed, a picture block swapped for a slightly different one. Some are so alike that the only way to spot the change is to count the lines.
+
+Some are easier to see. In the *Peel City Guardian* of 8 August 1925, the same space on page 8 holds two different adverts for Beecham's Pills, one [promising a clear skin](/read/PCG/PCG-1925-08-08/8) and the [other telling readers to keep in trim](/read/PCG/PCG-1925-08-08/16):
+
+![Two Beecham's Pills adverts in the same space on the page. On the left, a woman's face and the words A Clear Skin and Perfect Complexion; on the right, Keep in perfect trim! with a cheerful walking man](beechams-both.jpg "Peel City Guardian, 8 August 1925, page 8: the same space in two copies. Manx National Heritage.")
+
+A year earlier, on 26 July 1924, the Co-operative Stores advert on page 6 was reworded between copies. One copy [heads it "Every Week Shop at the Co-operative Stores"](/read/PCG/PCG-1924-07-26/14); the [other](/read/PCG/PCG-1924-07-26/6) tells readers they can shop there without joining, though it is better to become a member. Even the price list changed: American roll bacon is 1s. in one and 1s. 1d. in the other, and whole hams 1s. 1d. against 1s. 2d.
+
+![Two versions of the heading of a Co-operative Stores advert side by side. On the left, Every Week Shop at the Co-operative Stores; on the right, Co-operative Stores with a paragraph about becoming a member](co-op-both.jpg "Peel City Guardian, 26 July 1924, page 6: two versions of the same advert. Manx National Heritage.")
+
+We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. How Manx printers handled this is still an open question.
 
 ## Pages in the wrong place
 
