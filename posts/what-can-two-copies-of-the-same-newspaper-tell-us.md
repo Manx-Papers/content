@@ -169,7 +169,7 @@ Speed had its price. When the court sat again on the Friday, the defence counsel
 
 It had printed the prisoner as saying "I'm sorry I didn't do it in Manchester". He should have been quoted as "I'm sorry she didn't do it in Manchester". Mr W. J. Brown agreed to print a correction in a prominent place.
 
-The papers knew what a trial like this did for sales. A fortnight later the *Isle of Man Times* [boasted to its advertisers](/items/IMT/IMT-1892-12-06/0010/record/328):
+The papers knew what a trial like this did for sales. Soon afterwards the *Isle of Man Times* [boasted to its advertisers](/items/IMT/IMT-1892-12-06/0010/record/328):
 
 ![A notice headed A Fact for Advertisers: During the seven days of the Cooper trial there were sold from this office no fewer than 33,510 copies of the Isle of Man Times. Comment is needless.](cooper-trial-sales.jpg "Isle of Man Times, 6 December 1892, page 10. Manx National Heritage.")
 
@@ -181,7 +181,7 @@ On Monday night, 2 October 1854, the *Manx Sun* office printed a single-sheet su
 
 ![Supplement to the Manx Sun](section:TMS/TMS-1854-10-07/0009/block/R00297-B000?highlight="second+edition"+"fall+of+Sebastopol." "The supplement's news came from another paper's second edition, and its biggest claim was wrong.")
 
-The supplement itself had come from another paper's late edition: the *Sun* was reprinting the second edition of the *Liverpool Albion*. The victory in the Crimea was real, but the biggest news was false. Records elsewhere show that Sebastopol did not fall in 1854; the siege lasted almost another year. Further down, the supplement's own [Latest Particulars](/items/TMS/TMS-1854-10-07/0009/record/298) already warned that the reports were "not yet stamped with the authority of Government".
+The supplement itself had come from another paper's late edition: the *Sun* was drawing on the second edition of the *Liverpool Albion*. The victory in the Crimea was real, but the biggest news was false. Records elsewhere show that Sebastopol did not fall in 1854; the siege lasted almost another year. Further down, the supplement's own [Latest Particulars](/items/TMS/TMS-1854-10-07/0009/record/298) already warned that the reports were "not yet stamped with the authority of Government".
 
 Thirty years later the *Mona's Herald* was still using slips. This one reads "Second Edition. Herald Office, Thursday Afternoon":
 
@@ -201,7 +201,7 @@ The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.
 
 ![The tops of three War Bulletins from the same day, numbered 21, 22 and 23, timed 11.30 a.m., 3 p.m. and 6 p.m.](war-bulletins-26-october.jpg "The Manxman War Bulletin, Nos. 21 to 23, Thursday 26 October 1899: 11.30 a.m., 3 p.m. and 6 p.m. Manx National Heritage.")
 
-For the first week the bulletins were [given away](/read/TMN/TMN-1899-10-19/3). After that they were "issued and delivered only to Subscribers of 9d. per week", a halfpenny an edition. Some later ones are marked "For Subscribers Only", yet they also promise that fresh bulletins "will be Exhibited Here". It looks as if copies were put up for passers-by to read, perhaps in shop windows. A run of five survives from one Tuesday and Wednesday, timed from 2.50 p.m. on the Tuesday to 6.30 p.m. on the Wednesday. They are [filed under 4 November](/read/TMN/TMN-1899-11-04/29).
+For the first week the bulletins were [given away](/read/TMN/TMN-1899-10-19/3). After that they were "issued and delivered only to Subscribers of 9d. per week", a halfpenny an edition. Some are marked "For Subscribers Only", yet they also promise that fresh bulletins "will be Exhibited Here". It looks as if copies were put up for passers-by to read, perhaps in shop windows. A run of five survives from one Tuesday and Wednesday, timed from 2.50 p.m. on the Tuesday to 6.30 p.m. on the Wednesday. They are [filed under 4 November](/read/TMN/TMN-1899-11-04/29).
 
 ![A whole War Bulletin, marked For Subscribers Only and timed Tuesday 2.50 p.m., headed First British Victory](war-bulletin-subscribers-only.jpg "The Manxman War Bulletin, Tuesday, 2.50 p.m. Filed under 4 November 1899. Manx National Heritage.")
 
@@ -247,7 +247,7 @@ The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel
 
 ![Two copies of the Rushen Abbey hotel advert side by side: on the left the engraving of the hotel and grounds is upside down, on the right it is the right way up](rushen-abbey-both-ways-up.jpg "Isle of Man Times, 3 August 1889: upside down on the left (that copy is hidden now) and the right way up on the right (the copy on the site). Manx National Heritage.")
 
-Mistakes in the type could be caught too. In one copy of the [*Mona's Herald* of 1 December 1866](/read/MNH/MNH-1866-12-01/1), the heading of page 2 gives the day as Wednesday. 1 December 1866 was a Saturday. In the "File Paper" copy, the same heading has been put right, and that is the copy we show. Pages 3 and 4 say Saturday in both copies, so only this one line was wrong:
+Mistakes in the type could be caught too. In one copy of the [*Mona's Herald* of 1 December 1866](/read/MNH/MNH-1866-12-01/1), the heading of page 2 gives the day as Wednesday. 1 December 1866 was a Saturday. In the "File Paper" copy, the same heading has been put right. Pages 3 and 4 say Saturday in both copies, so only this one line was wrong:
 
 ![The running head of two copies of the same Mona's Herald page: the upper reads Wednesday, December 1, 1866; the lower reads Saturday, December 1, 1866](wednesday-or-saturday.jpg "Mona's Herald, 1 December 1866: the top of page 2 in two copies. Manx National Heritage.")
 
