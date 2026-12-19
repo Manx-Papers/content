@@ -1,7 +1,7 @@
 ---
 title: "What can two copies of the same newspaper tell us?"
-date: 2027-01-09
-summary: "Many pages in the Manx newspaper archive were scanned twice. Comparing the copies turned up late editions, stop-press news, handwritten notes to the printer and a picture printed upside down."
+date: 2026-12-19
+summary: "Many pages in the Manx newspaper archive were scanned twice. Comparing the copies turned up late editions, stop-press news, handwritten notes to the printer and misprints that were promptly corrected."
 tags: ["newspapers", "printing", "editions", "Manx Sun", "Mona's Herald", "TT Special", "Isle of Man Times", "Rising Sun"]
 sources:
   - url: /items/TTS/TTS-1949-09-15/0011/record/336
@@ -34,6 +34,12 @@ sources:
     label: "Manx Sun, 31 December 1842: Traveller's Faith"
   - url: /read/TRS/TRS-1822-04-20/13
     label: "Rising Sun, 20 April 1822: page with a handwritten note"
+  - url: /read/TTS/TTS-1937-06-18/16
+    label: "TT Special, 18 June 1937: Dunlop advert with the Senior places left blank (page 16)"
+  - url: /read/TTS/TTS-1937-06-18/38
+    label: "TT Special, 18 June 1937: the same advert with the Senior winners filled in"
+  - url: /read/TMS/TMS-1847-07-17/35
+    label: "Manx Sun, 17 July 1847: page 8 with a cut-out engraving of a procession laid over it"
   - url: /read/TMS/TMS-1853-06-18/14
     label: "Manx Sun, 18 June 1853: page 6, Harrison's Kitchener upside down"
   - url: /read/TMS/TMS-1853-06-18/22
@@ -46,11 +52,13 @@ sources:
     label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
 
-When the Island's old newspapers were digitised, many pages were scanned more than once. By the time the archive came to Manx Papers, there were many thousands of these second copies. Showing every page twice would make the archive harder to use, so this winter we set out to find them and show only the best copy.
+When the Island's old newspapers were digitised, many pages were scanned more than once. The newspaper archive on Manx National Heritage's [iMuseum](https://www.imuseum.im/) includes many thousands of these second copies. To cut down the effort of trawling through search results, we set out to find them and show only the best copy.
 
-Why were there two copies at all? Nobody seems to have written it down, so what follows is our best guess from the pages themselves.
+## Why are there two copies?
 
-Some copies look as if they were read at the museum. The Manx Museum opened in 1922, and from the 1920s many front pages have "Museum" pencilled at the top. We found it on the *Mona's Herald*, the *Isle of Man Times* and the *Isle of Man Examiner*, as though whoever delivered the papers marked each copy for the museum. Here it is on the [Herald of 2 January 1929](/read/MNH/MNH-1929-01-02/1):
+What follows is our best guess from the pages themselves.
+
+Some copies look as if they were delivered to the museum on the day. The Manx Museum opened in 1922, and from the 1920s many front pages have "Museum" pencilled at the top. We found it on the *Mona's Herald*, the *Isle of Man Times* and the *Isle of Man Examiner*, as though whoever delivered the papers marked each copy for the museum. Here it is on the [Herald of 2 January 1929](/read/MNH/MNH-1929-01-02/1):
 
 ![The top of the front page of the Mona's Herald, with "Museum" pencilled above the masthead](museum-copy.jpg "Mona's Herald, 2 January 1929, front page: the museum's copy. Manx National Heritage.")
 
@@ -78,11 +86,15 @@ None of those three is in the paper of 17 September. No. 2 Woodside Terrace turn
 
 Marks like these are common. Where a clean copy was just as good, we showed that one.
 
-Reports at the time said the digitising worked from both paper copies and microfiche. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
+Newspaper reports when the iMuseum newspaper archive first went online, in 2013, said the papers were digitised from both the paper copies and microfilm. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
 
 Where both scans were of the same sheet, we kept the better one. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
-## Two versions of page 11
+## Multiple editions
+
+### The TT Special
+
+The *TT Special* was printed while the races were still being run. Results came in through the day and the pages were changed quickly to keep up, so it is common to find more than one edition of a *TT Special*.
 
 On 15 September 1949 the *TT Special* reported the Senior Manx Grand Prix. The archive holds two copies of its [page 11](/read/TTS/TTS-1949-09-15/11). They have the same headline and the same lap-by-lap report, but they aren't the same page:
 
@@ -100,7 +112,11 @@ In the [other copy of page 11](/read/TTS/TTS-1949-09-15/31) (the site files it a
 
 The paper was updating itself as the results came in. The first copies went out with whatever was known when the presses started. As fuller news arrived, the page was changed and printing carried on.
 
-## A Saturday morning edition
+The advertisers were ready too. Dunlop booked the bottom of a page in the *TT Special* of 18 June 1937, the day of the Senior race, with the Junior and Lightweight winners already in place and a gap under "1st 2nd 3rd" for the Senior. In [one copy](/read/TTS/TTS-1937-06-18/16) the gap is still empty; in [the other](/read/TTS/TTS-1937-06-18/38) the names are in:
+
+![Two copies of the same Dunlop advert side by side. On the left, Senior Race 1st 2nd 3rd with nothing beneath; on the right, the same advert with F. L. Frith, S. Woods and J. H. White and their speeds](tt-special-1937-dunlop-both.jpg "TT Special, 18 June 1937: the Dunlop advert before the Senior result (left) and after it, with F. L. Frith, S. Woods and J. H. White (right). Manx National Heritage.")
+
+### A Saturday morning market edition
 
 Weekly papers did the same. In the summer of 1903 the *Manx Sun* printed its ordinary edition and a **Market Edition** on Saturday morning. The archive has both versions of page 8 for [18 July 1903](/read/TMS/TMS-1903-07-18/8). Both are dated Saturday, but the Market Edition has a new heading and a column of latest news, and the whole page has been rearranged around them:
 
@@ -115,7 +131,7 @@ The ordinary version of the [same page](/read/TMS/TMS-1903-07-18/17) (filed as p
 The "SUN." Market Edition will be published on SATURDAY MORNING AT TEN O'CLOCK.
 :::
 
-## A trial, day by day
+### A trial, day by day
 
 The biggest story of 1892 was the Cooper trial, in which a man was tried for killing his wife. The *Mona's Herald* was a weekly, but it didn't wait a week. Bound into the archive's copy of its [16 November paper](/read/MNH/MNH-1892-11-16/9) are pages from special editions, printed day by day while the trial went on:
 
@@ -158,6 +174,10 @@ During the Boer War the *Herald* went further. A weekly paper could not keep up 
 
 The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.30. Subscribers didn't have it delivered: they called at the Herald Office in Ridgeway Street for their free copy.
 
+Not everything laid on a page was news. On one copy of page 8 of the [*Manx Sun* for 17 July 1847](/read/TMS/TMS-1847-07-17/35), someone laid a large engraving across the page, sideways. It shows a procession: men in robes and turbans, an ox, sheaves of corn and garlands. At first glance it looks as if it was drawn on the newspaper. Look closely and it was printed on a separate sheet and cut out round the figures, so the paper's own type shows in the gaps. We don't know where it came from:
+
+![A page of adverts from the Manx Sun with a large cut-out engraving of a procession of robed and turbaned men and an ox laid over it sideways](manx-sun-1847-procession.jpg "Manx Sun, 17 July 1847, page 8: the second copy, with a cut-out engraving laid over it. Manx National Heritage.")
+
 ## Notes to the printer
 
 These are the notes that suggest some copies came from the newspaper offices themselves.
@@ -191,7 +211,7 @@ The note reads:
 
 We don't know who wrote it or when, but someone was keeping track of a story across several issues, and left the note with the paper.
 
-## Upside down
+## Misprints
 
 Illustrations in Victorian papers were printed from engraved blocks, locked into the page alongside the type. It was easy to drop one in the wrong way round.
 
