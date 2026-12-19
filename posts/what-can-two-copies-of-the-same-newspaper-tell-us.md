@@ -102,6 +102,8 @@ We understand the archive was digitised from both the paper copies and microfilm
 
 Some second copies may have a simpler cause. If whoever was scanning ran on past the end of one issue into the pages of the next, those pages would then be scanned again with the issue they really belonged to. The extra pages stay filed under the wrong issue, with a second copy in the right place.
 
+Finding the pairs wasn't as simple as laying one scan over the other. Two scans of the same page rarely had the same margins, and some were stretched or squashed. We don't know why: perhaps the paper was pulled through a scanner unevenly, or the film moved at a different speed when it was scanned.
+
 Where both scans were of the same sheet, we kept the better one. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
 ## Multiple editions
@@ -224,7 +226,7 @@ In one copy of the *Manx Sun* for [18 June 1853](/read/TMS/TMS-1853-06-18/14), t
 
 ![Two copies of the same advert for Harrison's Patent Kitchener side by side: on the left the range is drawn upside down, on the right it is the right way up](kitchener-both-ways-up.jpg "Manx Sun, 18 June 1853, page 6: two copies of the same printing, upside down on the left and corrected on the right. Manx National Heritage.")
 
-Everything else on the page is identical, letter for letter. This isn't a new edition: it is the same print run, and someone in the printing office noticed the mistake after some sheets had gone through and turned the block round.
+Everything else on the page is identical, letter for letter, so this isn't a new edition. Perhaps someone in the printing office noticed the mistake after some sheets had gone through and turned the block round. Or the page may have been printed from more than one forme at once, each with its own copy of the picture, and only one of them was put in upside down.
 
 The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel on [3 August 1889](/read/IMT/IMT-1889-08-03/14):
 
