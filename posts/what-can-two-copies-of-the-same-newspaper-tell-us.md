@@ -50,7 +50,11 @@ When the Island's old newspapers were digitised, many pages were scanned more th
 
 Why were there two copies at all? Nobody seems to have written it down, so what follows is our best guess from the pages themselves.
 
-Some copies look as if they were read at the museum. A few have "Museum" written on them by hand, as though that was the copy delivered there for people to read. Many have pencil crosses beside articles and adverts: a house to let, a sale, a notice. It looks as though readers used them like any paper on a reading-room table, marking what they wanted, not as historic objects.
+Some copies look as if they were read at the museum. The Manx Museum opened in 1922, and from the 1920s many front pages have "Museum" pencilled at the top. We found it on the *Mona's Herald*, the *Isle of Man Times* and the *Isle of Man Examiner*, as though whoever delivered the papers marked each copy for the museum. Here it is on the [Herald of 2 January 1929](/read/MNH/MNH-1929-01-02/1):
+
+![The top of the front page of the Mona's Herald, with "Museum" pencilled above the masthead](museum-copy.jpg "Mona's Herald, 2 January 1929, front page: the museum's copy. Manx National Heritage.")
+
+Many copies also have pencil crosses beside articles and adverts: a house to let, a sale, a notice. It looks as though readers used them like any paper on a reading-room table, marking what they wanted, not as historic objects.
 
 Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer. At least one copy says so itself. The second copy of the *Mona's Herald* for 1 December 1866 is marked across the top in ink:
 
