@@ -143,14 +143,9 @@ Speed had its price. When the court sat again on the Friday, the defence counsel
 
 It had printed the prisoner as saying "I'm sorry I didn't do it in Manchester". He should have been quoted as "I'm sorry she didn't do it in Manchester". Mr W. J. Brown agreed to print a correction in a prominent place.
 
-The papers knew what a trial like this did for sales. A fortnight later the *Isle of Man Times* boasted to its advertisers:
+The papers knew what a trial like this did for sales. A fortnight later the *Isle of Man Times* [boasted to its advertisers](/items/IMT/IMT-1892-12-06/0010/record/328):
 
-![A fact for advertisers](section:IMT/IMT-1892-12-06/0010/block/R00328-B000?highlight="COOPER+TRIAL" "Isle of Man Times, 6 December 1892.")
-
-![33,510 copies](section:IMT/IMT-1892-12-06/0010/block/R00329-B000 "Comment is needless.")
-::: text
-33,510 ! ! COPIES OF The Isle of Man Times. COMMENT IS NEEDLESS.
-:::
+![A notice headed A Fact for Advertisers: During the seven days of the Cooper trial there were sold from this office no fewer than 33,510 copies of the Isle of Man Times. Comment is needless.](cooper-trial-sales.jpg "Isle of Man Times, 6 December 1892, page 10. Manx National Heritage.")
 
 ## News pasted on top
 
