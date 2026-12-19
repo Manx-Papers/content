@@ -46,6 +46,8 @@ sources:
     label: "Isle of Man Times, 3 August 1889: Rushen Abbey hotel advert"
   - url: /read/MNH/MNH-1866-12-01/2
     label: "Mona's Herald, 1 December 1866: page dated Wednesday"
+  - url: /items/PCG/PCG-1910-10-08/0006/record/19
+    label: "Peel City Guardian, 8 October 1910: Death of Hon. J. K. Ward, with his portrait (page 6)"
   - url: /read/MNH/MNH-1846-09-23/8
     label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
@@ -219,6 +221,12 @@ The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel
 Mistakes in the type could be caught too. In the *Mona's Herald* of 1 December 1866, the heading of page 2 on the [copy on the site](/read/MNH/MNH-1866-12-01/2) gives the day as Wednesday. 1 December 1866 was a Saturday. In the "File Paper" copy, the same heading has been put right. Pages 3 and 4 say Saturday in both copies, so only this one line was wrong:
 
 ![The running head of two copies of the same Mona's Herald page: the upper reads Wednesday, December 1, 1866; the lower reads Saturday, December 1, 1866](wednesday-or-saturday.jpg "Mona's Herald, 1 December 1866: the top of page 2 in two copies. The corrected copy, below, isn't on the site at the moment. Manx National Heritage.")
+
+Photographs could go wrong as well. By 1910 a newspaper photograph was printed from a halftone block: the picture was photographed through a fine screen onto a metal plate, which was etched into dots and locked into the page with the type. When the *Peel City Guardian* reported the [death of the Hon. J. K. Ward](/items/PCG/PCG-1910-10-08/0006/record/19) on 8 October 1910, the two copies of his portrait don't match:
+
+![Two copies of the same newspaper portrait of an elderly bearded man side by side. On the left, fine white cracks run across the picture; on the right there are no cracks, but the right-hand edge of the picture is ragged and part of the background is missing](ward-portrait-both.jpg "Peel City Guardian, 8 October 1910, page 6: the copy on the site (left) and the second copy (right). Manx National Heritage.")
+
+In [the copy on the site](/read/PCG/PCG-1910-10-08/6), fine white lines run across the portrait, like cracks. In the other copy the cracks have gone, but the right-hand side of the picture is ragged and part of the background never printed. One explanation is that a block was damaged during the run and replaced with another made in a hurry. It could also be the paper creasing as it went through the press. From the scans alone we can't tell which, or which copy was printed first.
 
 ## Smaller differences
 
