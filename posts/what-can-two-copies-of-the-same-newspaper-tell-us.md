@@ -24,6 +24,12 @@ sources:
     label: "Mona's Herald (filed under 21 January 1875): Second Edition, Khartoum captured"
   - url: /items/MNH/MNH-1899-11-08/0007/record/133
     label: "Mona's Herald, 8 November 1899: Latest War Telegrams, notice to subscribers"
+  - url: /read/TMN/TMN-1899-10-26/1
+    label: "The Manxman War Bulletin No. 21, 26 October 1899, 11.30 a.m."
+  - url: /read/TMN/TMN-1899-10-19/3
+    label: "The Manxman War Bulletin, Friday 20 October 1899, 2.30 p.m.: issued free this week"
+  - url: /read/TMN/TMN-1899-11-04/29
+    label: "The Manxman War Bulletin, For Subscribers Only, filed under 4 November 1899"
   - url: /read/MNH/MNH-1900-11-07/1
     label: "Mona's Herald, Special Edition No. 1, 7 November 1900: The Great Bank Trial"
   - url: /read/MNH/MNH-1900-11-17/1
@@ -187,7 +193,15 @@ During the Boer War the *Herald* went further. A weekly paper could not keep up 
 
 The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.30. Subscribers didn't have it delivered: they called at the Herald Office in Ridgeway Street for their free copy.
 
-A year later the *Herald* did the same for news closer to home. When officials of the failed Dumbell's Bank went on trial in November 1900, it brought out numbered "Special Editions" at a halfpenny: ten of them between [Wednesday 7 November](/read/MNH/MNH-1900-11-07/1) and [Saturday 17 November](/read/MNH/MNH-1900-11-17/1). No. 6, dated [Wednesday 14 November](/read/MNH/MNH-1900-11-14/1), was a "Supplement" given free with the weekly paper, and No. 7 came out [the same day](/read/MNH/MNH-1900-11-14/5).
+*The Manxman* went further still. Its "War Bulletin", a single sheet headed "Special Edition", came out several times a day, each one numbered and stamped with the time it left the office in Regent Street, Douglas. On [Thursday 26 October 1899](/read/TMN/TMN-1899-10-26/1) there were three:
+
+![The tops of three War Bulletins from the same day, numbered 21, 22 and 23, timed 11.30 a.m., 3 p.m. and 6 p.m.](war-bulletins-26-october.jpg "The Manxman War Bulletin, Nos. 21 to 23, Thursday 26 October 1899: 11.30 a.m., 3 p.m. and 6 p.m. Manx National Heritage.")
+
+For the first week the bulletins were [given away](/read/TMN/TMN-1899-10-19/3). After that they were "issued and delivered only to Subscribers of 9d. per week", a halfpenny an edition. Some later ones are marked "For Subscribers Only", yet they also promise that fresh bulletins "will be Exhibited Here". It looks as if copies were put up for passers-by to read, perhaps in shop windows. A run of five survives from one Tuesday and Wednesday, timed from 2.50 p.m. on the Tuesday to 6.30 p.m. on the Wednesday. They are [filed under 4 November](/read/TMN/TMN-1899-11-04/29).
+
+![A whole War Bulletin, marked For Subscribers Only and timed Tuesday 2.50 p.m., headed First British Victory](war-bulletin-subscribers-only.jpg "The Manxman War Bulletin, Tuesday, 2.50 p.m. Filed under 4 November 1899. Manx National Heritage.")
+
+A year later the *Herald* brought out daily editions for news closer to home. When officials of the failed Dumbell's Bank went on trial in November 1900, it brought out numbered "Special Editions" at a halfpenny: ten of them between [Wednesday 7 November](/read/MNH/MNH-1900-11-07/1) and [Saturday 17 November](/read/MNH/MNH-1900-11-17/1). No. 6, dated [Wednesday 14 November](/read/MNH/MNH-1900-11-14/1), was a "Supplement" given free with the weekly paper, and No. 7 came out [the same day](/read/MNH/MNH-1900-11-14/5).
 
 ![The tops of the front pages of ten Special Editions of the Mona's Herald, numbered 1 to 10, each headed The Great Bank Trial](bank-trial-specials.jpg "Mona's Herald, Special Editions Nos. 1 to 10, 7 to 17 November 1900. Manx National Heritage.")
 
