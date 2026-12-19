@@ -72,7 +72,9 @@ sources:
     label: "Mona's Herald, 21 June 1876: page 4 (second copy), with F. Falkner's adverts instead"
 ---
 
-When the Island's old newspapers were digitised, many pages were scanned more than once. The newspaper archive on Manx National Heritage's [iMuseum](https://www.imuseum.im/) includes many thousands of these second copies. To cut down the effort of trawling through search results, we set out to find them and show only the best copy.
+When is a duplicate newspaper not a duplicate? Tidying up the Manx newspaper archive, we found an upside-down hotel, handwritten notes to Victorian printers, and papers that changed in the middle of a print run.
+
+When the Island's old newspapers were digitised, many pages were scanned more than once. The newspaper archive on Manx National Heritage's [iMuseum](https://www.imuseum.im/) includes more than 100,000 of these second copies. To cut down the effort of trawling through search results, we set out to find them and show only the best copy.
 
 ## Why are there two copies?
 
@@ -82,11 +84,11 @@ Some copies look as if they were delivered to the museum on the day. The Manx Mu
 
 ![The top of the front page of the Mona's Herald, with "Museum" pencilled above the masthead](museum-copy.jpg "Mona's Herald, 2 January 1929, front page: the museum's copy. Manx National Heritage.")
 
-The same hand turns up across the papers and the years:
+Similar notes turn up across the papers and the years:
 
 ![Five newspaper mastheads, each with Museum pencilled above it, some with a tick beneath](museum-notes.jpg "Left to right, top to bottom: Mona's Herald, 6 January 1926; Isle of Man Times, 5 January 1929; Mona's Herald, 2 January 1929; Isle of Man Examiner, 4 January 1935; Mona's Herald, 4 January 1938. Manx National Heritage.")
 
-Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer.
+Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which suggests they were kept by the printer. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer.
 
 Some copies say so themselves. The second copy of the *Mona's Herald* for 1 December 1866 is marked across the top in ink:
 
@@ -112,7 +114,7 @@ Some second copies may have a simpler cause. If whoever was scanning ran on past
 
 Finding the pairs wasn't as simple as laying one scan over the other. Two scans of the same page rarely had the same margins, and some were stretched or squashed. We don't know why: perhaps the paper was pulled through a scanner unevenly, or the film moved at a different speed when it was scanned.
 
-Where both scans were of the same sheet, we kept the better one. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
+Where both scans were of the same sheet, we kept the better one. Altogether we hid about 110,000 second copies from search. But some pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. About 230 of those pairs are now shown side by side on the site. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
 ## Multiple editions
 
@@ -157,7 +159,7 @@ The "SUN." Market Edition will be published on SATURDAY MORNING AT TEN O'CLOCK.
 
 ### A trial, day by day
 
-The biggest story of 1892 was the Cooper trial, in which a man was tried for killing his wife. The *Mona's Herald* was a weekly, but it didn't wait a week. Bound into the archive's copy of its [16 November paper](/read/MNH/MNH-1892-11-16/9) are pages from special editions, printed day by day while the trial went on:
+One of the biggest Manx stories of 1892 was the Cooper trial, in which a man was tried for killing his wife. The *Mona's Herald* was a weekly, but it didn't wait a week. Bound into the archive's copy of its [16 November paper](/read/MNH/MNH-1892-11-16/9) are pages from special editions, printed day by day while the trial went on:
 
 ![Special Edition](section:MNH/MNH-1892-11-16/0009/block/R00147-B006?highlight="SPECIAL+EDITION." "The Wednesday report, printed the same day.")
 
@@ -173,7 +175,7 @@ The papers knew what a trial like this did for sales. A fortnight later the *Isl
 
 ## News pasted on top
 
-Older papers could not reset a page so quickly, so late news sometimes arrived as a separate printed slip.
+Rather than reset a page, older papers sometimes printed late news as a separate slip.
 
 On Monday night, 2 October 1854, the *Manx Sun* office printed a single-sheet supplement. The Liverpool mail steamer had brought in papers with news of a victory in the Crimea, and much more besides. In one copy of the [7 October paper](/read/TMS/TMS-1854-10-07/9), that supplement was laid over a page when it was photographed:
 
@@ -187,7 +189,9 @@ Thirty years later the *Mona's Herald* was still using slips. This one reads "Se
 
 It reports that Khartoum had been captured on 26 January and General Gordon taken prisoner. Khartoum fell in January 1885, and the *Herald*'s regular issue [reported the fall](/items/MNH/MNH-1885-02-11/0008/record/144) on 11 February 1885. Yet the slip was photographed lying on a page of the paper for [21 January 1875](/read/MNH/MNH-1875-01-21/13), ten years earlier, and that is where it is filed today.
 
-During the Boer War the *Herald* went further. A weekly paper could not keep up with the war, so it published a free daily sheet:
+## News several times a day
+
+During the Boer War a weekly paper could not keep up with the news. The *Herald* published a free daily sheet:
 
 ![Notice to subscribers](section:MNH/MNH-1899-11-08/0007/block/R00133-B000?highlight="subscribers+can+have+a+free" "Subscribers could collect the latest telegrams from the Herald Office every evening.")
 
@@ -246,7 +250,7 @@ In one copy of the *Manx Sun* for [18 June 1853](/read/TMS/TMS-1853-06-18/14), t
 
 ![Two copies of the same advert for Harrison's Patent Kitchener side by side: on the left the range is drawn upside down, on the right it is the right way up](kitchener-both-ways-up.jpg "Manx Sun, 18 June 1853, page 6: two copies of the same printing, upside down on the left and the right way up on the right. Manx National Heritage.")
 
-Everything else on the page is identical, letter for letter, so this isn't a new edition. Perhaps someone in the printing office noticed the mistake after some sheets had gone through and turned the block round. Or the page may have been printed from more than one forme at once, each with its own copy of the picture, and only one of them was put in upside down.
+Everything else on the page appears identical, so this isn't a new edition. Perhaps someone in the printing office noticed the mistake after some sheets had gone through and turned the block round. Or the page may have been printed from more than one forme at once, each with its own copy of the picture, and only one of them was put in upside down.
 
 The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel on [3 August 1889](/read/IMT/IMT-1889-08-03/14):
 
@@ -282,6 +286,6 @@ We don't know why in every case. An advert may have arrived after printing began
 
 ## What two copies can tell us
 
-So what can two copies of the same newspaper tell us? A good deal more than one. A single copy shows the paper as one reader saw it. Two copies show the paper being made: news added as it came in, adverts amended at the customer's request, and mistakes caught partway through the run.
+Where the words differ, as with a new edition, a late advert or a stop-press result, both copies stay on Manx Papers, and the reader page points to the other one. Where only a picture is upside down, we usually show just one copy: the words are the same, and search would otherwise find everything on the page twice. Nothing has been thrown away. Every scan, second copies included, is still in the archive on the [iMuseum](https://www.imuseum.im/).
 
-Where two copies differ like this, both stay on Manx Papers. The reader page notes the other copy, so you can compare them for yourself.
+So what can two copies of the same newspaper tell us? A good deal more than one: news added as it came in, adverts amended at the customer's request, and mistakes caught partway through the run. A single copy shows the paper as one reader saw it. Two copies show the paper being made.
