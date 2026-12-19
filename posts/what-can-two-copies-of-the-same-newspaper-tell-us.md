@@ -225,7 +225,7 @@ Mistakes in the type could be caught too. In the *Mona's Herald* of 1 December 1
 
 ## Smaller differences
 
-Many pairs differ only in an advert or two: one advert missing, a line changed, a picture block swapped for a slightly different one. We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. If you know how Manx printers handled this, we'd like to hear from you.
+Many pairs differ only in an advert or two: one advert missing, a line changed, a picture block swapped for a slightly different one. We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. How Manx printers handled this is still an open question.
 
 ## Pages in the wrong place
 
