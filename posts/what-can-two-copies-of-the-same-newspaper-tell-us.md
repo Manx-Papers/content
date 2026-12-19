@@ -62,15 +62,15 @@ Where both scans were of the same sheet, we kept the better one. But hundreds of
 
 ## Two versions of page 11
 
-On 15 September 1949 the *TT Special* reported the Senior Manx Grand Prix. The archive holds two copies of its [page 11](/read/TTS/TTS-1949-09-15/11). They have the same headline and the same lap-by-lap report, but they aren't the same page.
+On 15 September 1949 the *TT Special* reported the Senior Manx Grand Prix. The archive holds two copies of its [page 11](/read/TTS/TTS-1949-09-15/11). They have the same headline and the same lap-by-lap report, but they aren't the same page:
 
-In one copy the result lists only the first six riders, and underneath it is a heading with nothing below it at all:
+![Two copies of page 11 of the TT Special side by side. On the left, a short result, an empty Stop Press and a large photograph of a rider; on the right, a long result list filling two columns, and no photograph](tt-special-1949-page-11-both.jpg "TT Special, 15 September 1949, page 11: the first printing on the left, the later one on the right. Manx National Heritage.")
+
+In the first printing the result lists only the first six riders, and underneath it is a heading with nothing below it at all:
 
 ![Result and an empty Stop Press](section:TTS/TTS-1949-09-15/0011/block/R00336-B000?highlight="STOP+PRESS" "The first printing: six finishers, and space kept for late news that hadn't arrived yet.")
 
 That copy fills the rest of the column with a photograph of Don Crossley, the previous year's winner, who had retired on the last lap.
-
-![Don Crossley](section:TTS/TTS-1949-09-15/0011/block/R00337-B000)
 
 In the [other copy of page 11](/read/TTS/TTS-1949-09-15/31) (the site files it as page 31), the photograph and the empty Stop Press have gone. In their place the printers ran the full result, all 55 finishers, with the fastest lap and the club team prize:
 
@@ -80,9 +80,11 @@ The paper was updating itself as the results came in. The first copies went out 
 
 ## A Saturday morning edition
 
-Weekly papers did the same. In the summer of 1903 the *Manx Sun* printed its ordinary edition and a **Market Edition** on Saturday morning. The archive has both versions of page 8 for [18 July 1903](/read/TMS/TMS-1903-07-18/8). Both are dated Saturday, but the Market Edition carries a new heading and a column of latest news:
+Weekly papers did the same. In the summer of 1903 the *Manx Sun* printed its ordinary edition and a **Market Edition** on Saturday morning. The archive has both versions of page 8 for [18 July 1903](/read/TMS/TMS-1903-07-18/8). Both are dated Saturday, but the Market Edition has a new heading and a column of latest news, and the whole page has been rearranged around them:
 
-![Market Edition](section:TMS/TMS-1903-07-18/0008/block/R00517-B000 "The Market Edition version of page 8 was relabelled for market day.")
+![Two copies of page 8 of the Manx Sun side by side. The left one is headed Market Edition in large type; the right one has the same columns in a different order and no such heading](manx-sun-1903-page-8-both.jpg "Manx Sun, 18 July 1903, page 8: the Market Edition on the left, the ordinary edition on the right. Manx National Heritage.")
+
+Even the market report changed. The Market Edition gives "this morning's prices"; the ordinary edition gives "last Saturday's prices".
 
 The ordinary version of the [same page](/read/TMS/TMS-1903-07-18/17) (filed as page 17) has no such heading. Instead it advertises the edition to come:
 
