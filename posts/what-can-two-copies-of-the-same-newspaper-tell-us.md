@@ -52,7 +52,9 @@ Why were there two copies at all? Nobody seems to have written it down, so what 
 
 Some copies look as if they were read at the museum. A few have "Museum" written on them by hand, as though that was the copy delivered there for people to read. Many have pencil crosses beside articles and adverts: a house to let, a sale, a notice. It looks as though readers used them like any paper on a reading-room table, marking what they wanted, not as historic objects.
 
-Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer.
+Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer. At least one copy says so itself. The second copy of the *Mona's Herald* for 1 December 1866 is marked across the top in ink:
+
+![The top of the front page of the Mona's Herald, with "File Paper" handwritten and underlined above the masthead](file-paper.jpg "Mona's Herald, 1 December 1866: the second copy of the front page, marked 'File Paper'. This copy isn't on the site at the moment. Manx National Heritage.")
 
 Reports at the time said the digitising worked from both paper copies and microfiche. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
 
@@ -181,9 +183,9 @@ The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel
 
 ![Two copies of the Rushen Abbey hotel advert side by side: on the left the engraving of the hotel and grounds is upside down, on the right it is the right way up](rushen-abbey-both-ways-up.jpg "Isle of Man Times, 3 August 1889: upside down on the left (that copy is hidden now) and corrected on the right (the copy on the site). Manx National Heritage.")
 
-Mistakes in the type could be caught too. In the *Mona's Herald* of 1 December 1866, the [copy on the site](/read/MNH/MNH-1866-12-01/2) gives the day as Wednesday. The other copy of the same page has the correct day. 1 December 1866 was a Saturday:
+Mistakes in the type could be caught too. In the *Mona's Herald* of 1 December 1866, the heading of page 2 on the [copy on the site](/read/MNH/MNH-1866-12-01/2) gives the day as Wednesday. 1 December 1866 was a Saturday. In the "File Paper" copy, the same heading has been put right. Pages 3 and 4 say Saturday in both copies, so only this one line was wrong:
 
-![The running head of two copies of the same Mona's Herald page: the upper reads Wednesday, December 1, 1866; the lower reads Saturday, December 1, 1866](wednesday-or-saturday.jpg "Mona's Herald, 1 December 1866: the top of the same page in two copies. Manx National Heritage.")
+![The running head of two copies of the same Mona's Herald page: the upper reads Wednesday, December 1, 1866; the lower reads Saturday, December 1, 1866](wednesday-or-saturday.jpg "Mona's Herald, 1 December 1866: the top of page 2 in two copies. The corrected copy, below, isn't on the site at the moment. Manx National Heritage.")
 
 ## Smaller differences
 
