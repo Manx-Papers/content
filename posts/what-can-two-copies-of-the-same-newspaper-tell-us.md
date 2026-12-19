@@ -224,13 +224,13 @@ Illustrations in Victorian papers were printed from engraved blocks, locked into
 
 In one copy of the *Manx Sun* for [18 June 1853](/read/TMS/TMS-1853-06-18/14), the picture of Harrison's Improved Patent Kitchener, a cast-iron kitchen range, is upside down. In the [other copy](/read/TMS/TMS-1853-06-18/22) it is the right way up:
 
-![Two copies of the same advert for Harrison's Patent Kitchener side by side: on the left the range is drawn upside down, on the right it is the right way up](kitchener-both-ways-up.jpg "Manx Sun, 18 June 1853, page 6: two copies of the same printing, upside down on the left and corrected on the right. Manx National Heritage.")
+![Two copies of the same advert for Harrison's Patent Kitchener side by side: on the left the range is drawn upside down, on the right it is the right way up](kitchener-both-ways-up.jpg "Manx Sun, 18 June 1853, page 6: two copies of the same printing, upside down on the left and the right way up on the right. Manx National Heritage.")
 
 Everything else on the page is identical, letter for letter, so this isn't a new edition. Perhaps someone in the printing office noticed the mistake after some sheets had gone through and turned the block round. Or the page may have been printed from more than one forme at once, each with its own copy of the picture, and only one of them was put in upside down.
 
 The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel on [3 August 1889](/read/IMT/IMT-1889-08-03/14):
 
-![Two copies of the Rushen Abbey hotel advert side by side: on the left the engraving of the hotel and grounds is upside down, on the right it is the right way up](rushen-abbey-both-ways-up.jpg "Isle of Man Times, 3 August 1889: upside down on the left (that copy is hidden now) and corrected on the right (the copy on the site). Manx National Heritage.")
+![Two copies of the Rushen Abbey hotel advert side by side: on the left the engraving of the hotel and grounds is upside down, on the right it is the right way up](rushen-abbey-both-ways-up.jpg "Isle of Man Times, 3 August 1889: upside down on the left (that copy is hidden now) and the right way up on the right (the copy on the site). Manx National Heritage.")
 
 Mistakes in the type could be caught too. In the *Mona's Herald* of 1 December 1866, the heading of page 2 on the [copy on the site](/read/MNH/MNH-1866-12-01/2) gives the day as Wednesday. 1 December 1866 was a Saturday. In the "File Paper" copy, the same heading has been put right. Pages 3 and 4 say Saturday in both copies, so only this one line was wrong:
 
