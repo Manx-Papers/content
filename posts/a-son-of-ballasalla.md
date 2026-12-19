@@ -119,4 +119,16 @@ Even after more than half a century abroad, he still referred to the Island as h
 
 He helped young Manx emigrants establish themselves in Australia and became patron of the new Manx Society in Melbourne. Only a few months before his death in October 1914, he was still making arrangements to present the society with a library of Manx books. His son Robert Cobbold Cain was its first president and later lived at Ballasalla Place, continuing the family's interest in the life of the parish until [his death in Australia in 1935](/items/IMT/IMT-1935-06-08/0007/record/152).
 
-Melbourne remembers William Cain for the buildings he helped erect and the public offices he held. But his native village, with its church and village hall, has its own reminders of the son of Ballasalla who made his fortune so far from home and never forgot where he came from.
+Melbourne remembers William Cain for the buildings he helped erect and the public offices he held. In Ballasalla, the inscription on the village hall still reads:
+
+> Abbey Church House
+>
+> presented by
+>
+> The Honourable William Cain
+>
+> of Ballasalla and Melbourne
+>
+> 1909
+
+Of Ballasalla and Melbourne: a fitting description of a man who made his home on the other side of the world but never forgot the village where he was born.
