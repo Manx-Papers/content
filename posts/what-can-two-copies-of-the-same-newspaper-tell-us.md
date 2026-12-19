@@ -37,7 +37,7 @@ sources:
   - url: /read/MNH/MNH-1866-12-01/2
     label: "Mona's Herald, 1 December 1866: page dated Wednesday"
   - url: /read/MNH/MNH-1846-09-23/8
-    label: "Mona's Herald, filed under 23 September 1846: page dated 24 September"
+    label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
 
 When Manx National Heritage photographed the Island's old newspapers, many pages were photographed more than once. Sometimes a volume was filmed twice; sometimes the same paper survived in two bound sets. By the time the archive came to Manx Papers, there were many thousands of these second copies.
@@ -46,7 +46,7 @@ Showing every page twice would make the archive harder to use, so this winter we
 
 ## Two versions of page 11
 
-On 15 September 1949 the *TT Special* reported the Senior race. The archive holds two copies of its [page 11](/read/TTS/TTS-1949-09-15/11). They have the same headline and the same lap-by-lap report, but they aren't the same page.
+On 15 September 1949 the *TT Special* reported the Senior Manx Grand Prix. The archive holds two copies of its [page 11](/read/TTS/TTS-1949-09-15/11). They have the same headline and the same lap-by-lap report, but they aren't the same page.
 
 In one copy the result lists only the first six riders, and underneath it is a heading with nothing below it at all:
 
@@ -56,21 +56,21 @@ That copy fills the rest of the column with a photograph of Don Crossley, the pr
 
 ![Don Crossley](section:TTS/TTS-1949-09-15/0011/block/R00337-B000)
 
-In the [other copy of page 11](/read/TTS/TTS-1949-09-15/31), the photograph and the empty Stop Press have gone. In their place the printers ran the full result, all 55 finishers, with the fastest lap and the club team prize:
+In the [other copy of page 11](/read/TTS/TTS-1949-09-15/31) (the site files it as page 31), the photograph and the empty Stop Press have gone. In their place the printers ran the full result, all 55 finishers, with the fastest lap and the club team prize:
 
 ![The full result](section:TTS/TTS-1949-09-15/0031/block/R00051-B002?highlight="Club+Team+Prize" "The later printing: the complete result had come in.")
 
-There was no television coverage of the race and no radio commentary in print, yet the paper was updating itself as the results came in. The first copies went out with whatever was known when the presses started. As fuller news arrived, the page was changed and printing carried on.
+The paper was updating itself as the results came in. The first copies went out with whatever was known when the presses started. As fuller news arrived, the page was changed and printing carried on.
 
 ## A Saturday morning edition
 
-Weekly papers did the same. In the summer of 1903 the *Manx Sun* printed an ordinary Friday paper and a **Market Edition** on Saturday morning. The archive has both versions of page 8 for [18 July 1903](/read/TMS/TMS-1903-07-18/8). The Saturday one carries a new heading and a column of latest news:
+Weekly papers did the same. In the summer of 1903 the *Manx Sun* printed its ordinary edition and a **Market Edition** on Saturday morning. The archive has both versions of page 8 for [18 July 1903](/read/TMS/TMS-1903-07-18/8). Both are dated Saturday, but the Market Edition carries a new heading and a column of latest news:
 
-![Market Edition](section:TMS/TMS-1903-07-18/0008/block/R00517-B000 "The Saturday version of page 8 was relabelled for market day.")
+![Market Edition](section:TMS/TMS-1903-07-18/0008/block/R00517-B000 "The Market Edition version of page 8 was relabelled for market day.")
 
-The Friday version of the [same page](/read/TMS/TMS-1903-07-18/17) has no such heading. Instead it advertises the edition to come:
+The ordinary version of the [same page](/read/TMS/TMS-1903-07-18/17) (filed as page 17) has no such heading. Instead it advertises the edition to come:
 
-![The Sun Market Edition](section:TMS/TMS-1903-07-18/0017/block/R00489-B000?highlight="Market+Edition" "The Friday printing tells readers to look out for Saturday's.")
+![The Sun Market Edition](section:TMS/TMS-1903-07-18/0017/block/R00489-B000?highlight="Market+Edition" "The ordinary printing tells readers to look out for the Market Edition.")
 ::: text
 The "SUN." Market Edition will be published on SATURDAY MORNING AT TEN O'CLOCK.
 :::
@@ -79,11 +79,11 @@ The "SUN." Market Edition will be published on SATURDAY MORNING AT TEN O'CLOCK.
 
 Older papers could not reset a page so quickly, so late news sometimes arrived as a separate printed slip.
 
-On Monday night, 2 October 1854, the *Manx Sun* office printed a single-sheet supplement. The Liverpool mail steamer had brought in papers with news of a victory in the Crimea, and much more besides. In one copy of the [7 October paper](/read/TMS/TMS-1854-10-07/9), that supplement was laid over the front page when it was photographed:
+On Monday night, 2 October 1854, the *Manx Sun* office printed a single-sheet supplement. The Liverpool mail steamer had brought in papers with news of a victory in the Crimea, and much more besides. In one copy of the [7 October paper](/read/TMS/TMS-1854-10-07/9), that supplement was laid over a page when it was photographed:
 
-![Supplement to the Manx Sun](section:TMS/TMS-1854-10-07/0009/block/R00297-B000?highlight="second+edition"+"fall+of+Sebastopol." "The supplement's news came from another paper's second edition, and it was wrong.")
+![Supplement to the Manx Sun](section:TMS/TMS-1854-10-07/0009/block/R00297-B000?highlight="second+edition"+"fall+of+Sebastopol." "The supplement's news came from another paper's second edition, and its biggest claim was wrong.")
 
-The supplement itself had come from another paper's late edition: the *Sun* was reprinting the second edition of the *Liverpool Albion*. And the big news was false. Records elsewhere show that Sebastopol did not fall in 1854; the siege lasted almost another year. The same issue's own [Latest Particulars](/items/TMS/TMS-1854-10-07/0009/record/298) already warned that the reports were "not yet stamped with the authority of Government".
+The supplement itself had come from another paper's late edition: the *Sun* was reprinting the second edition of the *Liverpool Albion*. The victory in the Crimea was real, but the biggest news was false. Records elsewhere show that Sebastopol did not fall in 1854; the siege lasted almost another year. Further down, the supplement's own [Latest Particulars](/items/TMS/TMS-1854-10-07/0009/record/298) already warned that the reports were "not yet stamped with the authority of Government".
 
 Thirty years later the *Mona's Herald* was still using slips. This one reads "Second Edition. Herald Office, Thursday Afternoon":
 
@@ -109,9 +109,9 @@ On 1 December 1842 John Kelly of Castletown wrote to the *Manx Sun* about his ad
 
 ![North Abbey Cottage](section:TMS/TMS-1842-12-10/0023/block/R00368-B000?highlight="Moore+Advocate." "The advert of 10 December 1842, with the change John Kelly asked for.")
 
-Later that month someone wrote a change straight onto a copy of an advert for a book, *Traveller's Faith*, adding where it could be bought and the price:
+Later that month a handwritten slip was laid over a copy of an advert for a book, *Traveller's Faith*, adding where it could be bought and the price:
 
-![Traveller's Faith, with a handwritten note](section:TMS/TMS-1842-12-24/0013/block/R00181-B000 "A copy of the 24 December 1842 paper, marked up by hand.")
+![Traveller's Faith, with a handwritten note](section:TMS/TMS-1842-12-24/0013/block/R00181-B000 "A copy of the 24 December 1842 paper, with a handwritten slip over the advert. The clipping also takes in part of the advert below.")
 ::: text
 JUST PUBLISHED. TRAVELLER'S FAITH. DR. BUCK REVIEWED.
 [Handwritten:] Sold by the book-sellers in Douglas also in Castletown, Ramsey & Peel, price 1/6. Dec 31 1842.
@@ -121,14 +121,14 @@ The next week's paper printed exactly that, dated 31 December:
 
 ![Traveller's Faith](section:TMS/TMS-1842-12-31/0005/block/R00035-B000?highlight="Sold+by+the+Booksellers" "The advert as printed on 31 December 1842.")
 
-Not every note was for the printer. Pinned to a page of the [*Rising Sun* of 20 April 1822](/read/TRS/TRS-1822-04-20/13) is a reader's summary of a local argument:
+Not every note was for the printer. Laid on a page of the [*Rising Sun* of 20 April 1822](/read/TRS/TRS-1822-04-20/13) is a handwritten summary of an argument about the Island's laws:
 
-![A handwritten note on a sheet laid over the newspaper page](rising-sun-note-1822.jpg "A note dated 25 May 1822, laid on a page of the Rising Sun of 20 April 1822. Manx National Heritage.")
+![A handwritten note on a sheet laid over the newspaper page](rising-sun-note-1822.jpg "A handwritten note laid on a page of the Rising Sun of 20 April 1822. Manx National Heritage.")
 The note reads:
 
 > Acts of British Parliament don't apply to Isle of Man. Mr Brougham's attempt to demand information for purpose of including Isle of Man in an Education Bill, & Bishop's instructions clergy to refuse. Letters in "Rising Sun" April 13 & 20, 1822. But subsequently the House of Keys petitioned the House of Commons to include the Island in the Bill. May 25th, 1822.
 
-Someone was keeping track of a story across several issues, and the paper's own copy was the obvious place to leave the note.
+We don't know who wrote it or when, but someone was keeping track of a story across several issues, and left the note with the paper.
 
 Other copies carry pencil crosses. Where we could, we chose the cleaner copy to show.
 
@@ -156,10 +156,10 @@ Many pairs differ only in an advert or two: one advert missing, a line changed, 
 
 ## Pages in the wrong place
 
-Comparing copies also showed pages filed under the wrong issue. Some were simply the previous week's paper bound into the wrong place. One page filed under the *Mona's Herald* of 23 September 1846 is [dated 24 September](/read/MNH/MNH-1846-09-23/8). The archive has no issue for that day. These pages now have a project of their own: moving each one back to the issue it belongs to.
+Comparing copies also showed pages filed under the wrong issue. Some were simply another week's paper bound into the wrong place. Others are harder to place. One page filed under the *Mona's Herald* of 23 September 1846 is headed "Third Edition" and [dated Thursday 24 September](/read/MNH/MNH-1846-09-23/8), the day after. The archive has no issue for that day, so it may be a late edition rather than a stray page. Pages like these now have a project of their own: moving each one to the issue it belongs to.
 
 ## What two copies can tell us
 
-So what can two copies of the same newspaper tell us? A good deal more than one. A single copy shows the paper as one reader saw it. Two copies show the paper changing during a single day: news added as it came in, adverts amended at the customer's request, and mistakes caught partway through the run.
+So what can two copies of the same newspaper tell us? A good deal more than one. A single copy shows the paper as one reader saw it. Two copies show the paper being made: news added as it came in, adverts amended at the customer's request, and mistakes caught partway through the run.
 
 Where two copies differ like this, both stay on Manx Papers. The reader page notes the other copy, so you can compare them for yourself.
