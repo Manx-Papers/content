@@ -38,8 +38,6 @@ sources:
     label: "TT Special, 18 June 1937: Dunlop advert with the Senior places left blank (page 16)"
   - url: /read/TTS/TTS-1937-06-18/38
     label: "TT Special, 18 June 1937: the same advert with the Senior winners filled in"
-  - url: /read/TMS/TMS-1847-07-17/35
-    label: "Manx Sun, 17 July 1847: page 8 with a cut-out engraving of a procession laid over it"
   - url: /read/TMS/TMS-1853-06-18/14
     label: "Manx Sun, 18 June 1853: page 6, Harrison's Kitchener upside down"
   - url: /read/TMS/TMS-1853-06-18/22
@@ -173,10 +171,6 @@ During the Boer War the *Herald* went further. A weekly paper could not keep up 
 ![Notice to subscribers](section:MNH/MNH-1899-11-08/0007/block/R00133-B000?highlight="subscribers+can+have+a+free" "Subscribers could collect the latest telegrams from the Herald Office every evening.")
 
 The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.30. Subscribers didn't have it delivered: they called at the Herald Office in Ridgeway Street for their free copy.
-
-Not everything laid on a page was news. On one copy of page 8 of the [*Manx Sun* for 17 July 1847](/read/TMS/TMS-1847-07-17/35), someone laid a large engraving across the page, sideways. It shows a procession: men in robes and turbans, an ox, sheaves of corn and garlands. At first glance it looks as if it was drawn on the newspaper. Look closely and it was printed on a separate sheet and cut out round the figures, so the paper's own type shows in the gaps. We don't know where it came from:
-
-![A page of adverts from the Manx Sun with a large cut-out engraving of a procession of robed and turbaned men and an ox laid over it sideways](manx-sun-1847-procession.jpg "Manx Sun, 17 July 1847, page 8: the second copy, with a cut-out engraving laid over it. Manx National Heritage.")
 
 ## Notes to the printer
 
