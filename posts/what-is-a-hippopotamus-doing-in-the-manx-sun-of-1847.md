@@ -1,6 +1,6 @@
 ---
 title: "What is a hippopotamus doing in the Manx Sun of 1847?"
-date: 2026-12-19
+date: 2027-01-01
 summary: "One copy of a page of the Manx Sun has a crowd of strangers laid across it: robed travellers, a camel, an ostrich and a hippopotamus. They seem to have come from a London print made four years later."
 tags: ["Manx Sun", "Great Exhibition", "Illustrated London News", "engravings", "1840s", "1850s"]
 sources:
