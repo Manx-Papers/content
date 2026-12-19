@@ -187,7 +187,7 @@ During the Boer War the *Herald* went further. A weekly paper could not keep up 
 
 The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.30. Subscribers didn't have it delivered: they called at the Herald Office in Ridgeway Street for their free copy.
 
-A year later the *Herald* did the same for news closer to home. When the directors of Dumbell's Bank went on trial in November 1900, it brought out a numbered "Special Edition" every weekday at a halfpenny: ten of them between [Wednesday 7 November](/read/MNH/MNH-1900-11-07/1) and [Saturday 17 November](/read/MNH/MNH-1900-11-17/1). No. 6, dated [Wednesday 14 November](/read/MNH/MNH-1900-11-14/1), was a "Supplement" given free with the weekly paper, and No. 7 came out [the same day](/read/MNH/MNH-1900-11-14/5).
+A year later the *Herald* did the same for news closer to home. When officials of the failed Dumbell's Bank went on trial in November 1900, it brought out numbered "Special Editions" at a halfpenny: ten of them between [Wednesday 7 November](/read/MNH/MNH-1900-11-07/1) and [Saturday 17 November](/read/MNH/MNH-1900-11-17/1). No. 6, dated [Wednesday 14 November](/read/MNH/MNH-1900-11-14/1), was a "Supplement" given free with the weekly paper, and No. 7 came out [the same day](/read/MNH/MNH-1900-11-14/5).
 
 ![The tops of the front pages of ten Special Editions of the Mona's Herald, numbered 1 to 10, each headed The Great Bank Trial](bank-trial-specials.jpg "Mona's Herald, Special Editions Nos. 1 to 10, 7 to 17 November 1900. Manx National Heritage.")
 
