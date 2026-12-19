@@ -86,7 +86,7 @@ None of those three is in the paper of 17 September. No. 2 Woodside Terrace turn
 
 Marks like these are common. Where a clean copy was just as good, we showed that one.
 
-Newspaper reports when the iMuseum newspaper archive first went online, in 2013, said the papers were digitised from both the paper copies and microfilm. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
+We understand the archive was digitised from both the paper copies and microfilm. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
 
 Where both scans were of the same sheet, we kept the better one. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
 
