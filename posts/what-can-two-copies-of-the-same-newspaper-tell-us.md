@@ -2,7 +2,7 @@
 title: "What can two copies of the same newspaper tell us?"
 date: 2026-12-19
 summary: "Many pages in the Manx newspaper archive were scanned twice. Comparing the copies turned up late editions, stop-press news, handwritten notes to the printer, and misprints and small differences within the same print run."
-tags: ["newspapers", "printing", "editions", "Manx Sun", "Mona's Herald", "TT Special", "Isle of Man Times", "Rising Sun"]
+tags: ["newspapers", "printing", "editions", "Manx Sun", "Mona's Herald", "TT Special", "Isle of Man Times"]
 sources:
   - url: /items/TTS/TTS-1949-09-15/0011/record/336
     label: "TT Special, 15 September 1949: Senior result and empty Stop Press (page 11)"
@@ -42,8 +42,6 @@ sources:
     label: "Manx Sun, 24 December 1842: Traveller's Faith, with a handwritten note"
   - url: /items/TMS/TMS-1842-12-31/0005/record/35
     label: "Manx Sun, 31 December 1842: Traveller's Faith"
-  - url: /read/TRS/TRS-1822-04-20/13
-    label: "Rising Sun, 20 April 1822: page with a handwritten note"
   - url: /read/TTS/TTS-1937-06-18/16
     label: "TT Special, 18 June 1937: Dunlop advert with the Senior places left blank (page 16)"
   - url: /read/TTS/TTS-1937-06-18/38
@@ -234,15 +232,6 @@ JUST PUBLISHED. TRAVELLER'S FAITH. DR. BUCK REVIEWED.
 The next week's paper printed exactly that, dated 31 December:
 
 ![Traveller's Faith](section:TMS/TMS-1842-12-31/0005/block/R00035-B000?highlight="Sold+by+the+Booksellers" "The advert as printed on 31 December 1842.")
-
-Not every note was for the printer. Laid on a page of the [*Rising Sun* of 20 April 1822](/read/TRS/TRS-1822-04-20/13) is a handwritten summary of an argument about the Island's laws:
-
-![A handwritten note on a sheet laid over the newspaper page](rising-sun-note-1822.jpg "A handwritten note laid on a page of the Rising Sun of 20 April 1822. Manx National Heritage.")
-The note reads:
-
-> Acts of British Parliament don't apply to Isle of Man. Mr Brougham's attempt to demand information for purpose of including Isle of Man in an Education Bill, & Bishop's instructions clergy to refuse. Letters in "Rising Sun" April 13 & 20, 1822. But subsequently the House of Keys petitioned the House of Commons to include the Island in the Bill. May 25th, 1822.
-
-We don't know who wrote it or when, but someone was keeping track of a story across several issues, and left the note with the paper.
 
 ## Misprints
 
