@@ -124,7 +124,7 @@ The magistrate was not impressed by the explanation. He described the alleged jo
 
 The affair had attracted sufficient interest for the *Liverpool Daily Courier* to publish photographs of the three principal figures. [The Ramsey Courier reproduced them](/items/RYC/RYC-1924-02-01/0007/record/145) a week later.
 
-![Meet me at Adelphi](section:RYC/RYC-1924-02-01/0007/block/R00159-B000)
+![Meet me at Adelphi](section:RYC/RYC-1924-02-01/0007/block/R00159-B000 "Left to right: the Rev. Walter James Karran, Alice Mary Winstone and Denton Thompson, Bishop of Sodor and Man.")
 
 ## A clerical error
 
@@ -140,4 +140,7 @@ There was, however, at least one Manxman who got a laugh out of the whole busine
 
 He won first prize.
 
-![A clerical error](section:RYC/RYC-1924-02-08/0002/block/R00141-B000 "The costume that won the gentlemen's competition.")
+![A clerical error](section:RYC/RYC-1924-02-08/0002/block/R00036-B001?highlight=%22Glerical+Error%22)
+::: text
+Attired in clerical garb, complete with a telegram, and wearing a card inscribed, “A Clerical Error,” Mr J. Cowin made a great hit on Wednesday night at St. Olave’s Schoolroom, on the occasion of the fancy dress dance and whist drive. This clever impersonation of the Rev. Walter
+:::
