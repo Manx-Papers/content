@@ -1,0 +1,165 @@
+---
+title: "What can two copies of the same newspaper tell us?"
+date: 2027-01-09
+summary: "Many pages in the Manx newspaper archive were photographed twice. Comparing the copies turned up late editions, stop-press news, handwritten notes to the printer and a picture printed upside down."
+tags: ["newspapers", "printing", "editions", "Manx Sun", "Mona's Herald", "TT Special", "Isle of Man Times", "Rising Sun"]
+sources:
+  - url: /items/TTS/TTS-1949-09-15/0011/record/336
+    label: "TT Special, 15 September 1949: Senior result and empty Stop Press (page 11)"
+  - url: /items/TTS/TTS-1949-09-15/0031/record/51
+    label: "TT Special, 15 September 1949: full Senior result (page 11, later printing)"
+  - url: /items/TMS/TMS-1903-07-18/0008/record/517
+    label: "Manx Sun, 18 July 1903: Market Edition"
+  - url: /items/TMS/TMS-1903-07-18/0017/record/489
+    label: "Manx Sun, 18 July 1903: The Sun Market Edition on Saturday morning"
+  - url: /items/TMS/TMS-1854-10-07/0009/record/297
+    label: "Manx Sun, 7 October 1854: Supplement to the Manx Sun, Capture of Sebastopol"
+  - url: /items/MNH/MNH-1875-01-21/0013/record/380
+    label: "Mona's Herald (filed under 21 January 1875): Second Edition, Khartoum captured"
+  - url: /items/MNH/MNH-1899-11-08/0007/record/133
+    label: "Mona's Herald, 8 November 1899: Latest War Telegrams, notice to subscribers"
+  - url: /items/TMS/TMS-1842-12-03/0007/record/159
+    label: "Manx Sun, 3 December 1842: North Abbey Cottage"
+  - url: /items/TMS/TMS-1842-12-10/0023/record/368
+    label: "Manx Sun, 10 December 1842: North Abbey Cottage"
+  - url: /items/TMS/TMS-1842-12-24/0013/record/181
+    label: "Manx Sun, 24 December 1842: Traveller's Faith, with a handwritten note"
+  - url: /items/TMS/TMS-1842-12-31/0005/record/35
+    label: "Manx Sun, 31 December 1842: Traveller's Faith"
+  - url: /read/TRS/TRS-1822-04-20/13
+    label: "Rising Sun, 20 April 1822: page with a handwritten note"
+  - url: /read/TMS/TMS-1853-06-18/14
+    label: "Manx Sun, 18 June 1853: page 6, Harrison's Kitchener upside down"
+  - url: /read/TMS/TMS-1853-06-18/22
+    label: "Manx Sun, 18 June 1853: page 6, Harrison's Kitchener the right way up"
+  - url: /read/IMT/IMT-1889-08-03/14
+    label: "Isle of Man Times, 3 August 1889: Rushen Abbey hotel advert"
+  - url: /read/MNH/MNH-1866-12-01/2
+    label: "Mona's Herald, 1 December 1866: page dated Wednesday"
+  - url: /read/MNH/MNH-1846-09-23/8
+    label: "Mona's Herald, filed under 23 September 1846: page dated 24 September"
+---
+
+When Manx National Heritage photographed the Island's old newspapers, many pages were photographed more than once. Sometimes a volume was filmed twice; sometimes the same paper survived in two bound sets. By the time the archive came to Manx Papers, there were many thousands of these second copies.
+
+Showing every page twice would make the archive harder to use, so this winter we set out to find the duplicates and show only the best copy. Most were simply the same page photographed again. But hundreds of pairs that looked identical to a computer turned out, when they were checked by eye, to be different in small and telling ways. They show how a newspaper office worked: the late news, the second printings, the notes to the printer and the occasional mistake.
+
+## Two versions of page 11
+
+On 15 September 1949 the *TT Special* reported the Senior race. The archive holds two copies of its [page 11](/read/TTS/TTS-1949-09-15/11). They have the same headline and the same lap-by-lap report, but they aren't the same page.
+
+In one copy the result lists only the first six riders, and underneath it is a heading with nothing below it at all:
+
+![Result and an empty Stop Press](section:TTS/TTS-1949-09-15/0011/block/R00336-B000?highlight="STOP+PRESS" "The first printing: six finishers, and space kept for late news that hadn't arrived yet.")
+
+That copy fills the rest of the column with a photograph of Don Crossley, the previous year's winner, who had retired on the last lap.
+
+![Don Crossley](section:TTS/TTS-1949-09-15/0011/block/R00337-B000)
+
+In the [other copy of page 11](/read/TTS/TTS-1949-09-15/31), the photograph and the empty Stop Press have gone. In their place the printers ran the full result, all 55 finishers, with the fastest lap and the club team prize:
+
+![The full result](section:TTS/TTS-1949-09-15/0031/block/R00051-B002?highlight="Club+Team+Prize" "The later printing: the complete result had come in.")
+
+There was no television coverage of the race and no radio commentary in print, yet the paper was updating itself as the results came in. The first copies went out with whatever was known when the presses started. As fuller news arrived, the page was changed and printing carried on.
+
+## A Saturday morning edition
+
+Weekly papers did the same. In the summer of 1903 the *Manx Sun* printed an ordinary Friday paper and a **Market Edition** on Saturday morning. The archive has both versions of page 8 for [18 July 1903](/read/TMS/TMS-1903-07-18/8). The Saturday one carries a new heading and a column of latest news:
+
+![Market Edition](section:TMS/TMS-1903-07-18/0008/block/R00517-B000 "The Saturday version of page 8 was relabelled for market day.")
+
+The Friday version of the [same page](/read/TMS/TMS-1903-07-18/17) has no such heading. Instead it advertises the edition to come:
+
+![The Sun Market Edition](section:TMS/TMS-1903-07-18/0017/block/R00489-B000?highlight="Market+Edition" "The Friday printing tells readers to look out for Saturday's.")
+::: text
+The "SUN." Market Edition On SATURDAY MORNING AT TEN O'CLOCK.
+:::
+
+## News pasted on top
+
+Older papers could not reset a page so quickly, so late news sometimes arrived as a separate printed slip.
+
+On Monday night, 2 October 1854, the *Manx Sun* office printed a single-sheet supplement. The Liverpool mail steamer had brought in papers with news of a victory in the Crimea, and much more besides. In one copy of the [7 October paper](/read/TMS/TMS-1854-10-07/9), that supplement was laid over the front page when it was photographed:
+
+![Supplement to the Manx Sun](section:TMS/TMS-1854-10-07/0009/block/R00297-B000?highlight="second+edition"+"fall+of+Sebastopol." "The supplement's news came from another paper's second edition, and it was wrong.")
+
+The supplement itself had come from another paper's late edition: the *Sun* was reprinting the second edition of the *Liverpool Albion*. And the big news was false. Records elsewhere show that Sebastopol did not fall in 1854; the siege lasted almost another year. The same issue's own [Latest Particulars](/items/TMS/TMS-1854-10-07/0009/record/298) already warned that the reports were "not yet stamped with the authority of Government".
+
+Thirty years later the *Mona's Herald* was still using slips. This one reads "Second Edition. Herald Office, Thursday Afternoon":
+
+![Second Edition: Khartoum captured](section:MNH/MNH-1875-01-21/0013/block/R00380-B000?highlight="Second+Edition." "A late-news slip from the Herald Office, laid over a page of a much older issue.")
+
+It reports that Khartoum had been captured on 26 January and General Gordon taken prisoner. Khartoum fell in January 1885, and the *Herald*'s regular issue [reported the fall](/items/MNH/MNH-1885-02-11/0008/record/144) on 11 February 1885. Yet the slip was photographed lying on a page of the paper for [21 January 1875](/read/MNH/MNH-1875-01-21/13), ten years earlier, and that is where it is filed today.
+
+During the Boer War the *Herald* went further. A weekly paper could not keep up with the war, so it published a free daily sheet:
+
+![Notice to subscribers](section:MNH/MNH-1899-11-08/0007/block/R00133-B000?highlight="subscribers+can+have+a+free" "Subscribers could collect the latest telegrams from the Herald Office every evening.")
+
+The "War Special" carried the telegrams received up to 6 p.m. and came out at 6.30. Subscribers didn't have it delivered: they called at the Herald Office in Ridgeway Street for their free copy.
+
+## Notes to the printer
+
+Some of the second copies seem to have been the newspaper office's own file copies, and the staff wrote on them.
+
+On 1 December 1842 John Kelly of Castletown wrote to the *Manx Sun* about his advert for North Abbey Cottage. His note survives, pinned or laid on a page of the 3 December paper, where the camera caught it:
+
+![A handwritten letter from John Kelly, dated Castletown, 1 December 1842, asking the paper to add a reference to John George Moore, advocate, Ramsey, to his advertisement for North Abbey Cottage](john-kelly-note.jpg "John Kelly's note to the Manx Sun, photographed on a page of the 3 December 1842 paper. Manx National Heritage.")
+
+"In the advertisement respecting the North Abbey Cottage," he wrote, "please insert a reference to John Geo Moore Advocate Ramsey." In the [3 December paper](/items/TMS/TMS-1842-12-03/0007/record/159), the advert sends readers only to Kelly. A week later, it had changed:
+
+![North Abbey Cottage](section:TMS/TMS-1842-12-10/0023/block/R00368-B000?highlight="Moore+Advocate." "The advert of 10 December 1842, with the change John Kelly asked for.")
+
+Later that month someone wrote a change straight onto a copy of an advert for a book, *Traveller's Faith*, adding where it could be bought and the price:
+
+![Traveller's Faith, with a handwritten note](section:TMS/TMS-1842-12-24/0013/block/R00181-B000 "A copy of the 24 December 1842 paper, marked up by hand.")
+::: text
+JUST PUBLISHED. TRAVELLER'S FAITH. DR. BUCK REVIEWED.
+[Handwritten:] Sold by the book-sellers in Douglas also in Castletown, Ramsey & Peel, price 1/6. Dec 31 1842.
+:::
+
+The next week's paper printed exactly that, dated 31 December:
+
+![Traveller's Faith](section:TMS/TMS-1842-12-31/0005/block/R00035-B000?highlight="Sold+by+the+Booksellers" "The advert as printed on 31 December 1842.")
+
+Not every note was for the printer. Pinned to a page of the [*Rising Sun* of 20 April 1822](/read/TRS/TRS-1822-04-20/13) is a reader's summary of a local argument:
+
+![A handwritten note on a sheet laid over the newspaper page](rising-sun-note-1822.jpg "A note dated 25 May 1822, laid on a page of the Rising Sun of 20 April 1822. Manx National Heritage.")
+The note reads:
+
+> Acts of British Parliament don't apply to Isle of Man. Mr Brougham's attempt to demand information for purpose of including Isle of Man in an Education Bill, & Bishop's instructions clergy to refuse. Letters in "Rising Sun" April 13 & 20, 1822. But subsequently the House of Keys petitioned the House of Commons to include the Island in the Bill. May 25th, 1822.
+
+Someone was keeping track of a story across several issues, and the paper's own copy was the obvious place to leave the note.
+
+Other copies carry pencil crosses. Where we could, we chose the cleaner copy to show.
+
+## Upside down
+
+Illustrations in Victorian papers were printed from engraved blocks, locked into the page alongside the type. It was easy to drop one in the wrong way round.
+
+In one copy of the *Manx Sun* for [18 June 1853](/read/TMS/TMS-1853-06-18/14), the picture of Harrison's Improved Patent Kitchener, a cast-iron kitchen range, is upside down. In the [other copy](/read/TMS/TMS-1853-06-18/22) it is the right way up:
+
+![Two copies of the same advert for Harrison's Patent Kitchener side by side: on the left the range is drawn upside down, on the right it is the right way up](kitchener-both-ways-up.jpg "Manx Sun, 18 June 1853, page 6: two copies of the same printing. Manx National Heritage.")
+
+Everything else on the page is identical, letter for letter. This isn't a new edition: it is the same print run, and someone in the printing office noticed the mistake after some sheets had gone through and turned the block round.
+
+The *Isle of Man Times* did the same with an engraving of the Rushen Abbey hotel on [3 August 1889](/read/IMT/IMT-1889-08-03/14):
+
+![Two copies of the Rushen Abbey hotel advert side by side: on the left the engraving of the hotel and grounds is upside down, on the right it is the right way up](rushen-abbey-both-ways-up.jpg "Isle of Man Times, 3 August 1889: the upside-down copy is hidden now; the corrected copy is on the site. Manx National Heritage.")
+
+Mistakes in the type could be caught too. In the *Mona's Herald* of 1 December 1866, the [copy on the site](/read/MNH/MNH-1866-12-01/2) gives the day as Wednesday. The other copy of the same page has the correct day. 1 December 1866 was a Saturday:
+
+![The running head of two copies of the same Mona's Herald page: the upper reads Wednesday, December 1, 1866; the lower reads Saturday, December 1, 1866](wednesday-or-saturday.jpg "Mona's Herald, 1 December 1866: the top of the same page in two copies. Manx National Heritage.")
+
+## Smaller differences
+
+Many pairs differ only in an advert or two: one advert missing, a line changed, a picture block swapped for a slightly different one. We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. If you know how Manx printers handled this, we'd like to hear from you.
+
+## Pages in the wrong place
+
+Comparing copies also showed pages filed under the wrong issue. Some were simply the previous week's paper bound into the wrong place. One page filed under the *Mona's Herald* of 23 September 1846 is [dated 24 September](/read/MNH/MNH-1846-09-23/8). The archive has no issue for that day. These pages now have a project of their own: moving each one back to the issue it belongs to.
+
+## What two copies can tell us
+
+So what can two copies of the same newspaper tell us? A good deal more than one. A single copy shows the paper as one reader saw it. Two copies show the paper changing during a single day: news added as it came in, adverts amended at the customer's request, and mistakes caught partway through the run.
+
+Where two copies differ like this, both stay on Manx Papers. The reader page notes the other copy, so you can compare them for yourself.
