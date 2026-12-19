@@ -60,8 +60,6 @@ sources:
     label: "Mona's Herald, 21 June 1876: page 4, with the Cordaroy sale notice"
   - url: /read/MNH/MNH-1876-06-21/4
     label: "Mona's Herald, 21 June 1876: page 4 (second copy), with F. Falkner's adverts instead"
-  - url: /read/MNH/MNH-1846-09-23/8
-    label: "Mona's Herald, filed under 23 September 1846: Third Edition dated 24 September"
 ---
 
 When the Island's old newspapers were digitised, many pages were scanned more than once. The newspaper archive on Manx National Heritage's [iMuseum](https://www.imuseum.im/) includes many thousands of these second copies. To cut down the effort of trawling through search results, we set out to find them and show only the best copy.
@@ -259,10 +257,6 @@ Sometimes a few lines are simply in one copy and not the other. On page 4 of the
 ![The same column of small adverts in two copies of the Mona's Herald. On the left, a notice of an auction of grocery stock, crossed out in pencil, above Wanted adverts; on the right, no auction notice, but three short adverts from F. Falkner of Duke Street in its place](falkner-adverts-both.jpg "Mona's Herald, 21 June 1876, page 4: the same column in two copies. Manx National Heritage.")
 
 We don't know why in every case. An advert may have arrived after printing began, or an advertiser may have paid for only part of the run. How Manx printers handled this is still an open question.
-
-## Pages in the wrong place
-
-Comparing copies also showed pages filed under the wrong issue. Some were simply another week's paper bound into the wrong place. Others are harder to place. One page filed under the *Mona's Herald* of 23 September 1846 is headed "Third Edition" and [dated Thursday 24 September](/read/MNH/MNH-1846-09-23/8), the day after. The archive has no issue for that day, so it may be a late edition rather than a stray page.
 
 ## What two copies can tell us
 
