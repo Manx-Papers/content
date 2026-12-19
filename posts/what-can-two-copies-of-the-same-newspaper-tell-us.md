@@ -1,7 +1,7 @@
 ---
 title: "What can two copies of the same newspaper tell us?"
 date: 2026-12-19
-summary: "Many pages in the Manx newspaper archive were scanned twice. Comparing the copies turned up late editions, stop-press news, handwritten notes to the printer and misprints that were promptly corrected."
+summary: "Many pages in the Manx newspaper archive were scanned twice. Comparing the copies turned up late editions, stop-press news, handwritten notes to the printer, and misprints and small differences within the same print run."
 tags: ["newspapers", "printing", "editions", "Manx Sun", "Mona's Herald", "TT Special", "Isle of Man Times", "Rising Sun"]
 sources:
   - url: /items/TTS/TTS-1949-09-15/0011/record/336
