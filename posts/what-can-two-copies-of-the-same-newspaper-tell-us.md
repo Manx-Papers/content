@@ -240,7 +240,7 @@ Photographs could go wrong as well. By 1910 a newspaper photograph was printed f
 
 ![Two copies of the same newspaper portrait of an elderly bearded man side by side. On the left, fine white cracks run across the picture; on the right there are no cracks, but the right-hand edge of the picture is ragged, with a folded corner, and part of the background is missing](ward-portrait-both.jpg "Peel City Guardian, 8 October 1910, page 6: the copy on the site (left) and the second copy (right). Manx National Heritage.")
 
-In [the copy on the site](/read/PCG/PCG-1910-10-08/6), fine white lines run across the portrait, like creases. In the other copy the creases have gone, but the right-hand edge is ragged, the bottom corner has a dark strip like a turned-over flap, and part of the background is missing. The rule round the picture printed in full, so the paper wasn't folded in the press. It looks as if the block itself was made from a photograph with its edge folded over. The two copies seem to come from two different blocks, and we don't know why the paper changed them.
+In [the copy on the site](/read/PCG/PCG-1910-10-08/6), fine white lines run across the portrait, like creases. In the other copy the creases have gone, but the right-hand edge is ragged, the bottom corner has a dark strip like a turned-over flap, and part of the background is missing. The rule round the picture printed in full, so the paper wasn't folded in the press. It looks as if the block itself was made from a photograph with its edge folded over. The two copies seem to come from two different blocks. That could mean the page was printed on two presses, each with its own block, or that the block was changed partway through the run.
 
 ## Smaller differences
 
