@@ -1,6 +1,6 @@
 ---
 title: "Why did a Manx clergyman impersonate the prime minister?"
-date: 2027-01-01
+date: 2026-12-28
 summary: "A bogus telegram sent from Liverpool in 1923 lured the Bishop of Sodor and Man away from the Island, interrupted a controversial bill and cost the first president of Douglas Rotary his position. Was it really just a practical joke?"
 tags: ["Douglas", "1920s", "church history", "Rotary", "Tynwald", "crime", "Archibald Knox"]
 sources:
