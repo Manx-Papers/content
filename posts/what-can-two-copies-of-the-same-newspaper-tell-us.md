@@ -58,15 +58,25 @@ The same hand turns up across the papers and the years:
 
 ![Five newspaper mastheads, each with Museum pencilled above it, some with a tick beneath](museum-notes.jpg "Left to right, top to bottom: Mona's Herald, 6 January 1926; Isle of Man Times, 5 January 1929; Mona's Herald, 2 January 1929; Isle of Man Examiner, 4 January 1935; Mona's Herald, 4 January 1938. Manx National Heritage.")
 
-Many copies also have pencil crosses through articles and adverts. A cross doesn't pick something out: it strikes it off, the way you might work down a column of houses to let and rule out the ones that won't do. Someone worked down this page of the [*Mona's Herald* for 3 September 1873](/read/MNH/MNH-1873-09-03/8), which is still on the site, crossing out a shop, a mansion and two legal notices, and circling or striking through dates on others:
+Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer.
 
-![Two columns of adverts for houses to let and legal notices, several struck through with large pencil crosses, and dates circled or crossed out](crossed-out-1873.jpg "Mona's Herald, 3 September 1873, page 4: adverts crossed out in pencil. Manx National Heritage.")
-
-We can't tell whether it was a reader ruling things out or someone in the office marking adverts that had run their course. Either way, the paper was being used as a working paper, not kept as a historic object. Marks like these are common, and where a clean copy was just as good, we showed that one.
-
-Other copies look as if they came from the newspaper offices. They hold notes from advertisers asking for a change in the next issue, which only the printer's own file would keep. Perhaps, when a paper closed, its file copies went to the museum too. The museum would then have had two sets of the same paper: one read by the public, and one kept by the printer. At least one copy says so itself. The second copy of the *Mona's Herald* for 1 December 1866 is marked across the top in ink:
+Some copies say so themselves. The second copy of the *Mona's Herald* for 1 December 1866 is marked across the top in ink:
 
 ![The top of the front page of the Mona's Herald, with "File Paper" handwritten and underlined above the masthead](file-paper.jpg "Mona's Herald, 1 December 1866: the second copy of the front page, marked 'File Paper'. This copy isn't on the site at the moment. Manx National Heritage.")
+
+The second copy of the [*Herald* for 3 September 1873](/read/MNH/MNH-1873-09-03/5) is marked simply "File":
+
+![The top of the front page of the Mona's Herald, with "File" handwritten and underlined above the masthead](file-1873.jpg "Mona's Herald, 3 September 1873: the front page of the second copy, marked 'File'. Manx National Heritage.")
+
+The file copies also explain the pencil crosses that turn up on so many pages. A cross doesn't pick something out: it strikes it off. On [page 4 of that 1873 file copy](/read/MNH/MNH-1873-09-03/8), someone crossed out a shop to let, a mansion, a house for sale and two notices about the estates of people who had died, and struck through or circled some dates. A reader hunting for a house wouldn't strike out legal notices too.
+
+So we checked the [next week's paper](/read/MNH/MNH-1873-09-10/8). The adverts crossed out on 3 September have gone; the ones left alone are still there. The struck-out date on the farm at Smeal has gone too. And the second copy of 10 September, the same kind of working copy though it isn't labelled, has new crosses of its own, through apartments in Peel, the farm at Smeal and No. 2 Woodside Terrace:
+
+![The advert column of the Mona's Herald in two successive weeks. On the left, 3 September 1873, with several adverts crossed out in pencil; on the right, 10 September 1873, where those adverts are missing and three others are now crossed out](two-weeks-1873.jpg "Mona's Herald, page 4: the copy marked 'File' of 3 September 1873 (left) and the second copy of 10 September 1873 (right). Manx National Heritage.")
+
+None of those three is in the paper of 17 September. No. 2 Woodside Terrace turns up instead in an [auction notice](/items/MNH/MNH-1873-09-17/0002/record/31), selling a tenant defaulter's furniture. The crosses weren't a reader ruling things out. They were the office marking which adverts had run their course and should be left out of the next issue.
+
+Marks like these are common. Where a clean copy was just as good, we showed that one.
 
 Reports at the time said the digitising worked from both paper copies and microfiche. That could give two scans of the same page as well. When we compared the pairs, some were plainly the same sheet scanned twice, with only the contrast or the framing different. Others were plainly two different sheets, each with its own creases, pencil marks and smudges of ink.
 
