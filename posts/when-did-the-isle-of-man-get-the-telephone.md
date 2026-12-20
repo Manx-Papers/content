@@ -42,6 +42,14 @@ sources:
     label: "Isle of Man Times, 25 February 1933: Hello! Service in the Island"
   - url: /items/IME/IME-1937-02-19/0011/record/122
     label: "Isle of Man Examiner, 19 February 1937: The Island Becomes Telephone-Minded"
+  - url: /items/IMT/IMT-1940-05-25/0011/record/267
+    label: "Isle of Man Times, 25 May 1940: Death of Ex-Councillor Gilmore"
+  - url: /items/IMT/IMT-1939-01-07/0009/record/79
+    label: "Isle of Man Times, 7 January 1939: Hello! Is That Tokio?"
+  - url: /items/RYC/RYC-1939-01-20/0012/record/173
+    label: "Ramsey Courier, 20 January 1939: Ramsey’s New Telephone System"
+  - url: /items/IME/IME-1939-03-24/0001/record/161
+    label: "Isle of Man Examiner, 24 March 1939: Masked Telephone Operators"
 ---
 On a Saturday afternoon in 1877, someone at one end of a wire between Douglas and Ramsey began singing *Rocked in the Cradle of the Deep*. At the other end, someone was listening. The following morning a clerk enquired about the weather, and the answer came back: beautiful.
 
@@ -60,6 +68,11 @@ The newspaper was already imagining how useful the invention could be in mines, 
 ## The man who connected Douglas
 
 It was another electrical engineer, George Gilmour, who turned the telephone into a commercial service. His story was told at length in [the Manx Sun in November 1892](/items/TMS/TMS-1892-11-12/0004/record/73).
+
+![George Gilmore](section:IMT/IMT-1940-05-25/0011/block/R00267-B000 "George Gilmour (also spelt Gilmore), the pioneer of the Manx public telephone exchange. This portrait accompanied his obituary in 1940.")
+::: description
+A head-and-shoulders portrait of the elderly telephone pioneer, wearing a suit and tie.
+:::
 
 Born on the Island, Gilmour had worked in telegraphy, on English railways and in the pioneering days of electric lighting. Ill health brought him back to the Isle of Man for a rest. A two-month leave became a much more permanent arrangement, and he eventually set up in business in Athol Street.
 
@@ -159,7 +172,26 @@ A three-minute call from the Sulby kiosk to Ramsey cost twopence. To Liverpool i
 
 Curiously, while the rural exchanges were being automated, [the new Douglas exchange planned for 1933](/items/IMT/IMT-1933-02-25/0007/record/82) was still being equipped with the latest manual switchboards. Kirk Michael had gained an automatic exchange in 1932, and even the Calf of Man had been linked to the telephone network by submarine cable.
 
+![The Douglas telephone operators](section:IMT/IMT-1939-01-07/0009/block/R00079-B000)
+::: description
+Women wearing headsets sit in a row at the manual switchboard in the Douglas telephone exchange.
+:::
+
 By September 1932 the Island had 2,151 telephone instruments, compared with 919 twenty years earlier. [The Examiner reported in 1937](/items/IME/IME-1937-02-19/0011/record/122) that demand from new housing estates was driving further expansion. Meanwhile, electrical interference from the Manx Electric Railway had been causing problems on calls between Douglas and Ramsey, which a new cable was expected to remedy.
+
+In January 1939, [Ramsey celebrated the opening of its automatic exchange](/items/RYC/RYC-1939-01-20/0012/record/173), with the Lieutenant Governor making the inaugural call to the Lord Mayor of Liverpool.
+
+![Ramsey’s new telephone system](section:RYC/RYC-1939-01-20/0012/block/R00173-B000)
+::: description
+A montage showing the old manual switchboard at the top, officials and the Lieutenant Governor making the inaugural call in the middle, and the new exchange building at the bottom.
+:::
+
+By March 1939, [Douglas operators were practising how to continue answering calls in gas masks](/items/IME/IME-1939-03-24/0001/record/161) equipped with microphones and earphones, in preparation for possible air raids.
+
+![Telephone operators in gas masks](section:IME/IME-1939-03-24/0001/block/R00161-B000)
+::: description
+Operators wearing gas masks sit at the Douglas telephone switchboard during an air-raid precautions demonstration.
+:::
 
 ## So when did we get the telephone?
 
