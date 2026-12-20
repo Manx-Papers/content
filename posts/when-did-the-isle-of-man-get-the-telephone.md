@@ -2,7 +2,7 @@
 title: "When did the Isle of Man get the telephone – and who could you ring?"
 date: 2027-01-01
 summary: "From a home-made telephone and a dozen Douglas subscribers to public call boxes, two-digit numbers and the first call across the Irish Sea."
-tags: [telecommunications, telephones, Douglas, Ramsey, Peel, Sulby, Victorian era, technology]
+tags: ["telecommunications", "telephones", "Douglas", "Ramsey", "Peel", "Sulby", "Victorian era", "technology"]
 sources:
   - url: /items/MNH/MNH-1877-10-03/0005/record/48
     label: "Mona's Herald, 3 October 1877: Interesting Experiments with the Telephone in the Isle of Man"
@@ -12,7 +12,7 @@ sources:
     label: "Isle of Man Times, 7 November 1891: The Telephone Exchange"
   - url: /items/IMT/IMT-1893-08-19/0004/record/836
     label: "Isle of Man Times, 19 August 1893: National Telephone Company, Douglas Exchange"
-  - url: /items/IMT/IMT-1897-12-25/0018/record/817
+  - url: /items/IMT/IMT-1897-12-25/0008/record/714
     label: "Isle of Man Times, 25 December 1897: Telephones in Douglas"
   - url: /items/IMT/IMT-1897-04-03/0005/record/550
     label: "Isle of Man Times, 3 April 1897: Telephonic Communication with the Mainland"
@@ -89,9 +89,9 @@ The same newspaper claimed that local subscription rates were little more than h
 
 By Christmas 1897, Douglas was being held up in the Daily Mail as an example of how a telephone service ought to be run. A correspondent reported a £5 telephone subscription and 315 exchange wires in a town he reckoned had a population of 19,000. That was around seventeen wires for every thousand inhabitants, compared with three or four in some British towns.
 
-Five pounds a year worked out at roughly two shillings a week. The [Manx newspaper reproducing the letter](/items/IMT/IMT-1897-12-25/0018/record/817) pointed out that the population was actually larger and that some subscribers paid more, depending on their distance from the exchange. It nevertheless thought Douglas enjoyed a better service than London.
+Five pounds a year worked out at roughly two shillings a week. The [Manx newspaper reproducing the letter](/items/IMT/IMT-1897-12-25/0008/record/714) pointed out that the population was actually larger and that some subscribers paid more, depending on their distance from the exchange. It nevertheless thought Douglas enjoyed a better service than London.
 
-![Douglas as an example to England](section:IMT/IMT-1897-12-25/0018/block/R00817-B000?highlight="315+exchange+wires")
+![Douglas as an example to England](section:IMT/IMT-1897-12-25/0008/block/R00714-B000?highlight="315+exchange+wires")
 
 ## Connecting the rest of the Island
 
