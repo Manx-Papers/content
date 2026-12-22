@@ -1,6 +1,6 @@
 ---
 title: "When did the Isle of Man get the telephone – and who could you ring?"
-date: 2027-01-01
+date: 2026-12-23
 summary: "From a home-made telephone and a dozen Douglas subscribers to public call boxes, two-digit numbers and the first call across the Irish Sea."
 tags: ["telecommunications", "telephones", "Douglas", "Ramsey", "Peel", "Sulby", "Victorian era", "technology"]
 sources:
