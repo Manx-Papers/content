@@ -4,8 +4,6 @@ date: 2026-12-25
 summary: "From a candlelit tree in Atholl Street to crowds queuing in Peel and Kirk Michael, the Manx newspapers reveal how a royal Christmas fashion became a remarkable way of raising money for local good causes."
 tags: ["Christmas","Christmas trees","Douglas","Peel","Kirk Michael","Port Erin","Onchan","charity","Victorian era"]
 sources:
-  - url: /items/MNB/MNB-1839-12-21/0004/record/64
-    label: "Manx Liberal, 21 December 1839: A Song for Christmas"
   - url: /items/IMT/IMT-1848-01-01/0001/record/18
     label: "Isle of Man Times, 1 January 1848: Christmas festivities at Windsor"
   - url: /items/TMS/TMS-1853-12-24/0021/record/446
@@ -16,6 +14,10 @@ sources:
     label: "Isle of Man Weekly Advertising Circular, 21 December 1854: Fancy sale and Christmas tree"
   - url: /items/TMS/TMS-1854-12-30/0020/record/120
     label: "Manx Sun, 30 December 1854: St Thomas' Industrial School for Girls"
+  - url: /items/IMT/IMT-1867-04-06/0004/record/176
+    label: "Isle of Man Times, 6 April 1867: Death of Alexander Spittall"
+  - url: /items/MNH/MNH-1854-08-09/0002/record/96
+    label: "Mona's Herald, 9 August 1854: Norway Timber"
   - url: /items/TMS/TMS-1863-04-25/0013/record/497
     label: "Manx Sun, 25 April 1863: Bedding plants"
   - url: /items/MNB/MNB-1847-04-10/0007/record/209
@@ -32,10 +34,12 @@ sources:
     label: "Manx Sun, 15 December 1860: Christmas Trees"
   - url: /items/MNH/MNH-1864-01-13/0007/record/190
     label: "Mona's Herald, 13 January 1864: Christmas Tree at Kirk Michael"
-  - url: /items/IME/IME-1895-12-28/0007/record/140
-    label: "Isle of Man Examiner, 28 December 1895: A Big Christmas Tree"
-  - url: /items/IME/IME-1895-12-28/0007/record/218
-    label: "Isle of Man Examiner, 28 December 1895: Illustration of a giant Christmas tree"
+  - url: /items/IMT/IMT-1886-12-11/0004/record/108
+    label: "Isle of Man Times, 11 December 1886: St Andrew's Presbyterian Church, the Sale of Work"
+  - url: /items/IME/IME-1910-12-03/0007/record/201
+    label: "Isle of Man Examiner, 3 December 1910: Kirk Braddan Christmas Fair"
+  - url: /items/IME/IME-1926-01-22/0004/record/34
+    label: "Isle of Man Examiner, 22 January 1926: Our Children's Corner"
   - url: /items/IME/IME-1934-12-14/0003/record/22
     label: "Isle of Man Examiner, 14 December 1934: St Catherine's Christmas Tree"
   - url: /items/IME/IME-1934-12-14/0003/record/20
@@ -55,9 +59,9 @@ That is exactly what happened in the Isle of Man in the early days of a traditio
 
 Prince Albert is often credited with introducing the Christmas tree to Britain. In fact, according to the Royal Collection Trust and English Heritage, Queen Charlotte, the German-born wife of George III, had a decorated yew tree at a children's Christmas party at the Queen's Lodge, Windsor, in 1800. Victoria and Albert helped make the custom fashionable, particularly after the famous illustration of the royal family gathered around their tree appeared in the Illustrated London News in December 1848.
 
-The first mention of a Christmas tree I can find in the Manx newspaper archive comes from [a poem published in the Manx Liberal on 21 December 1839](/items/MNB/MNB-1839-12-21/0004/record/64), before Victoria and Albert were even married. But read a little further and the tree in question turns out to be the holly tree, from which the poet wishes to take a festive branch. It is not evidence of a decorated tree in a Manx home.
+[The Christmas Tree at Windsor Castle, drawn by J. L. Williams, Illustrated London News, December 1848](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Christmas_Tree.png) (public domain, Wikimedia Commons).
 
-By New Year's Day 1848, however, [the Isle of Man Times was reporting on the royal Christmas festivities at Windsor](/items/IMT/IMT-1848-01-01/0001/record/18). Five imitation fir trees, each between seven and eight feet tall, stood in the Green Drawing Room. Their leaves were frosted to resemble snow, their branches hung with gifts, and each tree was illuminated by upwards of eighty wax lights. The Manx public could read about these trees almost a year before that famous illustration appeared.
+By New Year's Day 1848, [the Isle of Man Times was reporting on the royal Christmas festivities at Windsor](/items/IMT/IMT-1848-01-01/0001/record/18). Five imitation fir trees, each between seven and eight feet tall, stood in the Green Drawing Room. Their leaves were frosted to resemble snow, their branches hung with gifts, and each tree was illuminated by upwards of eighty wax lights. The Manx public could read about these trees almost a year before that famous illustration appeared.
 
 ## A tree in Atholl Street
 
@@ -76,38 +80,49 @@ Douglas, December 24, 1853.
 
 The objects on the branches were not presents for the organisers' own children, but goods to be sold for charity. The newspaper likened it to a bazaar in miniature, and reported that the large number of visitors had helped raise a substantial sum for the Juvenile Church Missionary Association. It also explained how the fashion had spread in Britain, attributing its popularity to the Queen and her consort.
 
-![The Christmas tree exhibition in Douglas](section:TMS/TMS-1853-12-31/0026/block/R00185-B002?highlight=bazaar+miniature "The report of the event and an explanation of the new custom.")
+![The Christmas tree exhibition in Douglas](section:TMS/TMS-1853-12-31/0026/block/R00185-B002?highlight=%22Christmas+Tree%22 "The report of the event and an explanation of the new custom.")
 
-The following year, the same Mr Spittall, now identified as Alexander Spittall of Lauriston, [donated another tree](/items/TMS/TMS-1854-12-30/0020/record/120), this time for St Thomas' Industrial School for Girls. The school had deposited about £400 towards the purchase of land in Holmes' bank, which had failed. The Christmas tree sale was intended to replenish its depleted funds.
+The following year, the same Mr Spittall, now identified as Alexander Spittall of Laureston, [donated another tree](/items/TMS/TMS-1854-12-30/0020/record/120), this time for St Thomas' Industrial School for Girls. The school had deposited about £400 towards the purchase of land in Holmes' bank, which had failed. The Christmas tree sale was intended to replenish its depleted funds.
 
 At the schoolroom in Chester Street, the tree was lit with wax candles and coloured lamps lent by Mr Heron of the Castle Mona Hotel. The branches were laden with articles for sale, and the room had been decorated with evergreens. Despite stormy weather, the event was well attended and the proceeds exceeded expectations. Admission had been advertised at sixpence for adults and threepence for children in the [Weekly Advertising Circular](/items/WAC/WAC-1854-12-21/0003/record/48).
 
-Spittall ran a [nursery in Onchan](/items/TMS/TMS-1863-04-25/0013/record/497), which may explain his ready supply of trees. As a little aside, his [eldest son James](/items/MNB/MNB-1847-04-10/0007/record/209) was a [director of the Great Laxey and Bradda mining companies](/items/MNH/MNH-1866-04-04/0004/record/122), and the latter had a [Spittall's Shaft](/items/MNH/MNH-1866-10-13/0003/record/45). The Great Laxey Mine also featured in our [recent story about the Island's first telephones](/blog/when-did-the-isle-of-man-get-the-telephone).
+Alexander Spittall was a [timber merchant](/items/MNH/MNH-1854-08-09/0002/record/96) and a [member of the House of Keys](/items/IMT/IMT-1867-04-06/0004/record/176). He also ran a [nursery in Onchan](/items/TMS/TMS-1863-04-25/0013/record/497), which may explain his ready supply of Christmas trees.
 
-## The first Christmas tree in Peel
+As an aside, his [eldest son James](/items/MNB/MNB-1847-04-10/0007/record/209) was a [director of the Great Laxey and Bradda mining companies](/items/MNH/MNH-1866-04-04/0004/record/122). The latter had a [Spittall's Shaft](/items/MNH/MNH-1866-10-13/0003/record/45), and the former featured in our [recent story about the Island's first telephones](/blog/when-did-the-isle-of-man-get-the-telephone).
+
+## Peel's first Christmas tree exhibition
 
 On New Year's Eve 1855, the people of Peel had the opportunity to see something quite new. A Christmas tree, donated by Mr Threlfall, had been set up in the National School Room as part of a tea party.
 
-[Mona's Herald reported](/items/MNH/MNH-1856-01-09/0015/record/500) that this was the first Christmas tree publicly exhibited in Peel. The novelty drew so many people that there was not enough room for everyone. The articles on the tree and the proceeds of the tea party raised £26 for charity, a sum the newspaper considered particularly handsome for a town of Peel's size.
+[Mona's Herald reported](/items/MNH/MNH-1856-01-09/0015/record/500) that this was the first Christmas tree publicly exhibited in Peel. This meant a tree on display indoors for the public to visit, rather than the outdoor town Christmas tree we might imagine today. The novelty drew so many people that there was not enough room for everyone. The articles on the tree and the proceeds of the tea party raised £26 for charity, a sum the newspaper considered particularly handsome for a town of Peel's size.
 
-![Peel's first public Christmas tree](section:MNH/MNH-1856-01-09/0015/block/R00500-B003?highlight=first+Christmas+Tree+publicly+exhibited "A crowded National School Room on New Year's Eve 1855.")
+![Peel's first public Christmas tree](section:MNH/MNH-1856-01-09/0015/block/R00500-B003?highlight=%22borrowed+fram+the+continent%22+%22is+now+a+very+favourite+one+in+the+United+Kingdom+at+this+festive+season%22 "A crowded National School Room on New Year's Eve 1855.")
 
 Meanwhile, in Douglas, [another of Mr Spittall's trees](/items/TMS/TMS-1856-01-05/0016/record/31) took centre stage in St George's Hall in January 1856, raising money for the House of Industry, the Hospital and the Ladies' Soup Dispensary. The little glass lamps on the tree gave the organisers some trouble on the first day, but were shining brightly by the second. More than £60 was raised on the first day alone.
 
 By 1860, [the Manx Sun considered the Christmas tree a familiar sight](/items/TMS/TMS-1860-12-15/0012/record/85), so familiar that it no longer felt the need to explain how the exhibitions worked. But it also pointed out that the German custom had been adapted on the Island, where it was used almost exclusively for charitable purposes.
 
-![Christmas trees for charity](section:TMS/TMS-1860-12-15/0012/block/R00085-B003?highlight=charitable+purposes "The paper explains the Manx adaptation of the tradition.")
+![Christmas trees for charity](section:TMS/TMS-1860-12-15/0012/block/R00085-B003?highlight=%22somewhat+modified+in+its+application+here%22+%22almost+exclusively+resorted+to+for+charitable+purposes%22 "The paper explains the Manx adaptation of the tradition.")
 
-Not everywhere had yet had the pleasure of seeing one. In Kirk Michael, [the first public Christmas tree in the parish](/items/MNH/MNH-1864-01-13/0007/record/190) was exhibited in the courthouse on New Year's Day 1864. Its purpose was to raise money towards a new Primitive Methodist chapel. The young women of the congregation had spent weeks making and collecting goods to sell. The building was packed, hundreds were reportedly left outside, and approximately £35 was raised.
+Not everywhere had yet had the pleasure of seeing one. In Kirk Michael, [the first public Christmas tree exhibition in the parish](/items/MNH/MNH-1864-01-13/0007/record/190) was exhibited in the courthouse on New Year's Day 1864. Its purpose was to raise money towards a new Primitive Methodist chapel. The young women of the congregation had spent weeks making and collecting goods to sell. The building was packed, hundreds were reportedly left outside, and approximately £35 was raised.
 
-## From a hundred-foot tree to a village hall
+## From candlelight to electric lights
 
-The charitable Christmas tree was by no means confined to the Island. In 1895 the Isle of Man Examiner published [an illustrated account of a giant Christmas tree at the Westminster Aquarium in London](/items/IME/IME-1895-12-28/0007/record/140). It was reported to be about 100 feet high and 50 feet wide, adorned with 10,000 toys and visited by 14,000 poor children. Unlike the candlelit tree in Atholl Street, this one was illuminated by electricity.
+The early trees were lit by candles and little lamps, but electricity was beginning to change the way Christmas exhibitions were lit by the late nineteenth century. At [St Andrew's Presbyterian Church's Christmas tree and sale of work in December 1886](/items/IMT/IMT-1886-12-11/0004/record/108), the Masonic Hall in Douglas was illuminated inside and out by electricity. George Gilmour and R. Knox managed the lighting, borrowing lamps from the Derby Castle Company and engine power from Mr G. C. Heron. The report does not say whether the tree itself had electric lights.
 
-![A big Christmas tree](section:IME/IME-1895-12-28/0007/block/R00218-B000 "A Victorian illustration of the enormous London tree, published for Manx readers in 1895.")
-::: description
-An engraved illustration of a towering decorated tree inside a high-ceilinged exhibition building, surrounded by people who appear tiny beside it.
-:::
+By 1910, however, there is no doubt. At the [Kirk Braddan Christmas Fair at the Palace](/items/IME/IME-1910-12-03/0007/record/201), the large tree under the direction of Lady Raglan had coloured electric lights intertwined in its branches, creating a fairy-like effect. It is the earliest clear example of an electrically lit Manx Christmas tree found in the archive so far.
+
+![Electric lights on Lady Raglan's tree](section:IME/IME-1910-12-03/0007/block/R00201-B000?highlight=%22coloured+electric+lights+were+intertwined+in+the+branches%22)
+
+The organisers had arranged a rather ambitious switch-on. The fairy queens, dressed in white and silver, were to wave their wands at Lady Raglan's signal and the lights would come on. Unfortunately, the electricity failed to respond to the magic, and the ceremony had to be postponed until later, when the lights finally worked and the orchestra played.
+
+![When the fairies' magic failed](section:IME/IME-1910-12-03/0007/block/R00201-B003?highlight=%22electricity+refused+to+obey+the+dictates+of+the+fairies%22)
+
+Electric lights did not immediately replace candles, though. In January 1926, a [child from Peveril Street wrote to the Examiner's children's corner](/items/IME/IME-1926-01-22/0004/record/34) about a party at Finch Hill Schoolroom on 21 December 1925. The electric lights in the room were switched off, the candles on the Christmas tree lit, and the children danced around it singing Away in a Manger. Afterwards the candles were extinguished and the electricity switched back on.
+
+![Candles on the Christmas tree](section:IME/IME-1926-01-22/0004/block/R00034-B007?highlight=%22candles+were+lit%22+%22electric+lights+were+switched+on+again%22)
+
+## Christmas trees in photographs
 
 The Manx charity tradition endured well into the twentieth century. In December 1934, the Isle of Man Examiner [reported a Christmas tree and sale of work at St Catherine's Hall in Port Erin](/items/IME/IME-1934-12-14/0003/record/22), in aid of the church improvement fund. There were stalls selling toys, cakes, sweets and flowers, and an electrician, Mr J. A. Kewley, was credited with the lighting. The proceeds were estimated at more than £46.
 
