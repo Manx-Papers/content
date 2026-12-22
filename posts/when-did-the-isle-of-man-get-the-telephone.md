@@ -115,7 +115,7 @@ On [3 October 1877, Mona's Herald reported](/items/MNH/MNH-1877-10-03/0005/recor
 
 The experiments had actually begun several months earlier. On [19 September 1877](/items/MNH/MNH-1877-09-19/0012/record/197), Mona's Herald reported that H. Richardson had been experimenting since May and had succeeded in transmitting speech through forty miles of ordinary iron wire.
 
-![A marvellous invention](section:MNH/MNH-1877-09-19/0012/block/R00197-B003)
+![A marvellous invention](section:MNH/MNH-1877-09-19/0012/block/R00197-B003?highlight=%22suppose+a+person+at+Castletown+is+able+to+converse+with+a+person+in+Ramsey%22)
 
 Richardson's instrument consisted of a wooden box containing a horseshoe magnet, fine insulated wire and a tin diaphragm. The vibrations of the speaker's voice produced electrical currents which travelled to the other instrument and made its diaphragm vibrate in turn.
 
@@ -125,7 +125,7 @@ The newspaper was already imagining how useful the invention could be in mines, 
 
 One of those predictions came true remarkably quickly. In April 1881, Richardson [tested a Gower-Bell loud-speaking telephone at the Great Laxey Mine](/items/IMT/IMT-1881-04-02/0005/record/41). A wire ran from the engine house to the mouth of Dumbell's shaft, with an insulated cable extending 1,000 feet down the shaft. Three instruments allowed conversation even above the noise of the machinery.
 
-![Telephone experiments at the Great Laxey Mine](section:IMT/IMT-1881-04-02/0005/block/R00041-B000)
+![Telephone experiments at the Great Laxey Mine](section:IMT/IMT-1881-04-02/0005/block/R00041-B000?highlight=%22an+insulated+cable+was+run+one+thousand+feet+dewn+the+shaft%22)
 
 At [the company's meeting later that month](/items/IMT/IMT-1881-04-16/0005/record/53), the chairman explained the value of the equipment, which was being installed. If a miner was injured or a drill broke, a man could notify the engine room immediately instead of spending an hour and a half climbing to the surface.
 
@@ -133,7 +133,7 @@ On [15 July 1882](/items/IMT/IMT-1882-07-15/0005/record/29), the Isle of Man Tim
 
 In [June 1884](/items/IMT/IMT-1884-06-14/0004/record/116), customers of the Bridge Coal Yards, Douglas Steam Laundry and Lake Brewery could call in at Mr W. Proctor's establishment in Castle Street and place their orders by telephone, free of charge. The Post Office had installed the line and rented it annually.
 
-![A free telephone service in Castle Street](section:IMT/IMT-1884-06-14/0004/block/R00116-B000?highlight=free+of+charge)
+![A free telephone service in Castle Street](section:IMT/IMT-1884-06-14/0004/block/R00116-B000?highlight=%22establishment+of+Mr+W.+Proctor%22+%22give+their+orders%22+%22making+use+of+the+telephone+free+of+charge%22)
 
 The Times suggested that an exchange might be viable if twenty subscribers paid £5 each per year. A subscriber would ring a bell to attract the attendant, give the desired number, and the attendant would connect the two lines using a switch. The technology was there; someone still had to make a network of it.
 
@@ -156,7 +156,7 @@ Unfortunately, getting a government licence was only the beginning of Gilmour's 
 
 In [a letter published on 11 April 1891](/items/IMT/IMT-1891-04-11/0005/record/383), Gilmour responded to a proposal for a government exchange and a reduction of about one-third in Post Office rates. He pointed out that he had been working towards the same goal for six years, had already booked orders and connected several wires, and was almost ready to open his own exchange.
 
-![Gilmour's letter about his proposed exchange](section:IMT/IMT-1891-04-11/0005/block/R00383-B001)
+![Gilmour's letter about his proposed exchange](section:IMT/IMT-1891-04-11/0005/block/R00383-B001?highlight=%22trying+to+do+the+same+thing+these+last+six+rears%22)
 
 Gilmour persevered. In April 1891, according to the Sun's account, he opened a telephone exchange in Athol Street. Instead of having a separate wire to every person you might want to speak to, your line ran to a central exchange, where an operator could connect it to somebody else's.
 
@@ -164,7 +164,7 @@ Just weeks later, Gilmour was so ill that he could not leave his bed. [A notice 
 
 The person connecting those first calls was **Florence Maria Quayle**, born in Ramsey. She was the exchange's sole operator at the beginning and was still working there more than twenty-two years later. In [January 1931, the Times reported her death](/items/IMT/IMT-1931-01-03/0009/record/287) at 22 Allan Street, Douglas, remembering her as the first Manx telephone operator. She had remained at the exchange through its changes of ownership until retiring a few years earlier.
 
-![The first Manx Hello Girl](section:IMT/IMT-1931-01-03/0009/block/R00287-B002)
+![The first Manx Hello Girl](section:IMT/IMT-1931-01-03/0009/block/R00287-B002?highlight=%22Miss+Florence+Maria+Quayle%22)
 
 His first list contained just twelve subscribers. By November 1892 there were 85, with another dozen waiting to be connected.
 
@@ -175,6 +175,8 @@ The network stretched from Derby Castle to White Hoe. There were already 40 mile
 Gilmour's [own notice of 29 October 1892](/items/TMS/TMS-1892-10-29/0009/record/314) confirmed that the National Telephone Company had bought the business, retaining him as local manager at 10 Athol Street.
 
 Looking back in [June 1913](/items/RYC/RYC-1913-06-27/0002/record/44), he recalled how people had thought him mad for believing somewhere as small as the Isle of Man needed a telephone system. A Ramsey tradesman had even threatened to kick him out of his shop for suggesting that people in Ramsey would ever want to speak to people in Douglas.
+
+![A tradesman threatened to kick him out of his shop](section:RYC/RYC-1913-06-27/0002/block/R00044-B007?highlight=%22tradesman+threatened+to+kick+me+out+cf+his+shop%22+%22Ramsey+people+should+ever+require+to+speak+to+the%22+%22of+Dotiglas%22)
 
 ## A telephone call for twopence
 
