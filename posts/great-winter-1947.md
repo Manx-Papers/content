@@ -125,15 +125,11 @@ The figures published by the [Examiner on 7 March](/items/IME/IME-1947-03-07/000
 
 On 3 March the temperature fell to 22°F (−5.6°C), according to the [March meteorological report](/items/IMT/IMT-1947-04-05/0006/record/244). Two days later, [people in St John's found their taps dry](/items/IME/IME-1947-03-07/0001/record/175): the intake and streams feeding Ballaspit Reservoir had frozen. Some residents fetched water from wells, and at least one household made tea by boiling snow.
 
-![Drought at St John's](section:IME/IME-1947-03-07/0001/block/R00175-B001)
-
 ![Tea made from boiled snow](section:IME/IME-1947-03-07/0001/block/R00175-B000?highlight=%22first+mid-winter+drought%22)
 
 ## The worst was still to come
 
 On Wednesday 12 March, another blizzard swept the Island. The [Times described it as the worst of the winter](/items/IMT/IMT-1947-03-15/0005/record/279). Snow fell throughout the afternoon and into the evening, before turning to rain and sleet.
-
-![Worst blizzard of the winter](section:IMT/IMT-1947-03-15/0005/block/R00279-B000)
 
 ![Trains and buses held up](section:IMT/IMT-1947-03-15/0005/block/R00279-B001)
 
@@ -150,8 +146,6 @@ The following weekend brought another blizzard. In the west of the Island, some 
 On Saturday 15 March the Bishop's car came to a halt near the Devil's Elbow. He continued on foot until picked up by a passing bus. Unfortunately, the bus itself could get no further than the vicinity of Glen Wyllin.
 
 The Bishop, Mrs Taylor and some of the other passengers spent the night at the home of Miss Anne Cannell at Berk Bungalow. His preaching arrangements for Sunday had to be changed. In the same district, nine railway passengers stranded on the Wednesday had been accommodated at the home of Mr and Mrs W. W. Cannell until Friday.
-
-![Stories of the blizzard](section:RYC/RYC-1947-03-21/0005/block/R00058-B000)
 
 ![Bishop and others snowbound in the west](section:RYC/RYC-1947-03-21/0005/block/R00058-B001)
 
