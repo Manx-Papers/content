@@ -88,7 +88,7 @@ Douglas had already halved the wattage of the promenade lamps from 400 to 200 an
 
 [Deemster Farrant had his own solution](/items/IME/IME-1947-02-21/0001/record/9): he had cut turf on the mountains the previous summer and was now keeping himself warm with a peat fire. He encouraged others to revive the old custom.
 
-![Fuel crisis easier](section:IME/IME-1947-02-21/0001/block/R00009-B000)
+![Deemster Farrant cuts his own peat](section:IME/IME-1947-02-21/0001/block/R00009-B002?highlight=%22Deemster+Farrant+Cuts+His+Own+Peat%22)
 
 ## The Island freezes
 
@@ -127,11 +127,15 @@ On 3 March the temperature fell to 22°F (−5.6°C), according to the [March me
 
 ![Drought at St John's](section:IME/IME-1947-03-07/0001/block/R00175-B001)
 
+![Tea made from boiled snow](section:IME/IME-1947-03-07/0001/block/R00175-B000?highlight=%22first+mid-winter+drought%22)
+
 ## The worst was still to come
 
 On Wednesday 12 March, another blizzard swept the Island. The [Times described it as the worst of the winter](/items/IMT/IMT-1947-03-15/0005/record/279). Snow fell throughout the afternoon and into the evening, before turning to rain and sleet.
 
 ![Worst blizzard of the winter](section:IMT/IMT-1947-03-15/0005/block/R00279-B000)
+
+![Trains and buses held up](section:IMT/IMT-1947-03-15/0005/block/R00279-B001)
 
 Schoolchildren sent home early from Douglas found their train to Peel could get no further than St John's, where the engine went off the line. Buses carried the children, other passengers, mail and newspapers onwards. Trains were also stranded near Kirk Michael and Ballasalla, and some passengers had to spend the night in local homes.
 
@@ -148,6 +152,8 @@ On Saturday 15 March the Bishop's car came to a halt near the Devil's Elbow. He 
 The Bishop, Mrs Taylor and some of the other passengers spent the night at the home of Miss Anne Cannell at Berk Bungalow. His preaching arrangements for Sunday had to be changed. In the same district, nine railway passengers stranded on the Wednesday had been accommodated at the home of Mr and Mrs W. W. Cannell until Friday.
 
 ![Stories of the blizzard](section:RYC/RYC-1947-03-21/0005/block/R00058-B000)
+
+![Bishop and others snowbound in the west](section:RYC/RYC-1947-03-21/0005/block/R00058-B001)
 
 The [Ramsey Courier's account of the aftermath](/items/RYC/RYC-1947-03-21/0005/record/58) gives a wonderful picture of the effort involved in reopening the roads. Workmen from Glen Duff Quarry and elsewhere, joined by recently demobilised servicemen, were digging their way from Barregarrow towards Cronk-y-Voddy while another party worked from the opposite end. The road was blocked solid to a depth of four or five feet. Two lorries were buried at Cronk-y-Voddy and, in one place, only the funnel of a steamroller was visible.
 
