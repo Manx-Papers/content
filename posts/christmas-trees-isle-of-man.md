@@ -59,7 +59,9 @@ That is exactly what happened in the Isle of Man in the early days of a traditio
 
 Prince Albert is often credited with introducing the Christmas tree to Britain. In fact, according to the Royal Collection Trust and English Heritage, Queen Charlotte, the German-born wife of George III, had a decorated yew tree at a children's Christmas party at the Queen's Lodge, Windsor, in 1800. Victoria and Albert helped make the custom fashionable, particularly after the famous illustration of the royal family gathered around their tree appeared in the Illustrated London News in December 1848.
 
-[The Christmas Tree at Windsor Castle, drawn by J. L. Williams, Illustrated London News, December 1848](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Christmas_Tree.png) (public domain, Wikimedia Commons).
+![Queen Victoria, Prince Albert and their children gathered around a decorated Christmas tree at Windsor Castle](Victoria_and_Albert_Christmas_Tree.png "The Christmas Tree at Windsor Castle, Illustrated London News, December 1848. Public domain, Wikimedia Commons.")
+
+[Original illustration on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Christmas_Tree.png).
 
 By New Year's Day 1848, [the Isle of Man Times was reporting on the royal Christmas festivities at Windsor](/items/IMT/IMT-1848-01-01/0001/record/18). Five imitation fir trees, each between seven and eight feet tall, stood in the Green Drawing Room. Their leaves were frosted to resemble snow, their branches hung with gifts, and each tree was illuminated by upwards of eighty wax lights. The Manx public could read about these trees almost a year before that famous illustration appeared.
 
