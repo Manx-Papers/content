@@ -48,7 +48,7 @@ That recollection suggests an older history, although he did not say precisely w
 
 The [*Diary of a Schoolmarm* column](/items/IMT/IMT-1960-12-30/0004/record/38) of 30 December 1960 remembered that the hardier souls once bathed on New Year's Day. The writer was happy to watch rather than join them.
 
-She also reported that nearly a dozen people, some connected with the Biological Station, had entered the sea at Port Erin on Christmas Day. Among the bathers were Mr D. and Miss J. Woolnough and Mr and Mrs Dobson. They intended to return on **New Year's Day**, when the party was expected to be larger.
+She also reported that nearly a dozen people, some connected with the Biological Station, had entered the sea at Port Erin on Christmas Day. The report named members of the party, though some names are unclear in the archive's automatic transcription. They intended to return on **New Year's Day**, when the party was expected to be larger.
 
 ![Port Erin's planned New Year's Day swim](section:IMT/IMT-1960-12-30/0004/block/R00038-B005?highlight=%22New+Year+Day%22 "The column remembers earlier New Year's bathing and describes plans for a larger Port Erin swim in 1961.")
 
